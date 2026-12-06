@@ -1,0 +1,48 @@
+{"id": "live_simple_0-0-0", "category": "simple", "output": "[get_user_info(user_id=7890, special='black')]", "prompt_tokens": 448, "secs": 2.89}
+{"id": "live_simple_1-1-0", "category": "simple", "output": "[github_star(repos='शिशिर पाटिल/गोरिल्ला, गोरिल्ला-एलएलएम/गोरिल्ला-सीएलआई', aligned=True)]", "prompt_tokens": 534, "secs": 4.48}
+{"id": "live_simple_2-2-0", "category": "simple", "output": "[uber.ride(loc='2020 एडिसन स्ट्रीट, बर्कले, सीए, यूएसए', type='comfort', time=600)]", "prompt_tokens": 523, "secs": 4.08}
+{"id": "live_simple_3-2-1", "category": "simple", "output": "[uber.ride(loc='221 B Baker St, Berkeley, CA, USA', type='plus', time=600)]", "prompt_tokens": 522, "secs": 3.04}
+{"id": "live_simple_4-3-0", "category": "simple", "output": "[get_current_weather(location='तेल अवीव, इज़राइल', unit='fahrenheit')]", "prompt_tokens": 484, "secs": 2.74}
+{"id": "live_simple_5-3-1", "category": "simple", "output": "[get_current_weather(location='डिविनोपोलिस, एमजी')]", "prompt_tokens": 455, "secs": 2.43}
+{"id": "live_simple_6-3-2", "category": "simple", "output": "[get_current_weather(location='सैन फ्रांसिस्को, CA')]", "prompt_tokens": 494, "secs": 2.45}
+{"id": "live_simple_7-3-3", "category": "simple", "output": "[get_current_weather(location='Riga, Latvia')]", "prompt_tokens": 467, "secs": 1.95}
+{"id": "live_simple_8-3-4", "category": "simple", "output": "[get_current_weather(location='LONDON, UK')]", "prompt_tokens": 460, "secs": 1.98}
+{"id": "live_simple_9-3-5", "category": "simple", "output": "[get_current_weather(location='हैदराबाद, टेलंगाना, भारत')]", "prompt_tokens": 446, "secs": 2.59}
+{"id": "live_simple_10-3-6", "category": "simple", "output": "[get_current_weather(location='Yosemite National Park, CA', unit='celsius')]", "prompt_tokens": 509, "secs": 2.51}
+{"id": "live_simple_11-3-7", "category": "simple", "output": "[get_current_weather(location='Naples, Florida')]", "prompt_tokens": 468, "secs": 2.06}
+{"id": "live_simple_12-3-8", "category": "simple", "output": "[get_current_weather(location='न्यूयॉर्क, संयुक्त राज्य अमेरिका', unit='सेल्सियस')]", "prompt_tokens": 517, "secs": 3.63}
+{"id": "live_simple_13-3-9", "category": "simple", "output": "[get_current_weather(location='शंघाई, चीन', unit='सेल्सियस')]", "prompt_tokens": 512, "secs": 2.79}
+{"id": "live_simple_14-3-10", "category": "simple", "output": "[get_current_weather(location='बैंकॉक, थाईलैंड')]", "prompt_tokens": 467, "secs": 2.45}
+{"id": "live_simple_15-3-11", "category": "simple", "output": "[get_current_weather(location='Chennai, India')]", "prompt_tokens": 467, "secs": 1.96}
+{"id": "live_simple_16-3-12", "category": "simple", "output": "[get_current_weather(location='लांग सोन, थाईलैंड')]", "prompt_tokens": 465, "secs": 2.59}
+{"id": "live_simple_17-3-13", "category": "simple", "output": "[get_current_weather(location='बोस्टन, मैसाचुसेट्स')]", "prompt_tokens": 446, "secs": 2.41}
+{"id": "live_simple_18-3-14", "category": "simple", "output": "[get_current_weather(location='मॉस्को, रूस', unit='सेल्सियस')]", "prompt_tokens": 481, "secs": 2.77}
+{"id": "live_simple_19-3-15", "category": "simple", "output": "[get_current_weather(location='क्विंटाना रू, मेक्सिको', unit='celsius')]", "prompt_tokens": 517, "secs": 3.31}
+{"id": "live_simple_20-4-0", "category": "simple", "output": "[change_food(food_item='बर्गर', modification_request='no प्याज, no पनीर')]", "prompt_tokens": 454, "secs": 2.93}
+{"id": "live_simple_21-4-1", "category": "simple", "output": "[change_food(food_item='चिकन डिश', modification_request='अधिक मसालेदार')]", "prompt_tokens": 454, "secs": 2.98}
+{"id": "live_simple_22-5-0", "category": "simple", "output": "[ChaFod(TheFod='व्हॉपर')]", "prompt_tokens": 419, "secs": 2.08}
+{"id": "live_simple_23-5-1", "category": "simple", "output": "[ChaFod(TheFod='PIZZA')]", "prompt_tokens": 421, "secs": 2.1}
+{"id": "live_simple_24-5-2", "category": "simple", "output": "[ChaFod(TheFod='WHOPPER')]", "prompt_tokens": 436, "secs": 2.01}
+{"id": "live_simple_25-5-3", "category": "simple", "output": "[ChaFod(TheFod='सब्ज़ी')]", "prompt_tokens": 456, "secs": 2.19}
+{"id": "live_simple_26-6-0", "category": "simple", "output": "[uber.ride(loc='123 University Drive, Berkeley, CA 94704', type='plus', time=10)]", "prompt_tokens": 654, "secs": 3.61}
+{"id": "live_simple_27-7-0", "category": "simple", "output": "[uber.eat.order(restaurant='बर्गर', items=['बर्गर', 'बर्गर', 'बर्गर', 'बर्गर', 'बर्गर'], quantities=[5, 5, 5, 5, 5]), uber.eat.order(restaurant='चिकन विंग्स', items=['चिकन विंग्स', 'चिकन विंग्स', 'चिकन विंग्स', 'चिकन विंग्स', 'चिकन विंग्स', 'चिकन विंग्स'], quantities=[6, 6, 6, 6, 6, 6])]", "prompt_tokens": 496, "secs": 13.08}
+{"id": "live_simple_28-7-1", "category": "simple", "output": "[uber.eat.order(restaurant='KFC', items=['मसालेदार चिकन बर्गर', 'कोका-कोला'], quantities=[10, 50]), uber.eat.order(restaurant='KFC', items=['फ्राइड चिकन विंग्स', 'फ्रेंच फ्राइज़'], quantities=[30, 90])]", "prompt_tokens": 516, "secs": 7.92}
+{"id": "live_simple_29-7-2", "category": "simple", "output": "[]", "prompt_tokens": 480, "secs": 1.18}
+{"id": "live_simple_30-8-0", "category": "simple", "output": "[aws.lexv2_models.list_exports(botId='my-bot-id', botVersion='v2')]", "prompt_tokens": 871, "secs": 3.57}
+{"id": "live_simple_31-8-1", "category": "simple", "output": "[aws.lexv2_models.list_exports(botId='B12345', botVersion='v1', sortBy='LastUpdatedDateTime', filterName=null, filterOperator=null, filterValue=null, maxResults=50, nextToken=null, localeId=null)]", "prompt_tokens": 886, "secs": 6.15}
+{"id": "live_simple_32-9-0", "category": "simple", "output": "[answer.string(answer=\"लॉजिस्टिक रिग्रेशन पाठ में मौजूद नहीं है, इसलिए मैं इस प्रश्न का उत्तर नहीं दे सकता।\")]", "prompt_tokens": 436, "secs": 4.66}
+{"id": "live_simple_33-10-0", "category": "simple", "output": "[answer.string(answer=\"लॉजिस्टिक रिग्रेशन पाठ में मौजूद नहीं है, इसलिए मैं इस प्रश्न का उत्तर नहीं दे सकता।\")]", "prompt_tokens": 432, "secs": 4.66}
+{"id": "live_simple_34-11-0", "category": "simple", "output": "[answer.string(answer='लॉजिस्टिक रिग्रेशन पाठ में मौजूद नहीं है, इसलिए मैं इस प्रश्न का उत्तर नहीं दे सकता।')]", "prompt_tokens": 463, "secs": 4.78}
+{"id": "live_simple_35-12-0", "category": "simple", "output": "[answer.string(answer=\"लॉजिस्टिक रिग्रेशन पाठ में मौजूद नहीं है, इसलिए मैं इस प्रश्न का उत्तर नहीं दे सकता।\")]", "prompt_tokens": 460, "secs": 5.06}
+{"id": "live_simple_36-13-0", "category": "simple", "output": "[parseAnswer(answer=\"पाठ में लॉजिस्टिक रिग्रेशन को परिभाषित नहीं किया गया है\")]", "prompt_tokens": 443, "secs": 3.94}
+{"id": "live_simple_37-14-0", "category": "simple", "output": "[parseAnswer(answer=\"पाठ में लॉजिस्टिक रिग्रेशन को परिभाषित नहीं किया गया है\")]", "prompt_tokens": 424, "secs": 3.9}
+{"id": "live_simple_38-15-0", "category": "simple", "output": "[get_current_weather(location='Yosemite National Park, CA', unit='fahrenheit')]", "prompt_tokens": 594, "secs": 2.84}
+{"id": "live_simple_39-16-0", "category": "simple", "output": "[fetch_weather_data(latitude=37.8651, longitude=119.5383, units='metric', language='en')]", "prompt_tokens": 628, "secs": 3.49}
+{"id": "live_simple_40-17-0", "category": "simple", "output": "[ThinQ_Connect(body={\"airConJobMode\": \"AIR_CLEAN\", \"windStrength\": \"HIGH\", \"monitoringEnabled\": true})]", "prompt_tokens": 787, "secs": 4.34}
+{"id": "live_simple_41-17-1", "category": "simple", "output": "[ThinQ_Connect(body={\"airConJobMode\": \"AIR_DRY\", \"windStrength\": \"MID\"})]", "prompt_tokens": 737, "secs": 3.79}
+{"id": "live_simple_42-17-2", "category": "simple", "output": "[ThinQ_Connect(body={\"airConJobMode\": \"AIR_CLEAN\", \"windStrength\": \"MID\", \"airCleanOperationMode\": \"POWER_ON\", \"powerSaveEnabled\": false, \"coolTargetTemperature\": 22})]", "prompt_tokens": 777, "secs": 5.83}
+{"id": "live_simple_43-17-3", "category": "simple", "output": "[ThinQ_Connect(body={\"airConJobMode\": \"COOL\", \"windStrength\": \"HIGH\", \"coolTargetTemperature\": 24})]", "prompt_tokens": 729, "secs": 4.34}
+{"id": "live_simple_44-18-0", "category": "simple", "output": "[ThinQ_Connect(body={\"airConOperationMode\": \"POWER_ON\"})]", "prompt_tokens": 771, "secs": 3.17}
+{"id": "live_simple_45-18-1", "category": "simple", "output": "[ThinQ_Connect(body={\"currentJobMode\": \"COOL\", \"coolTargetTemperature\": 20, \"airCleanOperationMode\": \"START\", \"airConOperationMode\": \"POWER_ON\"})]", "prompt_tokens": 810, "secs": 5.31}
+{"id": "live_simple_46-19-0", "category": "simple", "output": "[ThinQ_Connect(airConJobMode='COOL', windStrength='MID', monitoringEnabled=True, airCleanOperationMode='START', airConOperationMode='POWER_ON', powerSaveEnabled=False, targetTemperature=24)]", "prompt_tokens": 803, "secs": 5.81}
+{"id": "live_simple_47-20-0", "category": "simple", "output": "[multiply(a=3, b=2)]", "prompt_tokens": 377, "secs": 1.7}

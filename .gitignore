@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+docs_cache/
+runs_*.log
+CLAUDE.md
+data/bfcl_hi/
+council-context.md
