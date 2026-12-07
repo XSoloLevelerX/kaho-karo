@@ -65,6 +65,13 @@ def build_prompt(tokenizer, messages, model_id):
         if msgs[0]["role"] == "system":
             sys_msg = msgs.pop(0)["content"]
             msgs[0]["content"] = sys_msg + "\n\n" + msgs[0]["content"]
+        merged = []  # Gemma's template needs strict user/assistant alternation: join consecutive same-role turns
+        for m in msgs:
+            if merged and merged[-1]["role"] == m["role"]:
+                merged[-1]["content"] += "\n\n" + m["content"]
+            else:
+                merged.append(dict(m))
+        msgs = merged
         return tokenizer.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
     return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
 
@@ -152,6 +159,10 @@ def cmd_score(a):
         "weighted_all": round(weighted(present), 2),
         "weighted_ast_only": round(weighted([c for c in AST_CATS if by[c]]), 2),
         "unweighted_mean_categories": round(sum(acc for acc, _ in res.values()) / len(res), 2),
+        # for subset runs: per-category accuracy re-weighted by the full category sizes (equals weighted_all on full runs)
+        "reweighted_to_full_set": round(
+            sum(acc * sum(1 for i in items.values() if i["category"] == c) for c, (acc, _) in res.items())
+            / sum(1 for i in items.values() if i["category"] in res), 2),
         "n": len(rows),
         "mean_secs_per_item": round(sum(r["secs"] for r in rows) / len(rows), 2),
     }

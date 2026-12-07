@@ -5,6 +5,8 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 
 ## Done
 
+- Mon 7 Dec 9:20 PM: Llama-3.2-3B full BFCL-Hi run 31.19 (2,251 items); Gemma-3-4B 4-bit translate-first 47.06 on a 441-item sample; results.md with the gate table
+
 - eval.py on the official BFCL checker; BFCL-Hi is public (2,251 items); scorer sanity check done
 - 200-row seed data generator, Expand audit script (check_expand.py, self-test 128/128), expand_pilot.py written
 - QUOTE.md with the numbers for the training quote (20k rows, LoRA SFT on Llama-3.2-3B)
@@ -12,9 +14,7 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 
 ## In progress
 
-- Full Llama-3.2-3B BFCL-Hi run on the Mac via mlx: 1,300 of 2,251 items at ~5 AM, ~6 s/item, done ~6:40 AM. Interim score 27.6 on simple+multiple only (irrelevance not yet run, so not comparable to 33.8 yet)
-- Gemma-3-4B translate-first run queued to start automatically after Llama finishes (~2 to 4 h more)
-- Uncommitted: NOTES.md, runs/llama32-3b.jsonl, expand_pilot.py, runs/*.score.json
+- Gate decision at 11 PM IST. (a) Llama-3.2-3B 31.19 vs 33.8 +/- 2: narrow miss, Amartya decides. (d) translate-first Gemma 47.06: PASS. (b) and (c) wait on Amartya.
 
 ## Remaining (to the final submission checklist)
 

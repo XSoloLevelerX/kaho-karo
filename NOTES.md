@@ -22,3 +22,8 @@
 - 2,251 items, 5.3 s/item, about 3.3 h on the M4. Overall (v2 formula) **31.19**, AST-only 27.79, unweighted 30.77. Paper 33.81. Outside +/- 2 by 0.6, inside the council's +/- 4.
 - 526 of 925 AST failures have Devanagari in args. 583 of 875 irrelevance failures are spurious calls.
 - The Gemma translate-first run queued at ~5 AM never started (the log stops at the model download). Restarted at 8:05 PM on 120 items per category (441 items) so it finishes before 11 PM.
+
+## Mon 7 Dec, 9:20 PM IST: gate part (d) PASS
+- Gemma-3-4B-it 4-bit (mlx-community/gemma-3-4b-it-4bit), translate-first, 441-item stratified sample: re-weighted 47.06 (< 58). bf16 download stalled twice, so 4-bit.
+- Bug fixed: Gemma chat template crashed on items whose messages don't alternate (system folded into user + another user turn). eval.py now merges consecutive same-role turns.
+- Gate so far: (a) 31.19 vs 33.8 +/- 2 = narrow miss (Amartya to decide; council band was +/- 4). (b) quote and (c) Expand still need Amartya.
