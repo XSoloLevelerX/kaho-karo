@@ -9,3 +9,16 @@
 - Smoke test outputs show the known failure: Hindi values copied into args (content='रात 9 बजे सो जाओ').
 - Adaption docs: AutoScientist has NO public estimate flag; only datasets.* (adapt, translate, localize, augment) take estimate=True. Training quote must come from the app launch screen.
 - Supported: meta-llama/Llama-3.2-3B-Instruct and google/gemma-3-4b-it, SFT/DPO, lora/full, min 1,000 rows, 20k recommended.
+
+## Mon 7 Dec, ~5:20 AM IST: gate block (in progress, no gate result yet)
+- Scoring method check (a). The paper (arXiv 2508.19831 v2, Table 2) gives only one BFCL-Hi number per model (Llama-3.2-3B-Instruct 33.81). It does NOT state the aggregation, prompt vs FC mode, decoding or BFCL commit (Sec 3.5 says only "BFCL V2" + "AST methodology"). Dataset EVAL.md says "follow BFCL v2 methodology".
+- BFCL v2-era code (gorilla commit 70d6722, 27 Aug 2024, bfcl/eval_checker/eval_runner_helper.py) computes live overall = item-weighted mean over all 6 live categories incl. relevance + irrelevance. Current bfcl_eval 2026.3.23 uses only the 4 AST categories. Our eval.py `weighted_all` = the v2 formula, so that is the number compared with 33.81. [Guess] NVIDIA used that formula; the paper does not say.
+- Interim 27.6 (1203 items) covers only simple + multiple; irrelevance (875 items, 39% of the set) had not run, so it says nothing about the final score.
+- (d) Gemma-3-4B translate-first: full 2,251-item run queued to start automatically when the Llama process exits (log runs_gemma_tf.log, tag gemma3-4b-tf). Same model translates, then calls.
+- (c) expand_pilot.py written (adaption SDK 0.20.0, signatures checked): uploads the 200 seed queries raw, prints the translate estimate, spends only with --go, maps rows back via translation_join_id, runs check_expand.py. Needs ADAPTION_API_KEY. Audit self-test on the seed = 128/128.
+- Limitation of (c): check_expand.py audits only literal values (IDs, PIN, mobile, numbers with >= 4 chars) = 128 of 440 argument values in the seed. Cities, dates, names are not audited (they are the canonicalisation the model learns). Say this openly in the write-up.
+
+## Mon 7 Dec, 8:15 PM IST: Llama full run scored
+- 2,251 items, 5.3 s/item, about 3.3 h on the M4. Overall (v2 formula) **31.19**, AST-only 27.79, unweighted 30.77. Paper 33.81. Outside +/- 2 by 0.6, inside the council's +/- 4.
+- 526 of 925 AST failures have Devanagari in args. 583 of 875 irrelevance failures are spurious calls.
+- The Gemma translate-first run queued at ~5 AM never started (the log stops at the model download). Restarted at 8:05 PM on 120 items per category (441 items) so it finishes before 11 PM.

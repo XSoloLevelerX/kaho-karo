@@ -1,0 +1,15 @@
+{
+  "per_category": {
+    "simple": 21.71,
+    "multiple": 30.28,
+    "parallel": 0.0,
+    "parallel_multiple": 4.17,
+    "relevance": 95.12,
+    "irrelevance": 33.37
+  },
+  "weighted_all": 31.19,
+  "weighted_ast_only": 27.79,
+  "unweighted_mean_categories": 30.77,
+  "n": 2251,
+  "mean_secs_per_item": 5.27
+}
