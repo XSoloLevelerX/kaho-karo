@@ -27,3 +27,8 @@
 - Gemma-3-4B-it 4-bit (mlx-community/gemma-3-4b-it-4bit), translate-first, 441-item stratified sample: re-weighted 47.06 (< 58). bf16 download stalled twice, so 4-bit.
 - Bug fixed: Gemma chat template crashed on items whose messages don't alternate (system folded into user + another user turn). eval.py now merges consecutive same-role turns.
 - Gate so far: (a) 31.19 vs 33.8 +/- 2 = narrow miss (Amartya to decide; council band was +/- 4). (b) quote and (c) Expand still need Amartya.
+
+## Thu 10 Dec, 4:20 AM IST: gate decision
+- Amartya chose GO with Kaho-Karo. Part 1 (31.19 vs 33.8) accepted as reproduced: inside the council's +/- 4 band; paper's aggregation is unstated.
+- Part 4 PASS (47.06). Parts 2 (quote) and 3 (Expand pilot) still need the API key and the app screenshot. Fallback to Niyam only if the quote stays over 500 at 12k rows or Expand keeps < 90%.
+- Official page rechecked: Visualize use is a judged criterion; we haven't used it yet.
