@@ -6,6 +6,9 @@ training rows are rebuilt locally from the seed, as planned.
   export ADAPTION_API_KEY=...            # never commit it
   python expand_pilot.py                 # price only (estimate=True), spends nothing
   python expand_pilot.py --go            # upload, translate, download, run check_expand.py
+  # full run (estimate first, then --go):
+  python expand_pilot.py --tag full --seed data/seed_6k.csv --sample-rate 0.25 --languages hi bn ta te mr gu kn ml pa
+Each distinct English query is uploaded once (no credits spent translating duplicates).
 """
 import argparse, subprocess, sys
 from pathlib import Path
@@ -19,8 +22,10 @@ ROOT = Path(__file__).parent
 def main(a):
     client = Adaption()
     seed = pd.read_csv(a.seed, dtype=str)
-    up = ROOT / "data" / "expand_pilot_upload.csv"
-    seed[["query", "completion"]].rename(columns={"query": "prompt"}).to_csv(up, index=False)
+    up = ROOT / "data" / f"expand_{a.tag}_upload.csv"
+    uniq = seed.drop_duplicates("query")
+    print(f"{len(seed)} seed rows, {len(uniq)} distinct queries uploaded")
+    uniq[["query", "completion"]].rename(columns={"query": "prompt"}).to_csv(up, index=False)
 
     ds = client.datasets.upload_file(str(up), processing_mode="raw",
                                      column_mapping={"prompt": "prompt", "completion": "completion"})
@@ -33,23 +38,23 @@ def main(a):
         return
 
     run = client.datasets.translate(ds.dataset_id, sample_rate=a.sample_rate, languages=a.languages,
-                                    idempotency_key=f"kaho-karo-pilot-{'-'.join(a.languages)}-{a.sample_rate}")
+                                    idempotency_key=f"kaho-karo-{a.tag}-{'-'.join(a.languages)}-{a.sample_rate}")
     final = client.datasets.wait_for_completion(run.dataset_id)
     print("expanded", run.dataset_id, final.status, final.row_count)
-    raw = ROOT / "data" / "expand_pilot_raw.csv"
+    raw = ROOT / "data" / f"expand_{a.tag}_raw.csv"
     client.datasets.download(run.dataset_id, file_format="csv").write_to_file(str(raw))
 
     exp = pd.read_csv(raw, dtype=str)
     print("downloaded columns:", list(exp.columns))
     qcol = next(c for c in ("original_prompt", "prompt") if c in exp.columns)
     # map join id -> seed row_id through the untranslated source rows
-    by_query = dict(zip(seed["query"], seed["row_id"]))
+    by_query = dict(zip(uniq["query"], uniq["row_id"]))  # first seed row with that query
     src = exp[exp["target_language_code"] == "original"]
     join_to_row = {j: by_query.get(q) for j, q in zip(src["translation_join_id"], src[qcol])}
     exp["row_id"] = exp["translation_join_id"].map(join_to_row)
     unmatched = exp["row_id"].isna().sum()
     print(f"rows not mapped to a seed row: {unmatched}")
-    out = ROOT / "data" / "expand_pilot.csv"
+    out = ROOT / "data" / f"expand_{a.tag}.csv"
     ccol = next((c for c in ("original_completion", "completion") if c in exp.columns), None)
     keep = {"row_id": "row_id", "target_language_code": "target_language_code", qcol: "query"}
     if ccol:
@@ -63,5 +68,6 @@ if __name__ == "__main__":
     p.add_argument("--seed", default=str(ROOT / "data" / "seed_pilot.csv"))
     p.add_argument("--languages", nargs="+", default=["hi"])
     p.add_argument("--sample-rate", type=float, default=1.0)
+    p.add_argument("--tag", default="pilot", help="names the output files and the idempotency key")
     p.add_argument("--go", action="store_true", help="actually run the translation (spends credits)")
     main(p.parse_args())
