@@ -1,0 +1,24 @@
+{"id": "kaho_simple_001", "ground_truth": [{"book_doctor_appointment": {"hospital": ["PMCH", "Patna Medical College Hospital"], "department": ["eye"], "date": ["2026-12-16"], "patient_name": ["Sunita Devi"]}}]}
+{"id": "kaho_simple_002", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Safdarjung Hospital", "Safdarjung"], "department": ["paediatrics"], "date": ["2026-12-18"], "patient_name": [""]}}]}
+{"id": "kaho_simple_004", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Lady Hardinge Hospital", "Lady Hardinge Medical College", "Lady Hardinge"], "department": ["gynaecology"], "date": ["2026-12-15"], "patient_name": [""]}}]}
+{"id": "kaho_simple_005", "ground_truth": [{"book_doctor_appointment": {"hospital": ["SMS Hospital", "SMS Hospital Jaipur", "Sawai Man Singh Hospital"], "department": ["dermatology"], "date": ["2026-12-14"], "patient_name": [""]}}]}
+{"id": "kaho_simple_007", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Sassoon Hospital", "Sassoon"], "department": ["general"], "date": ["2026-12-15"], "patient_name": ["Ramesh Patil"]}}]}
+{"id": "kaho_simple_008", "ground_truth": [{"book_doctor_appointment": {"hospital": ["SSKM", "SSKM Hospital"], "department": ["paediatrics"], "date": ["2026-12-15"], "patient_name": [""]}}]}
+{"id": "kaho_simple_014", "ground_truth": [{"order_medicine": {"medicine": ["Benadryl", "Benadryl cough syrup"], "quantity": [1], "pincode": ["226010"]}}]}
+{"id": "kaho_simple_015", "ground_truth": [{"order_medicine": {"medicine": ["paracetamol"], "quantity": [5], "pincode": ["411038"]}}]}
+{"id": "kaho_simple_019", "ground_truth": [{"order_medicine": {"medicine": ["Shelcal"], "quantity": [2], "pincode": ["834002"]}}]}
+{"id": "kaho_simple_025", "ground_truth": [{"call_ambulance": {"pickup": ["Sector 15 Noida", "Sector 15 Noida market", "behind Sector 15 market, Noida", "Sector 15, Noida"], "emergency_type": ["breathing"]}}]}
+{"id": "kaho_simple_026", "ground_truth": [{"call_ambulance": {"pickup": ["Swargate chowk", "Swargate"], "emergency_type": ["accident"]}}]}
+{"id": "kaho_simple_029", "ground_truth": [{"find_blood_bank": {"city": ["Gaya"], "blood_group": ["B+"]}}]}
+{"id": "kaho_simple_039", "ground_truth": [{"vaccination_slots": {"pincode": ["110025"], "vaccine": ["hpv"], "date": ["2026-12-19"]}}]}
+{"id": "kaho_simple_043", "ground_truth": [{"mandi_price": {"commodity": ["onion"], "market": ["Azadpur", "Azadpur Mandi", "Delhi"], "date": ["2026-12-14", ""]}}]}
+{"id": "kaho_simple_069", "ground_truth": [{"book_tractor": {"village": ["Belaganj"], "hours": [4], "date": ["2026-12-15"]}}]}
+{"id": "kaho_simple_070", "ground_truth": [{"book_tractor": {"village": ["Simri"], "hours": [6], "date": ["2026-12-16"]}}]}
+{"id": "kaho_simple_071", "ground_truth": [{"book_tractor": {"village": ["Rampur Khurd"], "hours": [2], "date": ["2026-12-18"]}}]}
+{"id": "kaho_simple_076", "ground_truth": [{"exam_result": {"board": ["UPMSP"], "class_level": [12], "roll_number": ["1928374"]}}]}
+{"id": "kaho_simple_079", "ground_truth": [{"exam_result": {"board": ["TNDGE"], "class_level": [12], "roll_number": ["2611220033"]}}]}
+{"id": "kaho_simple_082", "ground_truth": [{"scholarship_status": {"application_id": ["UPS7788123"], "state": ["Uttar Pradesh"]}}]}
+{"id": "kaho_simple_083", "ground_truth": [{"scholarship_status": {"application_id": ["WB-KS-55621", "WBKS55621"], "state": ["West Bengal"]}}]}
+{"id": "kaho_simple_085", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Nalanda Medical College", "Nalanda Medical College Hospital", "NMCH"], "department": ["dermatology"], "date": ["2026-12-15"], "patient_name": [""]}}]}
+{"id": "kaho_simple_086", "ground_truth": [{"find_blood_bank": {"city": ["Gaya"], "blood_group": ["A+"]}}]}
+{"id": "kaho_simple_099", "ground_truth": [{"find_blood_bank": {"city": ["Kanpur"], "blood_group": ["AB-"]}}]}

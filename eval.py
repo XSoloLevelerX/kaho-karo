@@ -10,6 +10,7 @@ Inference runs locally with mlx-lm (greedy). Results are cached per item in a JS
   python eval.py run   --model mlx-community/Llama-3.2-3B-Instruct --tag llama32-3b
   python eval.py run   --model mlx-community/gemma-3-4b-it-bf16 --tag gemma3-4b-tf --translate-first --per-cat 120
   python eval.py score --tag llama32-3b
+  python eval.py run   --data kaho_bench --model ... --tag kb-llama32-3b   # Kaho-Bench (same layout, per-language report)
 """
 import argparse, copy, json, random, time
 from pathlib import Path
@@ -29,6 +30,8 @@ REGISTRY_NAME = "meta-llama_Llama-3.2-3B-Instruct-FC"
 
 
 def load(cat):
+    if not (DATA / f"BFCL_v2_live_{cat}.json").exists():  # Kaho-Bench has no relevance file
+        return []
     items = [json.loads(l) for l in open(DATA / f"BFCL_v2_live_{cat}.json")]
     ans_file = DATA / "possible_answer" / f"BFCL_v2_live_{cat}.json"
     answers = {}
@@ -46,7 +49,10 @@ def messages_for(item):
     q = copy.deepcopy(item["question"])
     if q and isinstance(q[0], list):  # v3+ format nests turns; v2 is a flat message list
         q = q[0]
-    return system_prompt_pre_processing_chat_model(q, functions, item["id"])
+    msgs = system_prompt_pre_processing_chat_model(q, functions, item["id"])
+    if item.get("today"):  # Kaho-Bench items carry an anchor date (same line build_train.py adds)
+        msgs[0]["content"] = msgs[0]["content"].rstrip() + f"\n\nToday's date is {item['today']}."
+    return msgs
 
 
 def llama3_prompt(messages):
@@ -166,6 +172,12 @@ def cmd_score(a):
         "n": len(rows),
         "mean_secs_per_item": round(sum(r["secs"] for r in rows) / len(rows), 2),
     }
+    langs = {}
+    for r in rows:
+        if "lang" in items[r["id"]]:
+            langs.setdefault(items[r["id"]]["lang"], []).append(score_item(items[r["id"]], r["output"]))
+    if langs:
+        summary["per_language"] = {l: [round(sum(v) / len(v) * 100, 2), len(v)] for l, v in sorted(langs.items())}
     print(json.dumps(summary, indent=2))
     (RUNS / f"{a.tag}.score.json").write_text(json.dumps(summary, indent=2))
 
@@ -183,5 +195,8 @@ if __name__ == "__main__":
     r.add_argument("--translate-first", action="store_true", help="translate-then-call baseline")
     s = sub.add_parser("score")
     s.add_argument("--tag", required=True)
+    for sp in (r, s):
+        sp.add_argument("--data", default="bfcl_hi", help="folder under data/ in BFCL layout (bfcl_hi or kaho_bench)")
     a = p.parse_args()
+    DATA = ROOT / "data" / a.data
     cmd_run(a) if a.cmd == "run" else cmd_score(a)

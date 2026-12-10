@@ -1,0 +1,4 @@
+{"id": "kaho_parallel_100", "ground_truth": [{"find_blood_bank": {"city": ["Gaya"], "blood_group": ["O+"]}}, {"find_blood_bank": {"city": ["Patna"], "blood_group": ["O+"]}}]}
+{"id": "kaho_parallel_101", "ground_truth": [{"mandi_price": {"commodity": ["onion"], "market": ["Azadpur", "Azadpur Mandi", "Delhi"], "date": [""]}}, {"mandi_price": {"commodity": ["potato"], "market": ["Azadpur", "Azadpur Mandi", "Delhi"], "date": [""]}}]}
+{"id": "kaho_parallel_102", "ground_truth": [{"order_medicine": {"medicine": ["Dolo 650", "Dolo"], "quantity": [2], "pincode": ["823001"]}}, {"order_medicine": {"medicine": ["ORS"], "quantity": [5], "pincode": ["823001"]}}]}
+{"id": "kaho_parallel_109", "ground_truth": [{"vaccination_slots": {"pincode": ["800001"], "vaccine": ["polio"], "date": ["2026-12-15"]}}, {"vaccination_slots": {"pincode": ["800001"], "vaccine": ["measles"], "date": ["2026-12-15"]}}]}

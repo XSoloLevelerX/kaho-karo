@@ -1,0 +1,76 @@
+{"id": "kaho_multiple_000", "ground_truth": [{"book_doctor_appointment": {"hospital": ["AIIMS Patna", "AIIMS"], "department": ["orthopaedics"], "date": ["2026-12-15"], "patient_name": [""]}}]}
+{"id": "kaho_multiple_003", "ground_truth": [{"book_doctor_appointment": {"hospital": ["KGMU", "KGMU Lucknow", "King George's Medical University"], "department": ["cardiology"], "date": ["2026-12-21"], "patient_name": [""]}}]}
+{"id": "kaho_multiple_006", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Apollo Chennai", "Apollo Hospital", "Apollo Hospitals Chennai", "Apollo"], "department": ["ent"], "date": ["2026-12-18"], "patient_name": [""]}}]}
+{"id": "kaho_multiple_009", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Rajiv Gandhi Government General Hospital", "Rajiv Gandhi Government Hospital", "RGGGH"], "department": ["cardiology"], "date": ["2026-12-15"], "patient_name": [""]}}]}
+{"id": "kaho_multiple_010", "ground_truth": [{"book_doctor_appointment": {"hospital": ["IGIMS", "IGIMS Patna"], "department": ["orthopaedics"], "date": ["2026-12-25"], "patient_name": [""]}}]}
+{"id": "kaho_multiple_011", "ground_truth": [{"book_doctor_appointment": {"hospital": ["Medanta", "Medanta Gurugram", "Medanta The Medicity"], "department": ["general"], "date": ["2026-12-20"], "patient_name": ["Anil Yadav"]}}]}
+{"id": "kaho_multiple_012", "ground_truth": [{"order_medicine": {"medicine": ["Dolo 650", "Dolo"], "quantity": [2], "pincode": ["823001"]}}]}
+{"id": "kaho_multiple_013", "ground_truth": [{"order_medicine": {"medicine": ["Telma 40", "Telma"], "quantity": [3], "pincode": ["800020"]}}]}
+{"id": "kaho_multiple_016", "ground_truth": [{"order_medicine": {"medicine": ["metformin 500", "metformin"], "quantity": [4], "pincode": ["302017"]}}]}
+{"id": "kaho_multiple_017", "ground_truth": [{"order_medicine": {"medicine": ["Crocin"], "quantity": [2], "pincode": ["411001"]}}]}
+{"id": "kaho_multiple_018", "ground_truth": [{"order_medicine": {"medicine": ["Pan 40", "Pan"], "quantity": [3], "pincode": ["700019"]}}]}
+{"id": "kaho_multiple_020", "ground_truth": [{"order_medicine": {"medicine": ["Azithromycin 500", "Azithromycin"], "quantity": [1], "pincode": ["600040"]}}]}
+{"id": "kaho_multiple_021", "ground_truth": [{"order_medicine": {"medicine": ["ORS"], "quantity": [10], "pincode": ["110092"]}}]}
+{"id": "kaho_multiple_022", "ground_truth": [{"call_ambulance": {"pickup": ["Gandhi Maidan"], "emergency_type": ["accident"]}}]}
+{"id": "kaho_multiple_023", "ground_truth": [{"call_ambulance": {"pickup": ["Rampur, Belaganj", "Rampur", "Rampur Belaganj", "village Rampur, thana Belaganj"], "emergency_type": ["pregnancy"]}}]}
+{"id": "kaho_multiple_024", "ground_truth": [{"call_ambulance": {"pickup": ["Flat 302, Shanti Apartment, Boring Road", "302 Shanti Apartment Boring Road", "Shanti Apartment, Boring Road"], "emergency_type": ["heart"]}}]}
+{"id": "kaho_multiple_027", "ground_truth": [{"call_ambulance": {"pickup": ["Gariahat more", "Gariahat"], "emergency_type": ["accident"]}}]}
+{"id": "kaho_multiple_028", "ground_truth": [{"call_ambulance": {"pickup": ["Hanuman Mandir, Kankarbagh", "opposite Hanuman Mandir, Kankarbagh", "Kankarbagh", "Hanuman Mandir Kankarbagh"], "emergency_type": ["other"]}}]}
+{"id": "kaho_multiple_030", "ground_truth": [{"find_blood_bank": {"city": ["Patna"], "blood_group": ["O-"]}}]}
+{"id": "kaho_multiple_031", "ground_truth": [{"find_blood_bank": {"city": ["Varanasi", "Banaras"], "blood_group": ["AB+"]}}]}
+{"id": "kaho_multiple_032", "ground_truth": [{"find_blood_bank": {"city": ["Kolkata"], "blood_group": ["A-"]}}]}
+{"id": "kaho_multiple_033", "ground_truth": [{"find_blood_bank": {"city": ["Madurai"], "blood_group": ["O+"]}}]}
+{"id": "kaho_multiple_034", "ground_truth": [{"find_blood_bank": {"city": ["Nagpur"], "blood_group": ["B-"]}}]}
+{"id": "kaho_multiple_035", "ground_truth": [{"ayushman_card_status": {"beneficiary_id": ["PMJAY4471829305"]}}]}
+{"id": "kaho_multiple_036", "ground_truth": [{"ayushman_card_status": {"beneficiary_id": ["91X7K2M4Q"]}}]}
+{"id": "kaho_multiple_037", "ground_truth": [{"ayushman_card_status": {"beneficiary_id": ["BR10293847"]}}]}
+{"id": "kaho_multiple_038", "ground_truth": [{"vaccination_slots": {"pincode": ["824231"], "vaccine": ["polio"], "date": ["2026-12-15"]}}]}
+{"id": "kaho_multiple_040", "ground_truth": [{"vaccination_slots": {"pincode": ["226001"], "vaccine": ["tetanus"], "date": ["2026-12-14"]}}]}
+{"id": "kaho_multiple_041", "ground_truth": [{"vaccination_slots": {"pincode": ["411030"], "vaccine": ["measles"], "date": ["2026-12-16"]}}]}
+{"id": "kaho_multiple_042", "ground_truth": [{"vaccination_slots": {"pincode": ["800001"], "vaccine": ["hepatitis_b"], "date": ["2026-12-21"]}}]}
+{"id": "kaho_multiple_044", "ground_truth": [{"mandi_price": {"commodity": ["paddy", "rice"], "market": ["Gaya", "Gaya Mandi"], "date": [""]}}]}
+{"id": "kaho_multiple_045", "ground_truth": [{"mandi_price": {"commodity": ["onion"], "market": ["Lasalgaon"], "date": [""]}}]}
+{"id": "kaho_multiple_046", "ground_truth": [{"mandi_price": {"commodity": ["wheat"], "market": ["Khanna", "Khanna Mandi"], "date": [""]}}]}
+{"id": "kaho_multiple_047", "ground_truth": [{"mandi_price": {"commodity": ["tomato"], "market": ["Pune", "Pune Market Yard", "Market Yard Pune"], "date": [""]}}]}
+{"id": "kaho_multiple_048", "ground_truth": [{"mandi_price": {"commodity": ["soybean", "soyabean"], "market": ["Indore", "Indore Mandi"], "date": ["2026-12-13", "2026-12-15"]}}]}
+{"id": "kaho_multiple_049", "ground_truth": [{"mandi_price": {"commodity": ["potato"], "market": ["Siliguri"], "date": [""]}}]}
+{"id": "kaho_multiple_050", "ground_truth": [{"mandi_price": {"commodity": ["cumin"], "market": ["Unjha"], "date": ["2026-12-14", ""]}}]}
+{"id": "kaho_multiple_051", "ground_truth": [{"mandi_price": {"commodity": ["maize", "corn"], "market": ["Muzaffarpur"], "date": [""]}}]}
+{"id": "kaho_multiple_052", "ground_truth": [{"mandi_price": {"commodity": ["onion"], "market": ["Koyambedu", "Chennai"], "date": [""]}}]}
+{"id": "kaho_multiple_053", "ground_truth": [{"mandi_price": {"commodity": ["mustard"], "market": ["Kota", "Kota Mandi"], "date": [""]}}]}
+{"id": "kaho_multiple_054", "ground_truth": [{"pm_kisan_status": {"registration_number": ["BR192837465"]}}]}
+{"id": "kaho_multiple_055", "ground_truth": [{"pm_kisan_status": {"registration_number": ["UP5544332211"]}}]}
+{"id": "kaho_multiple_056", "ground_truth": [{"pm_kisan_status": {"registration_number": ["MH7766554433"]}}]}
+{"id": "kaho_multiple_057", "ground_truth": [{"pm_kisan_status": {"registration_number": ["RJ1029384756"]}}]}
+{"id": "kaho_multiple_058", "ground_truth": [{"pm_kisan_status": {"registration_number": ["WB3344556677"]}}]}
+{"id": "kaho_multiple_059", "ground_truth": [{"soil_health_card": {"farmer_id": ["4410029"], "state": ["Bihar"]}}]}
+{"id": "kaho_multiple_060", "ground_truth": [{"soil_health_card": {"farmer_id": ["MP88123"], "state": ["Madhya Pradesh"]}}]}
+{"id": "kaho_multiple_061", "ground_truth": [{"soil_health_card": {"farmer_id": ["552211"], "state": ["Maharashtra"]}}]}
+{"id": "kaho_multiple_062", "ground_truth": [{"soil_health_card": {"farmer_id": ["PB77001"], "state": ["Punjab"]}}]}
+{"id": "kaho_multiple_063", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["0412998877"], "crop": ["paddy", "rice"], "loss_reason": ["flood"]}}]}
+{"id": "kaho_multiple_064", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["PMFBY22334455"], "crop": ["wheat"], "loss_reason": ["hailstorm"]}}]}
+{"id": "kaho_multiple_065", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["7788990011"], "crop": ["maize", "corn"], "loss_reason": ["drought"]}}]}
+{"id": "kaho_multiple_066", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["5566778899"], "crop": ["cotton"], "loss_reason": ["pest"]}}]}
+{"id": "kaho_multiple_067", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["3344221100"], "crop": ["potato"], "loss_reason": ["unseasonal_rain"]}}]}
+{"id": "kaho_multiple_068", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["9988776655"], "crop": ["paddy", "rice"], "loss_reason": ["flood"]}}]}
+{"id": "kaho_multiple_072", "ground_truth": [{"book_tractor": {"village": ["Shirur"], "hours": [3], "date": ["2026-12-15"]}}]}
+{"id": "kaho_multiple_073", "ground_truth": [{"book_tractor": {"village": ["Dhanauti"], "hours": [8], "date": ["2026-12-21"]}}]}
+{"id": "kaho_multiple_074", "ground_truth": [{"exam_result": {"board": ["BSEB"], "class_level": [10], "roll_number": ["2310456"]}}]}
+{"id": "kaho_multiple_075", "ground_truth": [{"exam_result": {"board": ["CBSE"], "class_level": [12], "roll_number": ["14598732"]}}]}
+{"id": "kaho_multiple_077", "ground_truth": [{"exam_result": {"board": ["MSBSHSE"], "class_level": [10], "roll_number": ["M123456"]}}]}
+{"id": "kaho_multiple_078", "ground_truth": [{"exam_result": {"board": ["WBBSE"], "class_level": [10], "roll_number": ["01234567", "0123 4567"]}}]}
+{"id": "kaho_multiple_080", "ground_truth": [{"exam_result": {"board": ["BSEB"], "class_level": [10], "roll_number": ["4455667"]}}]}
+{"id": "kaho_multiple_081", "ground_truth": [{"scholarship_status": {"application_id": ["BR2025PM0091"], "state": ["Bihar"]}}]}
+{"id": "kaho_multiple_084", "ground_truth": [{"scholarship_status": {"application_id": ["MH24SC9087"], "state": ["Maharashtra"]}}]}
+{"id": "kaho_multiple_087", "ground_truth": [{"order_medicine": {"medicine": ["Allegra 120", "Allegra"], "quantity": [1], "pincode": ["845401"]}}]}
+{"id": "kaho_multiple_088", "ground_truth": [{"mandi_price": {"commodity": ["turmeric"], "market": ["Samastipur"], "date": [""]}}]}
+{"id": "kaho_multiple_089", "ground_truth": [{"book_tractor": {"village": ["Dehri"], "hours": [3], "date": ["2026-12-15"]}}]}
+{"id": "kaho_multiple_090", "ground_truth": [{"exam_result": {"board": ["CBSE"], "class_level": [12], "roll_number": ["22113344"]}}]}
+{"id": "kaho_multiple_091", "ground_truth": [{"vaccination_slots": {"pincode": ["824211"], "vaccine": ["covid"], "date": ["2026-12-23"]}}]}
+{"id": "kaho_multiple_092", "ground_truth": [{"call_ambulance": {"pickup": ["NH 19 Dobhi more", "Dobhi more", "NH 19, Dobhi", "Dobhi"], "emergency_type": ["accident"]}}]}
+{"id": "kaho_multiple_093", "ground_truth": [{"book_doctor_appointment": {"hospital": ["AIIMS Delhi", "AIIMS", "AIIMS New Delhi"], "department": ["cardiology"], "date": ["2027-01-01"], "patient_name": ["Mohammed Irfan", "Mohammad Irfan"]}}]}
+{"id": "kaho_multiple_094", "ground_truth": [{"ayushman_card_status": {"beneficiary_id": ["PMJAY0098123476"]}}]}
+{"id": "kaho_multiple_095", "ground_truth": [{"exam_result": {"board": ["UPMSP"], "class_level": [10], "roll_number": ["3344556"]}}]}
+{"id": "kaho_multiple_096", "ground_truth": [{"scholarship_status": {"application_id": ["RJS20251188"], "state": ["Rajasthan"]}}]}
+{"id": "kaho_multiple_097", "ground_truth": [{"crop_insurance_claim": {"policy_number": ["PMFBY99001122"], "crop": ["mustard"], "loss_reason": ["hailstorm"]}}]}
+{"id": "kaho_multiple_098", "ground_truth": [{"book_tractor": {"village": ["Sonarpur"], "hours": [5], "date": ["2026-12-21"]}}]}
