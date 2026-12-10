@@ -1,6 +1,6 @@
 # PROGRESS: Adaption (Kaho-Karo)
 
-Updated Thu 10 Dec, 5:40 AM IST (data block: seed, train builder, launcher, Kaho-Bench). Times are IST. Update this file after every work block.
+Updated Thu 10 Dec, 6:30 PM IST (key-free block: romanizer, model card, README, submission draft). API key still missing at 5:48 PM. Times are IST. Update this file after every work block.
 Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md and the folder CLAUDE.md), plus the project thread.
 
 ## Decision
@@ -20,6 +20,8 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 - `train_launch.py`: `plan` / `upload` / `recommend` (derived hyperparams, no launch) / `launch` (refuses without `--i-approve-spend`). Config: Llama-3.2-3B-Instruct, SFT, chat format, LoRA, 0 augmentation, max_iterations 2. SDK 0.20.0 has no AutoScientist cost estimate, so the quote still comes from the app
 - **Kaho-Bench** `data/kaho_bench/` (kaho_bench.py): 150 items on 13 held-out functions (health, agriculture, education; asserted no overlap with training functions): 100 single-call (24 simple, 76 multiple), 10 parallel, 40 no-call (20 chit-chat, 20 hard negatives). Langs: hi-Latn 79, hi-Deva 33, mr 17, bn 14, ta-Latn 7. Today fixed at Mon 14 Dec 2026. Self-check: all ground truths pass the official checker; Hindi-script values and wrong enums fail it. eval.py `--data kaho_bench` with per-language scores; BFCL-Hi re-score unchanged (31.19)
 - Thu 10 Dec 5:50 AM: Kaho-Bench baselines (all 150): Llama-3.2-3B **42.00**, Gemma-3-4B 4-bit translate-first **54.00** (results.md). Translate-first drops relative-date words in romanized Hindi; Llama puts Indic script in args
+- Thu 10 Dec 6:30 PM: **`romanize.py`** (item 4 decided: local, free). Latin copies of hi/mr/bn Expand rows ("kal gaya se patna ki tren buk karo"): final and medial schwa deletion, anusvara n/m/ng, candra o, Bengali b; only Indic words change, so Latin values (BSNL, Dolo 650) stay as typed. Tamil skipped (library output unusable). Tested end to end on a fake Expand file through build_train.py (hi-Latn/mr-Latn/bn-Latn rows, completions from seed)
+- Thu 10 Dec 6:30 PM: release drafts with TBD only where a run log is missing: `MODEL_CARD.md` (HF frontmatter, name **Llama-3.2-3B-Kaho-Karo**: Llama 3.2 licence 1.b.i requires "Llama" first in the name, "Built with Llama" and a licence copy, checked on the HF LICENSE.txt), `README.md` (results table, mermaid pipeline diagram, full reproduce commands checked against each script's --help, file table), `SUBMISSION.md` (idea description, Adaption usage, rubric map, links)
 
 ## In progress
 
@@ -30,12 +32,12 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 1. Gate part 3: Expand pilot. `python expand_pilot.py` (estimate), then `--go` (~2 credits [Guess]). Keeps >= 90% literal values. Needs API key. Thu 10 Dec, 4 PM
 2. Gate part 2: training quote <= 500 credits (app launch screen, numbers in QUOTE.md; rows now ~19.5k, mean ~640 tokens English). Thu 10 Dec, 4 PM. Over 500: cut to 12k rows and re-quote
 3. Full Expand: `python expand_pilot.py --tag full --seed data/seed_6k.csv --sample-rate 0.25 --languages hi bn ta te mr gu kn ml pa` (estimate first; ~135 credits [Guess] is over the 10-credit ask line, so it needs Amartya's OK), then `check_expand.py`, then first Visualize findings linked to rows. Thu 10 Dec, 11 PM
-4. Romanized rows: Kaho-Bench is 60% romanized but Expand outputs native script. Decide after the pilot + Kaho-Bench baselines: transliterate a share of the hi/mr/bn/ta Expand rows to Latin locally (free) or ask Expand for romanized `similar_rows`. Thu 10 Dec, 11 PM
-5. `python build_train.py --expanded data/expand_full.csv`, `python train_launch.py upload`, `recommend`, inspect that the prompt arrays parsed as chat turns. Then STOP: Amartya approves the launch. Fri 11 Dec, 10 AM
+4. Romanized rows (code done): after the full Expand, `python romanize.py --expanded data/expand_full.csv --frac 0.5 --out data/expand_full_latn.csv`, eyeball 20 rows. Thu 10 Dec, 11 PM
+5. `python build_train.py --expanded data/expand_full.csv data/expand_full_latn.csv`, `python train_launch.py upload`, `recommend`, inspect that the prompt arrays parsed as chat turns. Then STOP: Amartya approves the launch. Fri 11 Dec, 10 AM
 6. Amartya spot-checks Kaho-Bench (20 random items, esp. mr/bn/ta). Fri 11 Dec, 11 PM
 7. Sat 12 and Sun 13 Dec: HackerRank only. Adaption pauses
 8. Download LoRA, merge, eval on BFCL-Hi (~3.3 h on the M4) and Kaho-Bench vs base and translate-first; pick the checkpoint by our AST score on train_dev + BFCL-Hi, not win rate. Mon 14 Dec
-9. Freeze. HF + Kaggle open weights, model card, README, results.md, Visualize evidence. Tue 15 Dec (clashes with QNX submit 8 PM)
+9. Freeze. Fill every TBD in MODEL_CARD.md, README.md, SUBMISSION.md from run logs; HF + Kaggle open weights (ship the Llama 3.2 LICENSE with them); Visualize screenshots in docs/; repo public. Tue 15 Dec (clashes with QNX submit 8 PM)
 10. Final rubric check, submission text to Amartya by Wed 16 Dec 6 PM; Amartya submits on HackCulture by Wed 16 Dec, 10 PM. No edits after submit. Hard close Thu 17 Dec, 11:59 PM
 
 ## Rules (official page, checked Thu 10 Dec)
@@ -59,3 +61,5 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 - OK to spend ~135 credits [Guess; exact number comes from the estimate] on the full Expand (9 languages, sample_rate 0.25). By Thu 10 Dec, 6 PM
 - Kaho-Bench provenance: items were drafted by Claude in a colloquial style, not collected from people. Spot-check ~20 items (fix any unnatural phrasing) so the README can say "drafted with an LLM, checked by the author". By Fri 11 Dec, 11 PM
 - Approve the training launch (`python train_launch.py launch --dataset-id ... --i-approve-spend`) after the quote. By Fri 11 Dec, 10 AM
+- Pick the code licence for the repo (suggest Apache-2.0; weights stay Llama 3.2 licence) and make the repo public before submit. By Tue 15 Dec, 9 PM
+- Hugging Face and Kaggle logins (`huggingface-cli login`, Kaggle API token in ~/.kaggle/kaggle.json) for the weight upload. By Mon 14 Dec, 9 PM
