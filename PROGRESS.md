@@ -1,6 +1,6 @@
 # PROGRESS: Adaption (Kaho-Karo)
 
-Updated Thu 10 Dec, 5:25 AM IST by the project thread (audit of files, git log, official page). Times are IST. Update this file after every work block.
+Updated Thu 10 Dec, 5:40 AM IST (data block: seed, train builder, launcher, Kaho-Bench). Times are IST. Update this file after every work block.
 Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md and the folder CLAUDE.md), plus the project thread.
 
 ## Decision
@@ -13,22 +13,29 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 - Mon 7 Dec 8:15 PM: Llama-3.2-3B full BFCL-Hi run 31.19 (gate part 1, accepted Thu 10 Dec)
 - Mon 7 Dec 9:20 PM: Gemma-3-4B 4-bit translate-first 47.06 on a 441-item sample (gate part 4: PASS, under 58)
 - results.md with the gate table and error analysis (57% of AST failures put Hindi in args; 583/875 irrelevance failures are spurious calls)
-- 200-row seed data generator, Expand audit script (check_expand.py, self-test 128/128), expand_pilot.py written
-- QUOTE.md with the numbers for the training quote (20k rows, LoRA SFT on Llama-3.2-3B)
-- Private repo XSoloLevelerX/kaho-karo (last commit Mon 7 Dec 9:14 PM)
-- Thu 10 Dec: official rules rechecked on hackculture.io (see "Rules" below)
+- Expand audit script (check_expand.py), QUOTE.md, private repo XSoloLevelerX/kaho-karo, rules rechecked Thu 10 Dec
+- Thu 10 Dec 5:30 AM: **6,000 English seed rows** `data/seed_6k.csv` (gen_data.py v2): 43 functions over travel, payments, bills, govt, utilities, finance, shopping; 3-4 phrasings each; lakh/crore/₹/IFSC/PIN/vehicle-number values; per-row "today"; 1,018 no-call rows (449 chit-chat + 569 hard negatives = function not offered); 489 parallel rows; ~25% rows with renamed functions; 5,357 distinct queries (max 3 repeats). Validator: 0 problems (every call parses, offered function, required args, enums, types, ASCII values). Pilot re-cut to the same distribution (`data/seed_pilot.csv`, 200 rows)
+- `expand_pilot.py --tag`: same script does the pilot and the full Expand; uploads each distinct query once
+- `build_train.py`: seed + Expand output -> `data/train.jsonl` (prompt = [system BFCL tool prompt + today's date, user], completion from the seed, never from Expand) + fixed dev split `data/train_dev.jsonl` (288 seed rows + their translations) for picking checkpoints by our own AST score. English-only: 5,712 train rows, mean 639 tokens (p95 894, max 1,031, Llama tokenizer)
+- `train_launch.py`: `plan` / `upload` / `recommend` (derived hyperparams, no launch) / `launch` (refuses without `--i-approve-spend`). Config: Llama-3.2-3B-Instruct, SFT, chat format, LoRA, 0 augmentation, max_iterations 2. SDK 0.20.0 has no AutoScientist cost estimate, so the quote still comes from the app
+- **Kaho-Bench** `data/kaho_bench/` (kaho_bench.py): 150 items on 13 held-out functions (health, agriculture, education; asserted no overlap with training functions): 100 single-call (24 simple, 76 multiple), 10 parallel, 40 no-call (20 chit-chat, 20 hard negatives). Langs: hi-Latn 79, hi-Deva 33, mr 17, bn 14, ta-Latn 7. Today fixed at Mon 14 Dec 2026. Self-check: all ground truths pass the official checker; Hindi-script values and wrong enums fail it. eval.py `--data kaho_bench` with per-language scores; BFCL-Hi re-score unchanged (31.19)
+
+## In progress
+
+- Kaho-Bench baselines running locally (no credits): Llama-3.2-3B base, then Gemma-3-4B 4-bit translate-first. Log `runs_kaho_bench.log`
 
 ## Remaining, in order
 
-1. Gate part 3: Expand pilot (`python expand_pilot.py`, then `--go`, ~2 credits) keeps 90% or more of literal values. Needs the API key. Thu 10 Dec, 4 PM
-2. Gate part 2: training quote 500 credits or less (app launch screen). Thu 10 Dec, 4 PM. Over 500: cut to 12k rows and re-quote
-3. Generate 6,000 English seed rows (only 200 exist), run the full Expand (~13.5k rows, ~135 credits [Guess]), first Visualize findings linked to rows. Thu 10 Dec, 11 PM
-4. Launch AutoScientist training run 1 (runs for hours, fine during HackerRank prep). Fri 11 Dec, 10 AM
-5. Kaho-Bench: 150 human-style requests (romanized, code-mixed, unseen services). Fri 11 Dec, 11 PM
-6. Sat 12 and Sun 13 Dec: HackerRank only. Adaption pauses
-7. Download LoRA, merge, eval on BFCL-Hi (~3.3 h on the M4) and Kaho-Bench vs base and translate-first. Mon 14 Dec
-8. Freeze. HF + Kaggle open weights, model card, README, results.md, Visualize evidence. Tue 15 Dec (clashes with QNX submit 8 PM)
-9. Attend AMA 2 (Wed 16 Dec 6 PM), then submit on HackCulture by Wed 16 Dec, 10 PM. No edits after submit. Hard close Thu 17 Dec, 11:59 PM
+1. Gate part 3: Expand pilot. `python expand_pilot.py` (estimate), then `--go` (~2 credits [Guess]). Keeps >= 90% literal values. Needs API key. Thu 10 Dec, 4 PM
+2. Gate part 2: training quote <= 500 credits (app launch screen, numbers in QUOTE.md; rows now ~19.5k, mean ~640 tokens English). Thu 10 Dec, 4 PM. Over 500: cut to 12k rows and re-quote
+3. Full Expand: `python expand_pilot.py --tag full --seed data/seed_6k.csv --sample-rate 0.25 --languages hi bn ta te mr gu kn ml pa` (estimate first; ~135 credits [Guess] is over the 10-credit ask line, so it needs Amartya's OK), then `check_expand.py`, then first Visualize findings linked to rows. Thu 10 Dec, 11 PM
+4. Romanized rows: Kaho-Bench is 60% romanized but Expand outputs native script. Decide after the pilot + Kaho-Bench baselines: transliterate a share of the hi/mr/bn/ta Expand rows to Latin locally (free) or ask Expand for romanized `similar_rows`. Thu 10 Dec, 11 PM
+5. `python build_train.py --expanded data/expand_full.csv`, `python train_launch.py upload`, `recommend`, inspect that the prompt arrays parsed as chat turns. Then STOP: Amartya approves the launch. Fri 11 Dec, 10 AM
+6. Amartya spot-checks Kaho-Bench (20 random items, esp. mr/bn/ta). Fri 11 Dec, 11 PM
+7. Sat 12 and Sun 13 Dec: HackerRank only. Adaption pauses
+8. Download LoRA, merge, eval on BFCL-Hi (~3.3 h on the M4) and Kaho-Bench vs base and translate-first; pick the checkpoint by our AST score on train_dev + BFCL-Hi, not win rate. Mon 14 Dec
+9. Freeze. HF + Kaggle open weights, model card, README, results.md, Visualize evidence. Tue 15 Dec (clashes with QNX submit 8 PM)
+10. Final rubric check, submission text to Amartya by Wed 16 Dec 6 PM; Amartya submits on HackCulture by Wed 16 Dec, 10 PM. No edits after submit. Hard close Thu 17 Dec, 11:59 PM
 
 ## Rules (official page, checked Thu 10 Dec)
 
@@ -46,5 +53,8 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 
 ## Needs Amartya
 
-- Adaption API key in .env as ADAPTION_API_KEY (hackathon credits only, no top-ups). By Thu 10 Dec, 12 PM
-- Screenshot the AutoScientist launch-screen quote with the QUOTE.md numbers. Do NOT launch. By Thu 10 Dec, 12 PM
+- Adaption API key in `.env` as `ADAPTION_API_KEY` (hackathon credits only, no top-ups). Then run `set -a; . ./.env; set +a; python expand_pilot.py` and paste the estimate. By Thu 10 Dec, 12 PM
+- Screenshot the AutoScientist launch-screen quote with the QUOTE.md numbers (Llama-3.2-3B-Instruct, SFT, LoRA, ~19.5k rows, ~650 tokens/row, 2 iterations, 0 augmentation). Do NOT launch. By Thu 10 Dec, 12 PM
+- OK to spend ~135 credits [Guess; exact number comes from the estimate] on the full Expand (9 languages, sample_rate 0.25). By Thu 10 Dec, 6 PM
+- Kaho-Bench provenance: items were drafted by Claude in a colloquial style, not collected from people. Spot-check ~20 items (fix any unnatural phrasing) so the README can say "drafted with an LLM, checked by the author". By Fri 11 Dec, 11 PM
+- Approve the training launch (`python train_launch.py launch --dataset-id ... --i-approve-spend`) after the quote. By Fri 11 Dec, 10 AM

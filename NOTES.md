@@ -32,3 +32,11 @@
 - Amartya chose GO with Kaho-Karo. Part 1 (31.19 vs 33.8) accepted as reproduced: inside the council's +/- 4 band; paper's aggregation is unstated.
 - Part 4 PASS (47.06). Parts 2 (quote) and 3 (Expand pilot) still need the API key and the app screenshot. Fallback to Niyam only if the quote stays over 500 at 12k rows or Expand keeps < 90%.
 - Official page rechecked: Visualize use is a judged criterion; we haven't used it yet.
+
+## Thu 10 Dec, ~5:40 AM IST: data block (no API key yet, nothing spent)
+- gen_data.py v2 -> data/seed_6k.csv. Choices: 20% no-call rows because BFCL-Hi is 39% irrelevance and Llama fails 583/875 of them by calling anyway; half are hard negatives (real request, function withheld). ~25% renamed functions (camelCase, namespace, prefix) so the model reads docs, not names (Hammer idea from the council notes). Each English query used at most 3 times (duplicate rate is a data-quality stat Adaption looks at).
+- Date bug fixed before generating: "next Saturday" was being written for the coming Saturday 4 days away; now "this/on <day>" for the coming one, "next <day>" only for +7.
+- Docs (select-columns): a prompt cell may be a chat-turn JSON array, and SDK 0.20.0 `autoscientist.create` has `data_format="chat"` (default for raw). So training prompts keep the BFCL system turn separate, same as eval.py. [Guess] that raw-mode training applies it as system + user; check after `train_launch.py upload`.
+- SDK 0.20.0 has `autoscientist.recommend_hyperparams` (no launch) but still no cost estimate for training.
+- Kaho-Bench: 13 held-out functions (health, agriculture, education), 150 items, BFCL layout. Provenance: drafted by Claude, to be spot-checked by Amartya; say so in the README. Checker behaviour verified: case-insensitive, rejects Devanagari values and wrong enums.
+- Kaho-Bench is ~60% romanized. Expand translate outputs native script only (ISO 639-1 codes), so romanized training rows need a separate step (open item 4 in PROGRESS.md).
