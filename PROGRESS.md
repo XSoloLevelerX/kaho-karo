@@ -19,10 +19,11 @@ Sessions seen: Cursor/Claude Code sessions in this folder (they write NOTES.md a
 - `build_train.py`: seed + Expand output -> `data/train.jsonl` (prompt = [system BFCL tool prompt + today's date, user], completion from the seed, never from Expand) + fixed dev split `data/train_dev.jsonl` (288 seed rows + their translations) for picking checkpoints by our own AST score. English-only: 5,712 train rows, mean 639 tokens (p95 894, max 1,031, Llama tokenizer)
 - `train_launch.py`: `plan` / `upload` / `recommend` (derived hyperparams, no launch) / `launch` (refuses without `--i-approve-spend`). Config: Llama-3.2-3B-Instruct, SFT, chat format, LoRA, 0 augmentation, max_iterations 2. SDK 0.20.0 has no AutoScientist cost estimate, so the quote still comes from the app
 - **Kaho-Bench** `data/kaho_bench/` (kaho_bench.py): 150 items on 13 held-out functions (health, agriculture, education; asserted no overlap with training functions): 100 single-call (24 simple, 76 multiple), 10 parallel, 40 no-call (20 chit-chat, 20 hard negatives). Langs: hi-Latn 79, hi-Deva 33, mr 17, bn 14, ta-Latn 7. Today fixed at Mon 14 Dec 2026. Self-check: all ground truths pass the official checker; Hindi-script values and wrong enums fail it. eval.py `--data kaho_bench` with per-language scores; BFCL-Hi re-score unchanged (31.19)
+- Thu 10 Dec 5:50 AM: Kaho-Bench baselines (all 150): Llama-3.2-3B **42.00**, Gemma-3-4B 4-bit translate-first **54.00** (results.md). Translate-first drops relative-date words in romanized Hindi; Llama puts Indic script in args
 
 ## In progress
 
-- Kaho-Bench baselines running locally (no credits): Llama-3.2-3B base, then Gemma-3-4B 4-bit translate-first. Log `runs_kaho_bench.log`
+- (none)
 
 ## Remaining, in order
 

@@ -13,8 +13,8 @@
 
 | Model | Overall (v2, item-weighted, 6 cats) | AST only (4 cats) | simple | multiple | parallel | parallel_multiple | relevance | irrelevance | Kaho-Bench |
 |---|---|---|---|---|---|---|---|---|---|
-| Llama-3.2-3B-Instruct (paper: 33.81) | 31.19 | 27.79 | 21.71 | 30.28 | 0.00 | 4.17 | 95.12 | 33.37 | not built |
-| Gemma-3-4B-it 4-bit, translate-first (441-item sample) | 47.06 (re-weighted) | 24.64 | 33.33 | 20.83 | 0.00 | 16.67 | 58.54 | 83.33 | not built |
+| Llama-3.2-3B-Instruct (paper: 33.81) | 31.19 | 27.79 | 21.71 | 30.28 | 0.00 | 4.17 | 95.12 | 33.37 | 42.00 |
+| Gemma-3-4B-it 4-bit, translate-first (441-item sample) | 47.06 (re-weighted) | 24.64 | 33.33 | 20.83 | 0.00 | 16.67 | 58.54 | 83.33 | 54.00 (4-bit, full 150) |
 | Kaho-Karo (ours) | after training | | | | | | | | |
 
 95% CI on the Llama overall: about +/- 1.9 points (binomial, n=2,251).
@@ -32,3 +32,20 @@
 - The same Gemma model translates the user turn to English, then makes the call in BFCL prompt mode. Sample: 120 items each from simple, multiple and irrelevance, plus all of parallel (16), parallel_multiple (24) and relevance (41). Per-category accuracy is re-weighted by the full category sizes.
 - We used the 4-bit build because the bf16 download stalled on the Mac. 4-bit may cost a point or two [Guess]. Even +5 points of sampling error and quantisation keeps it under 58.
 - Translation fixes the Hindi-value problem on simple calls (33 vs Llama 22), but multi-function selection stays weak (21). Irrelevance is strong (83), so Kaho-Karo has to keep its "no call" behaviour high.
+
+## Kaho-Bench baselines (Thu 10 Dec, 5:50 AM IST; 150 items, all run; runs/kb-*.score.json)
+
+Held-out health, agriculture and education functions, never in training. Items drafted by Claude in a colloquial style, pending the author's spot-check. Today fixed at 2026-12-14. Same harness and checker as BFCL-Hi; the date line is added to the system prompt.
+
+| Model | Overall | simple (24) | multiple (76) | parallel (4) | parallel_multiple (6) | irrelevance (40) | hi-Latn (79) | hi-Deva (33) | mr (17) | bn (14) | ta-Latn (7) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Llama-3.2-3B-Instruct | 42.00 | 33.33 | 32.89 | 25.0 | 50.0 | 65.0 | 46.84 | 30.30 | 29.4 | 57.1 | 42.86 |
+| Gemma-3-4B-it 4-bit, translate-first | 54.00 | 50.00 | 40.79 | 0.0 | 16.67 | 92.5 | 55.70 | 57.58 | 41.2 | 50.0 | 57.14 |
+| Kaho-Karo (ours) | after training | | | | | | | | | | |
+
+mr and bn are pooled across scripts (mr: 13 Latin + 4 Devanagari; bn: 12 Latin + 2 Bengali). 95% CI on an overall score at n=150 is about +/- 8 points (binomial), and per-language cells are small, so read them as direction only.
+
+What fails:
+- Llama: 73 of 100 call items fail; 17 of those put Indic script into args (e.g. `department='बच्चे के डॉक्टर'`). 14 of 40 no-call items get a call anyway.
+- Translate-first: 66 of 100 call items fail, only 1 with Indic script. The translation step drops or blurs details, e.g. "parso" (day after tomorrow) vanishes from "mummy ke liye PMCH me aankh ka checkup chahiye parso" so the date comes out as today. Strong on no-call (92.5).
+- Translate-first needs two generations per request; `mean_secs_per_item` (about 3 s) counts only the call step, so its real latency is higher. Not measured yet.
