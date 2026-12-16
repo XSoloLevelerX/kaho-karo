@@ -21,19 +21,19 @@ Kaho-Bench: 150 held-out items. BFCL-Hi: the public Hindi function-calling set (
 
 | Model | Kaho-Bench overall | BFCL-Hi overall |
 |---|---|---|
-| Qwen3.5-4B (base, 4-bit) | 49.33 | TBD |
+| Qwen3.5-4B (base, 4-bit) | 49.33 | 39.39* |
 | Gemma-3-4B-it translate-first (4-bit) | 54.00 | 47.06 (441-item stratified sample, re-weighted) |
 | Llama-3.2-3B-Instruct (first base we tried) | 42.00 | 31.19 |
-| **Qwen3.5-4B-Kaho-Karo** (base 4-bit + this adapter) | **76.67** | TBD |
+| **Qwen3.5-4B-Kaho-Karo** (base 4-bit + this adapter) | **76.67** | **59.79*** |
 
-Per-language and per-category tables, confidence intervals and an error analysis are in [results.md](results.md).
+\* Both Qwen BFCL-Hi numbers use the same 261-item stratified sample (60 per category, seed 0), re-weighted to the full 2,251. Per-language and per-category tables, confidence intervals and an error analysis are in [results.md](results.md).
 
 ## Training data
 
 - **Seed:** 3,000 English rows from `gen_data.py` (2,645 distinct queries) over 43 Indian-service functions (travel, payments and banking, bills, government, utilities, finance calculators, shopping). Every row has its own "today" and relative dates ("parso", "next Friday"), and amounts in lakh and crore. 26% of rows need no call (chit-chat, or the needed function withheld), 10% are two parallel calls, and about 25% rename the functions (camelCase, namespace, prefix).
 - **Adaption Adaptive Data, Expand:** translates the user query into Hindi, Marathi, Bengali and Tamil. The target call always comes from the English seed, so translation cannot corrupt an answer. `check_expand.py` checks that literal argument values (PNR numbers, IFSC codes, amounts) survive: 2,044 of 2,046 kept (99.9%). The two misses: a PAN number transliterated, and 6687 written in Bengali digits.
 - **Romanized copies:** `romanize.py` adds Latin-script copies of about half of the hi, mr and bn rows, the way people type on a phone ("kal gaya se patna ki tren buk karo"). It runs locally with rule-based schwa deletion.
-- **Visualize:** not used for this run (the training set was finalised before launch).
+- **Visualize:** run in the Adaption app on the training set (train_lean) on Wed 16 Dec, chat 9968d7d5-e2da-44a9-a8a9-fbe0d1778f23, chart saved under Measure > Custom charts. On its 5,000-row sample: English 2,623, Hindi 996, no-call rows 23.56%. The no-call share is close to the 26% planned in the seed, and English is about half the sample.
 - **Final mix:** 7,172 training rows: English 2,863, Hindi 1,265, Hinglish (hi-Latn) 631, Marathi 688, mr-Latn 342, Bengali 665, bn-Latn 330, Tamil 388. Plus 343 dev rows held out by row-ID hash.
 
 The prompt format matches BFCL prompt mode: the BFCL system prompt with the function docs, plus a "Today's date is ..." line. Qwen3.5's chat template is used with thinking off (an empty think block before the answer).

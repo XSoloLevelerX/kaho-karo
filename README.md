@@ -7,16 +7,22 @@ A LoRA fine-tune of Qwen3.5-4B that turns Hindi, Hinglish, Marathi, Bengali and 
 
 ## Results
 
-Kaho-Bench has 150 held-out items. BFCL-Hi covers all 2,251 items. Qwen runs are 4-bit mlx with thinking off. Scoring uses the official `bfcl_eval` AST checker in prompt mode with greedy decoding.
+Kaho-Bench has 150 held-out items. BFCL-Hi is the 2,251-item public set; the Qwen rows use a 261-item stratified sample (60 per category, seed 0), re-weighted to the full 2,251. Qwen runs are 4-bit mlx with thinking off. Scoring uses the official `bfcl_eval` AST checker in prompt mode with greedy decoding.
 
 | Model | Kaho-Bench | BFCL-Hi |
 |---|---|---|
-| Qwen3.5-4B (base, 4-bit) | 49.33 | TBD |
+| Qwen3.5-4B (base, 4-bit) | 49.33 | 39.39* |
 | Gemma-3-4B-it translate-first (4-bit) | 54.00 | 47.06* |
 | Llama-3.2-3B-Instruct (first base tried) | 42.00 | 31.19 |
-| **Qwen3.5-4B-Kaho-Karo** | **76.67** | TBD |
+| **Qwen3.5-4B-Kaho-Karo** | **76.67** | **59.79*** |
 
-\* BFCL-Hi translate-first is a 441-item stratified sample, re-weighted to the full set. Every number comes from `runs/*.score.json`.
+\* BFCL-Hi sample runs: translate-first 441 items, both Qwen rows the same 261-item stratified sample (60 per category, seed 0), re-weighted to the full 2,251. Llama is the full set. Every number comes from `runs/*.score.json`.
+
+## Use of Adaption
+
+- Adaptive Data, Expand: hi, mr, bn, ta translations of the 3,000-row seed, 34 credits.
+- AutoScientist: run b4510675-be76-4b81-863a-02019261e470, 3 iterations, 0 credits (free voucher).
+- Visualize: run in the Adaption app on the training set (train_lean) on Wed 16 Dec, chat 9968d7d5-e2da-44a9-a8a9-fbe0d1778f23, chart saved under Measure > Custom charts. On its 5,000-row sample: English 2,623, Hindi 996, no-call rows 23.56%. The no-call share is close to the 26% planned in the seed, and English is about half the sample.
 
 ## How it is built
 

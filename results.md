@@ -15,8 +15,10 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Llama-3.2-3B-Instruct (paper: 33.81) | 31.19 | 27.79 | 21.71 | 30.28 | 0.00 | 4.17 | 95.12 | 33.37 | 42.00 |
 | Gemma-3-4B-it 4-bit, translate-first (441-item sample) | 47.06 (re-weighted) | 24.64 | 33.33 | 20.83 | 0.00 | 16.67 | 58.54 | 83.33 | 54.00 (4-bit, full 150) |
-| Qwen3.5-4B 4-bit, thinking off (new base, Tue 15 Dec) | not run yet | | | | | | | | 49.33 (4-bit, full 150) |
-| **Qwen3.5-4B-Kaho-Karo** (base 4-bit + adapter) | running (subset) | | | | | | | | **76.67** (4-bit, full 150) |
+| Qwen3.5-4B 4-bit, thinking off (new base; 261-item sample, re-weighted) | 39.39 | 35.62* | 28.33 | 41.67 | 25.00 | 45.83 | 75.61 | 38.33 | 49.33 (4-bit, full 150) |
+| **Qwen3.5-4B-Kaho-Karo** (base 4-bit + adapter; same 261-item sample, re-weighted) | **59.79** | 46.25* | 41.67 | 50.00 | 50.00 | 45.83 | 73.17 | 76.67 | **76.67** (4-bit, full 150) |
+
+*AST-only on the sample, not re-weighted. Both Qwen rows use the same 261 items (60 per category, seed 0; parallel 16, parallel_multiple 24 and relevance 41 are all their items), so the comparison is paired. Raw sample accuracy: 42.53 to 57.47. Sources: runs/bh60-qwen-base.score.json, runs/bh60-qwen-kaho.score.json.
 
 95% CI on the Llama overall: about +/- 1.9 points (binomial, n=2,251).
 
