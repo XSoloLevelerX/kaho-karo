@@ -36,6 +36,7 @@ def drop_schwa(word, script):
 
 def romanize_word(word, lang):
     script = SCRIPTS[lang]
+    word = word.replace("\u0965", ".").replace("\u0964", ".")  # danda / double danda -> full stop, not "|"
     word = drop_schwa(word, script)
     # anusvara reads "m" only before p/ph/b/bh/m, else "n" (hain, mangao): swap it for chandrabindu (-> "n")
     word = re.sub("\u0902(?![\u092a-\u092e])", "\u0901", word)

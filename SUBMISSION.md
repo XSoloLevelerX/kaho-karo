@@ -4,25 +4,25 @@ Fill every TBD from a run log, then paste into the form. Exact form fields are [
 
 ## Idea description
 
-Hundreds of millions of Indians type to their phones in Hindi, Hinglish or their own language. Sunita Devi runs a kirana shop in Gaya. She writes "kal subah Gaya se Patna ki train dekho" or "बिजली का बिल भर दो". Small open models fail her. On BFCL-Hi, the Hindi function-calling benchmark, Llama-3.2-3B scores 31.19. In 57% of its failed simple and multiple calls it writes Hindi script into argument values the API can't use, and it calls a function when it should decline. The usual workaround is to translate to English first and then call. That pipeline (Gemma-3-4B) scores 47.06, but it doubles latency and loses meaning ("parso" becomes nothing).
+Hundreds of millions of Indians type to their phones in Hindi, Hinglish or their own language. Sunita Devi runs a kirana shop in Gaya. She writes "kal subah Gaya se Patna ki train dekho" or "बिजली का बिल भर दो". Small open models fail her. On Kaho-Bench, our 150 held-out Indian requests, Qwen3.5-4B scores 49.33. Llama-3.2-3B scores 42.00, and in 57% of its failed calls on BFCL-Hi it writes Hindi script into argument values an API can't use. The usual workaround is to translate to English first and then call. That pipeline (Gemma-3-4B) scores 54.00, but it adds a second model call and loses meaning ("parso" becomes nothing).
 
-Kaho-Karo ("say it, get it done") is Llama-3.2-3B fine-tuned with Adaption to go straight from Hindi, Hinglish and 8 other Indian languages to correct calls for Indian services. That covers trains, bills, UPI, ration and pension status, reminders, and saying no when no function fits.
+Qwen3.5-4B-Kaho-Karo ("say it, get it done") is Qwen3.5-4B fine-tuned with Adaption to go straight from Hindi, Hinglish, Marathi, Bengali and Tamil to correct calls for Indian services. That covers trains, bills, UPI, ration and pension status, reminders, and saying no when no function fits.
 
-- BFCL-Hi: 31.19 → TBD (translate-first 47.06)
-- Kaho-Bench, 150 held-out requests about health, farming and education with functions never seen in training: 42.00 → TBD (translate-first 54.00)
+- Kaho-Bench, 150 held-out requests about health, farming and education with functions never seen in training: 49.33 → **76.67** (+27.3 points; translate-first 54.00). Saying no when no function fits: 47.5 → 97.5
+- BFCL-Hi: TBD → TBD
 
 ## How we used Adaption
 
-- **Adaptive Data, Expand:** 6,000 English seed rows over 43 Indian-service functions were translated into 9 languages (TBD rows). The target call always comes from the seed, so translation can't break an answer. `check_expand.py` measured TBD% of argument values kept.
+- **Adaptive Data, Expand:** a 3,000-row English seed over 43 Indian-service functions, translated into Hindi, Marathi, Bengali and Tamil (3,006 translated rows, 34 credits). The target call always comes from the seed, so translation can't break an answer. `check_expand.py` measured 2,044 of 2,046 literal argument values kept (99.9%). Final set: 7,172 rows with romanized copies.
 - **Visualize:** TBD. Findings, each linked to rows, and what we changed because of them.
-- **AutoScientist:** SFT with LoRA on Llama-3.2-3B-Instruct, TBD iterations. The checkpoint was chosen by our own AST score on a held-out dev split and BFCL-Hi, not by win rate.
+- **AutoScientist:** SFT with LoRA on Qwen/Qwen3.5-4B, run b4510675-be76-4b81-863a-02019261e470, 3 of 3 iterations, 0 credits. Its judge's best win rate was 0.61 against a 0.70 target, so it stopped on the iteration cap. It moved our requested 1 epoch at 1e-5 to 2 epochs at 5e-5 (rank 16, alpha 32). We measured the released adapter with our own AST checker, not the win rate.
 
 ## Rubric map
 
 | Criterion | Evidence |
 |---|---|
-| Improvement over baseline | results.md: base vs translate-first vs ours on BFCL-Hi (2,251 items) and Kaho-Bench (150), official checker, CIs |
-| Dataset quality and originality | Seed design (relative dates, lakh/crore, 20% no-call, renamed functions), value-survival check, romanized copies, Visualize findings |
+| Improvement over baseline | results.md: base vs translate-first vs ours on Kaho-Bench (150) and BFCL-Hi, official checker, CIs |
+| Dataset quality and originality | Seed design (relative dates, lakh/crore, 26% no-call, renamed functions), 99.9% value survival, romanized copies, Visualize findings |
 | Real-world impact | Sunita persona; one call instead of translate-then-call; held-out health, agri and education services |
 | Use of Adaptive Data, AutoScientist, Visualize | Section above, with screenshots in `docs/` (TBD) |
 | Open release quality | HF and Kaggle weights, model card, reproducible README, Kaho-Bench released |
@@ -31,4 +31,4 @@ Kaho-Karo ("say it, get it done") is Llama-3.2-3B fine-tuned with Adaption to go
 
 - Hugging Face: TBD
 - Kaggle: TBD
-- Repo: TBD (must be public before submit)
+- Repo: https://github.com/XSoloLevelerX/kaho-karo (must be public before submit)

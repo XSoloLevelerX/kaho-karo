@@ -36,6 +36,8 @@ def main(a):
     if not a.go:
         print("estimate only; rerun with --go to spend credits")
         return
+    if a.max_credits is not None and est.estimated_credits_consumed > a.max_credits:
+        sys.exit(f"Refusing: estimate {est.estimated_credits_consumed} > --max-credits {a.max_credits}")
 
     run = client.datasets.translate(ds.dataset_id, sample_rate=a.sample_rate, languages=a.languages,
                                     idempotency_key=f"kaho-karo-{a.tag}-{'-'.join(a.languages)}-{a.sample_rate}")
@@ -70,4 +72,5 @@ if __name__ == "__main__":
     p.add_argument("--sample-rate", type=float, default=1.0)
     p.add_argument("--tag", default="pilot", help="names the output files and the idempotency key")
     p.add_argument("--go", action="store_true", help="actually run the translation (spends credits)")
+    p.add_argument("--max-credits", type=float, help="with --go: stop before spending if the estimate is higher")
     main(p.parse_args())

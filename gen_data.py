@@ -455,8 +455,10 @@ if __name__ == "__main__":
     p.add_argument("--rows", type=int, default=200)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out", default="data/seed_pilot.csv")
+    p.add_argument("--irrelevance-frac", type=float, default=0.20, help="nominal; repeat caps push the realised share lower")
+    p.add_argument("--parallel-frac", type=float, default=0.07)
     a = p.parse_args()
-    rows = build(a.rows, a.seed)
+    rows = build(a.rows, a.seed, irrelevance_frac=a.irrelevance_frac, parallel_frac=a.parallel_frac)
     with open(a.out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()

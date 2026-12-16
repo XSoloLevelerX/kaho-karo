@@ -18,6 +18,12 @@ from bfcl_eval.model_handler.utils import system_prompt_pre_processing_chat_mode
 from bfcl_eval.utils import _func_doc_language_specific_pre_processing
 
 
+# Qwen3.5's chat template renders a final assistant turn as "<think>\n\n</think>\n\n" + content, the same prefix
+# eval.py gets with enable_thinking=False. --empty-think writes it into the completion explicitly: a no-op under that
+# template (it re-parses the empty block), and a safeguard if the trainer concatenates raw text instead.
+EMPTY_THINK = "<think>\n\n</think>\n\n"
+
+
 def is_dev(row_id, dev_frac):
     return int(hashlib.sha1(row_id.encode()).hexdigest(), 16) % 10_000 < dev_frac * 10_000
 
@@ -44,7 +50,7 @@ def main(a):
             s = seed.loc[rid]
             row = {"row_id": rid, "lang": lang, "service": s["service"],
                    "prompt": messages(q, json.loads(s["functions"]), s["today"], rid),
-                   "completion": s["completion"]}
+                   "completion": (EMPTY_THINK if a.empty_think else "") + s["completion"]}
             split = "dev" if is_dev(rid, a.dev_frac) else "train"
             (fd if split == "dev" else ft).write(json.dumps(row, ensure_ascii=False) + "\n")
             n[(split, lang)] += 1
@@ -60,4 +66,5 @@ if __name__ == "__main__":
     p.add_argument("--expanded", nargs="*", help="check_expand-format CSVs (row_id, target_language_code, query)")
     p.add_argument("--dev-frac", type=float, default=0.05)
     p.add_argument("--out", default="data/train.jsonl")
+    p.add_argument("--empty-think", action="store_true", help="prefix completions with an empty Qwen think block")
     main(p.parse_args())

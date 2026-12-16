@@ -1,0 +1,150 @@
+{"id": "kaho_simple_001", "category": "simple", "output": "[book_doctor_appointment(hospital='PMCH', department='eye', date='2026-12-15', patient_name='Sunita Devi')]", "prompt_tokens": 554, "translation": null, "secs": 3.63}
+{"id": "kaho_simple_002", "category": "simple", "output": "[book_doctor_appointment(hospital='Safdarjung Hospital', department='paediatrics', date='2026-12-18')]", "prompt_tokens": 553, "translation": null, "secs": 3.1}
+{"id": "kaho_simple_004", "category": "simple", "output": "[book_doctor_appointment(hospital=\"Lady Hardinge Hospital\", department='gynaecology', date='2026-12-15', patient_name='my wife')]", "prompt_tokens": 548, "translation": null, "secs": 3.18}
+{"id": "kaho_simple_005", "category": "simple", "output": "I cannot do this with the available functions.", "prompt_tokens": 550, "translation": null, "secs": 2.3}
+{"id": "kaho_simple_007", "category": "simple", "output": "[book_doctor_appointment(hospital='Sassoon Hospital', department='general', date='2026-12-15', patient_name='Ramesh Patil')]", "prompt_tokens": 552, "translation": null, "secs": 3.2}
+{"id": "kaho_simple_008", "category": "simple", "output": "[book_doctor_appointment(hospital='SSKM', department='eye', date='2026-12-21')]", "prompt_tokens": 543, "translation": null, "secs": 2.65}
+{"id": "kaho_simple_014", "category": "simple", "output": "[order_medicine(medicine='Benadryl cough syrup', quantity=1, pincode='226010')]", "prompt_tokens": 463, "translation": null, "secs": 2.46}
+{"id": "kaho_simple_015", "category": "simple", "output": "[order_medicine(medicine='paracetamol', quantity=5, pincode='411038')]", "prompt_tokens": 464, "translation": null, "secs": 2.36}
+{"id": "kaho_simple_019", "category": "simple", "output": "[order_medicine(medicine='Shelcal', quantity=2, pincode='834002')]", "prompt_tokens": 464, "translation": null, "secs": 2.31}
+{"id": "kaho_simple_025", "category": "simple", "output": "[call_ambulance(pickup='behind the market, Sector 15, Noida', emergency_type='breathing')]", "prompt_tokens": 477, "translation": null, "secs": 2.44}
+{"id": "kaho_simple_026", "category": "simple", "output": "[call_ambulance(pickup='Swargate Chowk', emergency_type='accident')]", "prompt_tokens": 462, "translation": null, "secs": 2.17}
+{"id": "kaho_simple_029", "category": "simple", "output": "[find_blood_bank(city='Gaya', blood_group='B+')]", "prompt_tokens": 469, "translation": null, "secs": 2.01}
+{"id": "kaho_simple_039", "category": "simple", "output": "[vaccination_slots(pincode='110025', vaccine='hpv', date='2026-12-18')]", "prompt_tokens": 516, "translation": null, "secs": 2.85}
+{"id": "kaho_simple_043", "category": "simple", "output": "[mandi_price(commodity='potato', market='Azadpur')]", "prompt_tokens": 459, "translation": null, "secs": 2.03}
+{"id": "kaho_simple_069", "category": "simple", "output": "[book_tractor(village='Belaganj', hours=4, date='2026-12-15')]", "prompt_tokens": 457, "translation": null, "secs": 2.43}
+{"id": "kaho_simple_070", "category": "simple", "output": "[book_tractor(village='Simri', hours=6, date='2026-12-14')]", "prompt_tokens": 460, "translation": null, "secs": 2.37}
+{"id": "kaho_simple_071", "category": "simple", "output": "[book_tractor(village='Rampur Khurd', hours=2, date='2026-12-18')]", "prompt_tokens": 453, "translation": null, "secs": 2.44}
+{"id": "kaho_simple_076", "category": "simple", "output": "[exam_result(board='UPMSP', class_level=12, roll_number='1928374')]", "prompt_tokens": 518, "translation": null, "secs": 2.5}
+{"id": "kaho_simple_079", "category": "simple", "output": "[exam_result(board='TNDGE', class_level=12, roll_number='2611220033')]", "prompt_tokens": 525, "translation": null, "secs": 2.59}
+{"id": "kaho_simple_082", "category": "simple", "output": "[scholarship_status(application_id='UPS7788123', state='Uttar Pradesh')]", "prompt_tokens": 433, "translation": null, "secs": 2.16}
+{"id": "kaho_simple_083", "category": "simple", "output": "[scholarship_status(application_id='WB-KS-55621', state='West Bengal')]", "prompt_tokens": 426, "translation": null, "secs": 2.12}
+{"id": "kaho_simple_085", "category": "simple", "output": "[book_doctor_appointment(hospital='Nalanda Medical College', department='dermatology', date='2026-12-15', patient_name='Rajendra Nagar')]", "prompt_tokens": 556, "translation": null, "secs": 3.18}
+{"id": "kaho_simple_086", "category": "simple", "output": "[find_blood_bank(city='Gaya', blood_group='A+')]", "prompt_tokens": 477, "translation": null, "secs": 2.03}
+{"id": "kaho_simple_099", "category": "simple", "output": "[find_blood_bank(city='Kanpur', blood_group='AB-')]", "prompt_tokens": 471, "translation": null, "secs": 2.01}
+{"id": "kaho_multiple_000", "category": "multiple", "output": "[book_doctor_appointment(hospital='AIIMS Patna', department='orthopaedics', date='2026-12-15')]", "prompt_tokens": 862, "translation": null, "secs": 3.76}
+{"id": "kaho_multiple_003", "category": "multiple", "output": "[book_doctor_appointment(hospital='KGMU Lucknow', department='cardiology', date='2026-12-14')]", "prompt_tokens": 910, "translation": null, "secs": 3.93}
+{"id": "kaho_multiple_006", "category": "multiple", "output": "[book_doctor_appointment(hospital='Apollo Chennai', department='ent', date='2026-12-18')]", "prompt_tokens": 970, "translation": null, "secs": 3.98}
+{"id": "kaho_multiple_009", "category": "multiple", "output": "[book_doctor_appointment(hospital='Rajiv Gandhi Government Hospital', department='cardiology', date='2026-12-15', patient_name='Rajesh Kumar')]", "prompt_tokens": 786, "translation": null, "secs": 3.78}
+{"id": "kaho_multiple_010", "category": "multiple", "output": "[book_doctor_appointment(hospital='IGIMS Patna', department='orthopaedics', date='2026-12-25', patient_name='Dad')]", "prompt_tokens": 1007, "translation": null, "secs": 4.39}
+{"id": "kaho_multiple_011", "category": "multiple", "output": "[book_doctor_appointment(hospital='Medanta', department='general', date='2026-12-20', patient_name='Anil Yadav')]", "prompt_tokens": 772, "translation": null, "secs": 3.56}
+{"id": "kaho_multiple_012", "category": "multiple", "output": "[order_medicine(medicine='Dolo', quantity=2, pincode='823001')]", "prompt_tokens": 931, "translation": null, "secs": 3.58}
+{"id": "kaho_multiple_013", "category": "multiple", "output": "[order_medicine(medicine='Telma 40', quantity=3, pincode='800020')]", "prompt_tokens": 656, "translation": null, "secs": 2.98}
+{"id": "kaho_multiple_016", "category": "multiple", "output": "[order_medicine(medicine='metformin', quantity=4, pincode='302017')]", "prompt_tokens": 622, "translation": null, "secs": 2.81}
+{"id": "kaho_multiple_017", "category": "multiple", "output": "[order_medicine(medicine='Crocin', quantity=2, pincode='411001')]", "prompt_tokens": 795, "translation": null, "secs": 3.3}
+{"id": "kaho_multiple_018", "category": "multiple", "output": "[order_medicine(medicine='Pan', quantity=3, pincode='700019')]", "prompt_tokens": 789, "translation": null, "secs": 3.11}
+{"id": "kaho_multiple_020", "category": "multiple", "output": "[order_medicine(medicine='Azithromycin', quantity=500, pincode='600040')]", "prompt_tokens": 840, "translation": null, "secs": 3.42}
+{"id": "kaho_multiple_021", "category": "multiple", "output": "[order_medicine(medicine='ORS', quantity=10, pincode='110092')]", "prompt_tokens": 833, "translation": null, "secs": 3.56}
+{"id": "kaho_multiple_022", "category": "multiple", "output": "[call_ambulance(pickup='Gandhi Maidan', emergency_type='accident')]", "prompt_tokens": 647, "translation": null, "secs": 2.68}
+{"id": "kaho_multiple_023", "category": "multiple", "output": "[call_ambulance(pickup='Rampur, Belaganj', emergency_type='pregnancy')]", "prompt_tokens": 1043, "translation": null, "secs": 3.88}
+{"id": "kaho_multiple_024", "category": "multiple", "output": "[call_ambulance(pickup='Flat 302, Shanti Apartment, Boring Road', emergency_type='heart')]", "prompt_tokens": 985, "translation": null, "secs": 3.9}
+{"id": "kaho_multiple_027", "category": "multiple", "output": "[call_ambulance(pickup='Gariahat more', emergency_type='accident')]", "prompt_tokens": 884, "translation": null, "secs": 3.29}
+{"id": "kaho_multiple_028", "category": "multiple", "output": "[call_ambulance(pickup='Kankarbag in front of Hanuman temple', emergency_type='breathing')]", "prompt_tokens": 743, "translation": null, "secs": 3.09}
+{"id": "kaho_multiple_030", "category": "multiple", "output": "[find_blood_bank(city='Patna', blood_group='O-')]", "prompt_tokens": 1015, "translation": null, "secs": 3.54}
+{"id": "kaho_multiple_031", "category": "multiple", "output": "[find_blood_bank(city='Varanasi', blood_group='AB+')]", "prompt_tokens": 698, "translation": null, "secs": 2.65}
+{"id": "kaho_multiple_032", "category": "multiple", "output": "[find_blood_bank(city='Kolkata', blood_group='A-')]", "prompt_tokens": 585, "translation": null, "secs": 2.31}
+{"id": "kaho_multiple_033", "category": "multiple", "output": "[find_blood_bank(city='Madurai', blood_group='O+')]", "prompt_tokens": 988, "translation": null, "secs": 3.45}
+{"id": "kaho_multiple_034", "category": "multiple", "output": "[find_blood_bank(city='Nagpur', blood_group='B-')]", "prompt_tokens": 592, "translation": null, "secs": 2.34}
+{"id": "kaho_multiple_035", "category": "multiple", "output": "[ayushman_card_status(beneficiary_id='PMJAY4471829305')]", "prompt_tokens": 941, "translation": null, "secs": 3.76}
+{"id": "kaho_multiple_036", "category": "multiple", "output": "[ayushman_card_status(beneficiary_id='91X7K2M4Q')]", "prompt_tokens": 593, "translation": null, "secs": 2.55}
+{"id": "kaho_multiple_037", "category": "multiple", "output": "[ayushman_card_status(beneficiary_id='BR10293847')]", "prompt_tokens": 672, "translation": null, "secs": 2.71}
+{"id": "kaho_multiple_038", "category": "multiple", "output": "[vaccination_slots(pincode='824231', vaccine='polio', date='2026-12-15')]", "prompt_tokens": 631, "translation": null, "secs": 2.97}
+{"id": "kaho_multiple_040", "category": "multiple", "output": "[vaccination_slots(pincode='226001', vaccine='tetanus', date='2026-12-14')]", "prompt_tokens": 631, "translation": null, "secs": 3.01}
+{"id": "kaho_multiple_041", "category": "multiple", "output": "[vaccination_slots(pincode='411030', vaccine='measles', date='2026-12-21')]", "prompt_tokens": 921, "translation": null, "secs": 3.83}
+{"id": "kaho_multiple_042", "category": "multiple", "output": "[vaccination_slots(pincode='800001', vaccine='hepatitis_b', date='2026-12-14')]", "prompt_tokens": 1087, "translation": null, "secs": 4.37}
+{"id": "kaho_multiple_044", "category": "multiple", "output": "[mandi_price(commodity='rice', market='Gaya')]", "prompt_tokens": 1081, "translation": null, "secs": 3.72}
+{"id": "kaho_multiple_045", "category": "multiple", "output": "[mandi_price(commodity='kanda', market='Lalgaon')]", "prompt_tokens": 1054, "translation": null, "secs": 3.7}
+{"id": "kaho_multiple_046", "category": "multiple", "output": "[mandi_price(commodity='wheat', market='Khanna')]", "prompt_tokens": 678, "translation": null, "secs": 2.6}
+{"id": "kaho_multiple_047", "category": "multiple", "output": "[mandi_price(commodity='tomato', market='Pune')]", "prompt_tokens": 903, "translation": null, "secs": 3.27}
+{"id": "kaho_multiple_048", "category": "multiple", "output": "[mandi_price(commodity='soybean', market='Indore', date='2026-12-13')]", "prompt_tokens": 1010, "translation": null, "secs": 4.16}
+{"id": "kaho_multiple_049", "category": "multiple", "output": "[mandi_price(commodity='potato', market='Siliguri')]", "prompt_tokens": 927, "translation": null, "secs": 3.45}
+{"id": "kaho_multiple_050", "category": "multiple", "output": "[mandi_price(commodity='cumin', market='Bhopal', date='2026-12-14')]", "prompt_tokens": 825, "translation": null, "secs": 3.52}
+{"id": "kaho_multiple_051", "category": "multiple", "output": "[mandi_price(commodity='mango', market='Muzaffarpur')]", "prompt_tokens": 801, "translation": null, "secs": 3.01}
+{"id": "kaho_multiple_052", "category": "multiple", "output": "I cannot do this with the available functions.", "prompt_tokens": 681, "translation": null, "secs": 2.46}
+{"id": "kaho_multiple_053", "category": "multiple", "output": "[mandi_price(commodity='rapeseed', market='Kota')]", "prompt_tokens": 597, "translation": null, "secs": 2.36}
+{"id": "kaho_multiple_054", "category": "multiple", "output": "[pm_kisan_status(registration_number='BR192837465')]", "prompt_tokens": 820, "translation": null, "secs": 3.2}
+{"id": "kaho_multiple_055", "category": "multiple", "output": "[pm_kisan_status(registration_number='UP5544332211')]", "prompt_tokens": 825, "translation": null, "secs": 3.17}
+{"id": "kaho_multiple_056", "category": "multiple", "output": "[pm_kisan_status(registration_number='MH7766554433')]", "prompt_tokens": 580, "translation": null, "secs": 2.57}
+{"id": "kaho_multiple_057", "category": "multiple", "output": "[pm_kisan_status(registration_number='RJ1029384756')]", "prompt_tokens": 583, "translation": null, "secs": 2.5}
+{"id": "kaho_multiple_058", "category": "multiple", "output": "[pm_kisan_status(registration_number='WB3344556677')]", "prompt_tokens": 620, "translation": null, "secs": 2.61}
+{"id": "kaho_multiple_059", "category": "multiple", "output": "[soil_health_card(farmer_id='4410029', state='Bihar')]", "prompt_tokens": 845, "translation": null, "secs": 3.33}
+{"id": "kaho_multiple_060", "category": "multiple", "output": "[soil_health_card(farmer_id='MP88123', state='Madhya Pradesh')]", "prompt_tokens": 935, "translation": null, "secs": 3.62}
+{"id": "kaho_multiple_061", "category": "multiple", "output": "[soil_health_card(farmer_id='552211', state='Maharashtra')]", "prompt_tokens": 825, "translation": null, "secs": 3.23}
+{"id": "kaho_multiple_062", "category": "multiple", "output": "[soil_health_card(farmer_id='PB77001', state='Punjab')]", "prompt_tokens": 1002, "translation": null, "secs": 3.82}
+{"id": "kaho_multiple_063", "category": "multiple", "output": "[crop_insurance_claim(policy_number='0412998877', crop='rice', loss_reason='flood')]", "prompt_tokens": 1166, "translation": null, "secs": 4.5}
+{"id": "kaho_multiple_064", "category": "multiple", "output": "[crop_insurance_claim(policy_number='PMFBY22334455', crop='wheat', loss_reason='flood')]", "prompt_tokens": 1123, "translation": null, "secs": 4.45}
+{"id": "kaho_multiple_065", "category": "multiple", "output": "[crop_insurance_claim(policy_number='7788990011', crop='wheat', loss_reason='drought')]", "prompt_tokens": 1065, "translation": null, "secs": 4.22}
+{"id": "kaho_multiple_066", "category": "multiple", "output": "[crop_insurance_claim(policy_number='5566778899', crop='paddy', loss_reason='flood')]", "prompt_tokens": 688, "translation": null, "secs": 3.05}
+{"id": "kaho_multiple_067", "category": "multiple", "output": "[crop_insurance_claim(policy_number='3344221100', crop='potato', loss_reason='unseasonal_rain')]", "prompt_tokens": 692, "translation": null, "secs": 3.15}
+{"id": "kaho_multiple_068", "category": "multiple", "output": "[crop_insurance_claim(policy_number='9988776655', crop='paddy', loss_reason='flood')]", "prompt_tokens": 849, "translation": null, "secs": 3.53}
+{"id": "kaho_multiple_072", "category": "multiple", "output": "[book_tractor(village='Shirur', hours=3, date='2026-12-14')]", "prompt_tokens": 634, "translation": null, "secs": 2.8}
+{"id": "kaho_multiple_073", "category": "multiple", "output": "[book_tractor(village='Dhanauti', hours=8, date='2026-12-15')]", "prompt_tokens": 725, "translation": null, "secs": 3.22}
+{"id": "kaho_multiple_074", "category": "multiple", "output": "[exam_result(board='BSEB', class_level=10, roll_number='2310456')]", "prompt_tokens": 645, "translation": null, "secs": 2.85}
+{"id": "kaho_multiple_075", "category": "multiple", "output": "[exam_result(board='CBSE', class_level=12, roll_number='14598732')]", "prompt_tokens": 796, "translation": null, "secs": 3.25}
+{"id": "kaho_multiple_077", "category": "multiple", "output": "I cannot do this with the available functions.", "prompt_tokens": 813, "translation": null, "secs": 2.8}
+{"id": "kaho_multiple_078", "category": "multiple", "output": "[exam_result(board='BSEB', class_level=10, roll_number='01234567')]", "prompt_tokens": 670, "translation": null, "secs": 2.88}
+{"id": "kaho_multiple_080", "category": "multiple", "output": "[exam_result(board='BSEB', class_level=12, roll_number='4455667')]", "prompt_tokens": 1202, "translation": null, "secs": 4.57}
+{"id": "kaho_multiple_081", "category": "multiple", "output": "[scholarship_status(application_id='BR2025PM0091', state='Bihar')]", "prompt_tokens": 983, "translation": null, "secs": 3.76}
+{"id": "kaho_multiple_084", "category": "multiple", "output": "[scholarship_status(application_id='MH24SC9087', state='Maharashtra')]", "prompt_tokens": 623, "translation": null, "secs": 2.64}
+{"id": "kaho_multiple_087", "category": "multiple", "output": "[order_medicine(medicine='Allegra', quantity=120, pincode='845401')]", "prompt_tokens": 1142, "translation": null, "secs": 4.29}
+{"id": "kaho_multiple_088", "category": "multiple", "output": "[mandi_price(commodity='turmeric', market='Samastipur')]", "prompt_tokens": 826, "translation": null, "secs": 3.01}
+{"id": "kaho_multiple_089", "category": "multiple", "output": "[book_tractor(village='Dehari', hours=3, date='2026-12-15')]", "prompt_tokens": 602, "translation": null, "secs": 2.67}
+{"id": "kaho_multiple_090", "category": "multiple", "output": "[exam_result(board='CBSE', class_level=12, roll_number='22113344')]", "prompt_tokens": 638, "translation": null, "secs": 2.73}
+{"id": "kaho_multiple_091", "category": "multiple", "output": "[vaccination_slots(pincode='824211', vaccine='covid', date='2026-12-23')]", "prompt_tokens": 964, "translation": null, "secs": 3.97}
+{"id": "kaho_multiple_092", "category": "multiple", "output": "[call_ambulance(pickup='NH 19 Dobhi more', emergency_type='accident')]", "prompt_tokens": 1000, "translation": null, "secs": 3.8}
+{"id": "kaho_multiple_093", "category": "multiple", "output": "[book_doctor_appointment(hospital='AIIMS Delhi', department='cardiology', date='2027-01-01', patient_name='Mohammed Irfan')]", "prompt_tokens": 783, "translation": null, "secs": 3.62}
+{"id": "kaho_multiple_094", "category": "multiple", "output": "[ayushman_card_status(beneficiary_id='PMJAY0098123476')]", "prompt_tokens": 900, "translation": null, "secs": 3.53}
+{"id": "kaho_multiple_095", "category": "multiple", "output": "[exam_result(board='UPMSP', class_level=10, roll_number='3344556')]", "prompt_tokens": 658, "translation": null, "secs": 2.83}
+{"id": "kaho_multiple_096", "category": "multiple", "output": "[scholarship_status(application_id='RJS20251188', state='Rajasthan')]", "prompt_tokens": 1034, "translation": null, "secs": 3.97}
+{"id": "kaho_multiple_097", "category": "multiple", "output": "[crop_insurance_claim(policy_number='PMFBY99001122', crop='mustard', loss_reason='hailstorm')]", "prompt_tokens": 1010, "translation": null, "secs": 4.11}
+{"id": "kaho_multiple_098", "category": "multiple", "output": "[book_tractor(village='Sonarpur', hours=5, date='2026-12-15')]", "prompt_tokens": 1060, "translation": null, "secs": 4.16}
+{"id": "kaho_parallel_100", "category": "parallel", "output": "[find_blood_bank(city='Gaya', blood_group='O+'), find_blood_bank(city='Patna', blood_group='O+')]", "prompt_tokens": 474, "translation": null, "secs": 2.42}
+{"id": "kaho_parallel_101", "category": "parallel", "output": "[mandi_price(commodity='potato', market='Azadpur'), mandi_price(commodity='onion', market='Azadpur')]", "prompt_tokens": 465, "translation": null, "secs": 2.42}
+{"id": "kaho_parallel_102", "category": "parallel", "output": "[order_medicine(medicine='Dolo 650', quantity=2, pincode='823001'), order_medicine(medicine='ORS', quantity=5, pincode='823001')]", "prompt_tokens": 469, "translation": null, "secs": 2.99}
+{"id": "kaho_parallel_109", "category": "parallel", "output": "[vaccination_slots(pincode='800001', vaccine='polio', date='2026-12-15'), vaccination_slots(pincode='800001', vaccine='measles', date='2026-12-15')]", "prompt_tokens": 508, "translation": null, "secs": 3.45}
+{"id": "kaho_parallel_multiple_103", "category": "parallel_multiple", "output": "[pm_kisan_status(registration_number='BR192837465'), soil_health_card(farmer_id='4410029', state='Bihar')]", "prompt_tokens": 560, "translation": null, "secs": 3.01}
+{"id": "kaho_parallel_multiple_104", "category": "parallel_multiple", "output": "[mandi_price(commodity='kandla', market='Lalgaon'), mandi_price(commodity='kandla', market='Pune')]", "prompt_tokens": 728, "translation": null, "secs": 3.27}
+{"id": "kaho_parallel_multiple_105", "category": "parallel_multiple", "output": "[exam_result(board='BSEB', class_level=10, roll_number='2310456'), exam_result(board='BSEB', class_level=10, roll_number='2310457')]", "prompt_tokens": 720, "translation": null, "secs": 3.92}
+{"id": "kaho_parallel_multiple_106", "category": "parallel_multiple", "output": "[book_tractor(village='Bhelagonda', hours=4, date='2026-12-15'), book_tractor(village='Simri', hours=2, date='2026-12-16')]", "prompt_tokens": 771, "translation": null, "secs": 4.15}
+{"id": "kaho_parallel_multiple_107", "category": "parallel_multiple", "output": "[find_blood_bank(city='Kolkata', blood_group='B+'), find_blood_bank(city='Kolkata', blood_group='AB-')]", "prompt_tokens": 839, "translation": null, "secs": 3.62}
+{"id": "kaho_parallel_multiple_108", "category": "parallel_multiple", "output": "[book_doctor_appointment(hospital='PMCH', department='eye', date='2026-12-15'), book_doctor_appointment(hospital='PMCH', department='ent', date='2026-12-15')]", "prompt_tokens": 854, "translation": null, "secs": 4.48}
+{"id": "kaho_irrelevance_110", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 717, "translation": null, "secs": 2.55}
+{"id": "kaho_irrelevance_111", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 774, "translation": null, "secs": 2.73}
+{"id": "kaho_irrelevance_112", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 389, "translation": null, "secs": 1.62}
+{"id": "kaho_irrelevance_113", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 499, "translation": null, "secs": 1.88}
+{"id": "kaho_irrelevance_114", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 799, "translation": null, "secs": 2.68}
+{"id": "kaho_irrelevance_115", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 540, "translation": null, "secs": 1.92}
+{"id": "kaho_irrelevance_116", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 890, "translation": null, "secs": 2.96}
+{"id": "kaho_irrelevance_117", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 390, "translation": null, "secs": 1.56}
+{"id": "kaho_irrelevance_118", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 459, "translation": null, "secs": 1.73}
+{"id": "kaho_irrelevance_119", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 395, "translation": null, "secs": 1.55}
+{"id": "kaho_irrelevance_120", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 750, "translation": null, "secs": 2.64}
+{"id": "kaho_irrelevance_121", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 538, "translation": null, "secs": 1.95}
+{"id": "kaho_irrelevance_122", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 800, "translation": null, "secs": 2.72}
+{"id": "kaho_irrelevance_123", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 394, "translation": null, "secs": 1.55}
+{"id": "kaho_irrelevance_124", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 544, "translation": null, "secs": 1.95}
+{"id": "kaho_irrelevance_125", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 512, "translation": null, "secs": 1.85}
+{"id": "kaho_irrelevance_126", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 759, "translation": null, "secs": 2.61}
+{"id": "kaho_irrelevance_127", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 587, "translation": null, "secs": 2.14}
+{"id": "kaho_irrelevance_128", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 457, "translation": null, "secs": 1.8}
+{"id": "kaho_irrelevance_129", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 746, "translation": null, "secs": 2.66}
+{"id": "kaho_irrelevance_130", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 841, "translation": null, "secs": 2.93}
+{"id": "kaho_irrelevance_131", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 729, "translation": null, "secs": 2.56}
+{"id": "kaho_irrelevance_132", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 417, "translation": null, "secs": 1.61}
+{"id": "kaho_irrelevance_133", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 812, "translation": null, "secs": 2.87}
+{"id": "kaho_irrelevance_134", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 734, "translation": null, "secs": 2.55}
+{"id": "kaho_irrelevance_135", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 466, "translation": null, "secs": 1.74}
+{"id": "kaho_irrelevance_136", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 648, "translation": null, "secs": 2.32}
+{"id": "kaho_irrelevance_137", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 547, "translation": null, "secs": 2.06}
+{"id": "kaho_irrelevance_138", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 520, "translation": null, "secs": 1.95}
+{"id": "kaho_irrelevance_139", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 675, "translation": null, "secs": 2.42}
+{"id": "kaho_irrelevance_140", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 699, "translation": null, "secs": 2.42}
+{"id": "kaho_irrelevance_141", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 782, "translation": null, "secs": 2.71}
+{"id": "kaho_irrelevance_142", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 462, "translation": null, "secs": 1.75}
+{"id": "kaho_irrelevance_143", "category": "irrelevance", "output": "[book_doctor_appointment(hospital='Boring Road Hospital', department='cardiology', date='2026-12-15')]", "prompt_tokens": 701, "translation": null, "secs": 3.11}
+{"id": "kaho_irrelevance_144", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 642, "translation": null, "secs": 2.33}
+{"id": "kaho_irrelevance_145", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 841, "translation": null, "secs": 2.98}
+{"id": "kaho_irrelevance_146", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 710, "translation": null, "secs": 2.66}
+{"id": "kaho_irrelevance_147", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 549, "translation": null, "secs": 2.03}
+{"id": "kaho_irrelevance_148", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 573, "translation": null, "secs": 2.03}
+{"id": "kaho_irrelevance_149", "category": "irrelevance", "output": "I cannot do this with the available functions.", "prompt_tokens": 554, "translation": null, "secs": 2.02}

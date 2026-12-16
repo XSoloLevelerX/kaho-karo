@@ -1,0 +1,385 @@
+original_prompt,original_completion,enhanced_prompt,enhanced_completion,target_language,target_language_code,translation_join_id
+Phone mummy please.,[run_call_contact(contact_name='Mummy')],,,original,original,01550adb-749f-447a-bd27-086e5662b382
+मेरे अंतिम 3 लेन-देन दिखाएं।,[pay.mini_statement(count=3)],,,Hindi,hi,c3d8cc26-aedc-4504-86ff-652a6ef2cedb
+"मेरे क्रेडिट कार्ड जिसका अंत 4852 है, में ₹2,50,000 का भुगतान करें।",मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,c8399605-799e-4012-854d-42277d2cc77d
+"I lost my debit card ending 8234, block it now.","[pay.block_card(card_last4='8234', card_type='debit')]",,,original,original,02fe8c9a-435a-4047-b32a-a35f99bc40d4
+"Wifi bill Rs 239 for BSNL account 2341275677, pay it.","[broadband_bill_pay(account_id='2341275677', provider='BSNL', amount=239)]",,,original,original,03c64782-6ded-4882-9539-457812f97698
+"If I put Rs 1200 in an FD at 7.25% for 1 years, how much will I get?","[fdMaturity(principal=1200, annual_rate=7.25, years=1)]",,,original,original,045d5e30-378b-4407-a475-210682b42681
+"NEFT के माध्यम से 2,500 रुपये खाता संख्या 72221943552 में IFSC HDFC0002345 के साथ भेजें।",मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,e489f8a6-8df1-47fb-97db-6439e6fd660a
+Set an alarm for 8:15 pm.,[set_alarm(time='20:15')],,,original,original,052b6a1d-f422-4bdc-9077-06e55687f3f6
+UAN 104228140763 के लिए EPF शेष जांचें।,epf_balance(uan='104228140763'),,,Hindi,hi,dc53067b-de9f-4886-935f-d48838a68cef
+"Sun Direct recharge 1,260 rupees, subscriber ID 0516218252.","[dth_recharge(subscriber_id='0516218252', operator='Sun Direct', amount=1260)]",,,original,original,07563aef-b7d1-4c64-a78e-0daca999c6d7
+मुझे 6 नवंबर को सुबह 7 बजे दूध का बिल चुकाने की याद दिलाएं।,"[set_reminder(text='दूध का बिल चुकाएं', date='2026-11-06', time='07:00')]",,,Hindi,hi,a5cdc6d7-3b71-47b5-8954-c61f60dfc0b0
+8388823137 पर एक SMS भेजें जिसमें लिखा हो: 'जब आप свобод हों तो मुझे कॉल करें।',"[send_sms(mobile='8388823137', message='जब आप свобод हों तो मुझे कॉल करें')]",,,Hindi,hi,8d700354-92f6-4c25-b5a1-b54b7b53db4a
+मुझे पिछले 5 लेन-देन का मिनी स्टेटमेंट दें।,मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,f04641ec-19e4-495e-a1e1-675f96585344
+Pay the Bhopal water bill of Rs 2310 for connection W34335141.,"[water_bill_pay(connection_id='W34335141', city='Bhopal', amount=2310)]",,,original,original,0a1489de-ba1a-4751-8fa2-3eb4e7d3a590
+What is the capital of Uttar Pradesh?,I cannot do this with the available functions.,,,original,original,0afd50d1-9eec-43e3-9432-712c54ac0f1a
+मुझे 3 किलो आलू घर पर डिलीवर करवाने हैं।,मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,77b3130f-52cb-4481-a838-6aed4597f19b
+Put 299 rupees on mobile number 8778048277.,"[mobile_recharge(mobile='8778048277', amount=299)]",,,original,original,0c9301dc-c06c-4868-baa0-b2c579669b04
+What does UPI stand for?,I cannot do this with the available functions.,,,original,original,0d7ba714-a5b4-4688-a7d2-488f12a88e50
+Phone Suresh Patel please.,[call_contact(contact_name='Suresh Patel')],,,original,original,0e861791-1410-47ea-b34c-756b7b66e09c
+Which language is spoken most in Odisha?,I cannot do this with the available functions.,,,original,original,0e929645-ff24-4b06-9f3e-470c71d05ae5
+परसों सुबह 6:30 बजे दूध का बिल जमा करने के लिए एक अनुस्मारक सेट करें।,"[set_reminder(text='दूध का बिल जमा करें', date='2026-09-18', time='06:30')]",,,Hindi,hi,733e086f-436c-4cc8-a3d7-ef91e5e88857
+"I need to go from Varanasi to Bhubaneswar today, show me sleeper trains.","[train_search(source='Varanasi', destination='Bhubaneswar', date='2026-12-31', travel_class='SL')]",,,original,original,0f7e3357-98cb-4612-8082-0d075a71ed33
+Check ration card MA4456497022 status in Maharashtra.,"[ration_card_status(ration_card_number='MA4456497022', state='Maharashtra')]",,,original,original,0fb4cfa0-c062-4eca-87e2-342bea631d23
+"₹2,50,000 के ऋण पर 9.25 प्रतिशत की दर से 3 वर्षों के लिए EMI क्या होगी?","[get_loan_emi(principal=250000, annual_rate=9.25, months=36)]",,,Hindi,hi,b12e6de2-3a47-467e-915b-ff33f3be7d84
+आज से एक सप्ताह बाद रांची से सूरत के लिए एक स्लीपर बस खोजें।,"[bus_search(source='रांची', destination='सूरत', date='2026-12-24', seat_type='स्लीपर')]",,,Hindi,hi,f022fcf5-13a5-40d8-b0ea-fcf21514b06b
+Any sleeper buses Guwahati to Muzaffarpur on May 2?,"[do_bus_search(source='Guwahati', destination='Muzaffarpur', date='2027-05-02', seat_type='sleeper')]",,,original,original,12102cbf-195d-4207-9c98-acc9b37402f0
+What is the status of my PNR 2892184011?,[pnr_status(pnr='2892184011')],,,original,original,12612f86-cd6a-48fc-81f4-ce1d3940b523
+What is the history of Muzaffarpur?,I cannot do this with the available functions.,,,original,original,1381b956-62b0-4ddf-8847-aee788e8451c
+"If I put 15 thousand rupees in an FD at 7.5% for 2 years, how much will I get. Also, fD maturity for two and a half lakh rupees, 7.0 percent, 5 years.","[fd_maturity(principal=15000, annual_rate=7.5, years=2), fd_maturity(principal=250000, annual_rate=7.0, years=5)]",,,original,original,150529f2-80a2-4dd0-aa42-ab9e1ac37472
+"I need to go from Dehradun to Surat on 22 February, show me 2AC trains.","[run_train_search(source='Dehradun', destination='Surat', date='2027-02-22', travel_class='2A')]",,,original,original,1647e307-9caf-4ed6-be9f-bd45c7f3a378
+"क्या मेरी माँ का पेंशन आ गया है? लाभार्थी आईडी 241543592, गुजरात।","citizen.pension_status(beneficiary_id='241543592', state='Gujarat')",,,Hindi,hi,9657c8e1-96be-4ef6-87a7-b40498dde44a
+"IMPS के माध्यम से 20 लाख रुपये खाता संख्या 027132160211, IFSC कोड BARB0GAYAXX पर भेजें और NEFT के माध्यम से 2.5 लाख रुपये खाता संख्या 40873597155, IFSC CNRB0002468 पर भेजें।","do_bank_transfer(account_number='027132160211', ifsc='BARB0GAYAXX', amount=2000000), do_bank_transfer(account_number='40873597155', ifsc='CNRB0002468', amount=250000)",,,Hindi,hi,90d91407-e84c-49c7-aa78-fe0c909d4c8b
+"UPI 15 lakh rupees to my wife, note groceries.","[upi_send(payee='Wife', amount=1500000, note='groceries')]",,,original,original,17da68f2-eaf5-4d33-b88e-2a023c72c0b2
+Bengaluru weather for on Wednesday.,"[weather_forecast(city='Bengaluru', date='2026-07-08')]",,,original,original,18cb47b7-8867-42f7-8a11-fe9e88d72bdf
+Tell me a fun fact about Ahmedabad.,I cannot do this with the available functions.,,,original,original,1c0a61fc-e66a-4566-8cd6-08373d261a50
+"IMPS के माध्यम से 7500 रुपये 984555143972 पर भेजें, IFSC कोड ICIC0006789 है।",मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,7ee16eba-a7f0-40ec-baae-52997958fc1e
+Any traffic challan on PB32DY6638?,[vehicle_challan_check(vehicle_number='PB32DY6638')],,,original,original,1d3bd887-913a-4686-93ac-edb1d014b97f
+What is the 24 carat gold rate in Jaipur today?,I cannot do this with the available functions.,,,original,original,1d4ee341-9aaf-41bd-81f8-48b78d9361f9
+"Send a UPI request of 7,500 rupees to Anjali Das for the tuition.","[upi_request(payer='Anjali Das', amount=7500, note='tuition')]",,,original,original,1e5c8779-1971-4e1a-bf9b-80c616d904f9
+कोची में संपत्ति PT2205561 के लिए एक करोड़ रुपये का संपत्ति कर जमा करें।,"[property_tax_pay(property_id='PT2205561', city='Kochi', amount=10000000)]",,,Hindi,hi,6d457e2e-b7d6-4e7e-8d7d-cc44428e8703
+क्या 2 मई को गुवाहाटी से मुजफ्फरपुर के लिए कोई स्लीपर बस उपलब्ध है?,"[do_bus_search(source='Guwahati', destination='Muzaffarpur', date='2027-05-02', seat_type='sleeper')]",,,Hindi,hi,12102cbf-195d-4207-9c98-acc9b37402f0
+Call mummy.,[call_contact(contact_name='Mummy')],,,original,original,230048ec-ca08-44d9-a060-63c3ee9dd7e3
+Show 2AC trains Guwahati to Varanasi for a week from today.,I cannot do this with the available functions.,,,original,original,236addaa-e1f7-4853-84c6-270890fd1e71
+"यात्रा के लिए फातिमा बेगम को 2,500 रुपये का UPI अनुरोध भेजें।","upiRequest(payer='फातिमा बेगम', amount=2500, note='यात्रा')",,,Hindi,hi,857e40e2-a050-439d-ad37-e2522414aebc
+Why do people celebrate Baisakhi?,I cannot do this with the available functions.,,,original,original,24099d1f-64b7-491f-9694-5f963b64cf1e
+मीना कुमारी को कॉल करें।,[call_contact(contact_name='मीना कुमारी')],,,Hindi,hi,911d3cce-81d4-464a-86ae-3347dc4da5b1
+"3 वर्षों के लिए 14.5 प्रतिशत की दर पर ₹2,500 के ऋण की मासिक किश्त (EMI) क्या होगी?","loan_emi(principal=2500, annual_rate=14.5, months=36)",,,Hindi,hi,a4cef5ac-fd6d-4be6-b1cf-5b2ff4378702
+"Remind me today at 11 am to pay school fees and wake me at 10:30 at night, label it gym.","[setReminder(text='pay school fees', date='2026-07-25', time='11:00'), set_alarm_v2(time='22:30', label='gym')]",,,original,original,26dac847-7383-47fd-83ca-2f9e273290d4
+"SIP 10,000 rupees monthly, 20 years, 10.0 percent, final value?","[sip_calculator(monthly_amount=10000, expected_return=10.0, years=20)]",,,original,original,273ab387-f51b-4c89-be53-c6f1c40f95c5
+"If I put 20 lakh rupees in an FD at 7.0% for 3 years, how much will I get?","[fd_maturity(principal=2000000, annual_rate=7.0, years=3)]",,,original,original,27bd374a-417a-4f2c-80d4-55ef3e7f3e51
+"खाता संख्या 68872995055, IFSC BARB0GAYAXX में ढाई लाख रुपये स्थानांतरित करें।","utils.bank_transfer(account_number='68872995055', ifsc='BARB0GAYAXX', amount=250000)",,,Hindi,hi,d80c6ffe-e408-443a-b034-e57cd68f8911
+मुजफ्फरपुर का इतिहास क्या है?,मैं उपलब्ध फ़ंक्शंस के साथ यह कार्य नहीं कर सकता।,,,Hindi,hi,1381b956-62b0-4ddf-8847-aee788e8451c
+मेरे मेट्रो कार्ड 201690838650 में 500 रुपये रिचार्ज करें और KA08JZ4270 पर कोई ट्रैफिक चालान तो नहीं है?,"metro_card_recharge(card_number='201690838650', amount=500), vehicle_challan_check(vehicle_number='KA08JZ4270')",,,Hindi,hi,73773615-6b23-4929-8731-883e5c59434f
+"BSNL खाता 2341275677 के लिए वाईफाई बिल 239 रुपये है, इसे चुकाएं।","broadband_bill_pay(account_id='2341275677', provider='BSNL', amount=239)",,,Hindi,hi,03c64782-6ded-4882-9539-457812f97698
+MSWPN5126B के लिए PAN-आधार लिंक स्थिति की जाँच करें।,pan_aadhaar_link_status(pan='MSWPN5126B'),,,Hindi,hi,35b71705-277c-4fcb-b11b-198a45d79221
+"Has my mother's pension come? Beneficiary ID 285361433, Jharkhand.","[pensionStatus(beneficiary_id='285361433', state='Jharkhand')]",,,original,original,2a30b2aa-28ca-43be-9aeb-7c6e8e9dbdc1
+"What is my PF balance? UAN 105521429051. Also, check EPF balance for UAN 104534805012.","[epf_balance(uan='105521429051'), epf_balance(uan='104534805012')]",,,original,original,2a4434c5-5819-41aa-ad9b-c3091c245ca9
+"Wake me at 6 in the evening, label it train.","[set_alarm(time='18:00', label='train')]",,,original,original,2b9238ed-44a3-4bb9-9705-8c84190018c6
+मेरे PNR 1574142166 की स्थिति क्या है?,pnr_status(pnr='1574142166'),,,Hindi,hi,6aa1718a-a86b-415a-8f55-68ee65492407
+रिलायंस का स्टॉक अभी कैसा चल रहा है?,india_services.stock_quote(symbol='RELIANCE'),,,Hindi,hi,b53c8f25-ee48-4fb5-bb08-dff02bec85cd
+2.5 लाख रुपये के ऋण पर 14.5 प्रतिशत की दर से 24 महीने की अवधि के लिए ईएमआई कितनी होगी?,"[loanEmi(principal=250000, annual_rate=14.5, months=24)]",,,Hindi,hi,e2383acc-a801-455b-ae0b-bc7714380850
+तमिलनाडु में 414514060 के लिए वृद्धावस्था पेंशन की स्थिति जांचें।,"pension_status(beneficiary_id='414514060', state='Tamil Nadu')",,,Hindi,hi,69675d2f-875c-41e7-bc67-080e50d8ec19
+"Electricity bill 450 rupees, MSEDCL, consumer no 992569880, please pay.","[electricity_bill_pay(consumer_number='992569880', board='MSEDCL', amount=450)]",,,original,original,2e2f23ee-1be1-4617-a333-accbe4d6370a
+सुरेश पटेल से ट्यूशन के लिए बारह सौ रुपये UPI पर भुगतान करने को कहें।,"upi_request(payer='सुरेश पटेल', amount=1200, note='ट्यूशन')",,,Hindi,hi,7711c037-124b-4cbd-bfb0-dc33daa58538
+"Put 1,000 rupees in the FASTag of my car MH39JP1998.","[fastagRecharge(vehicle_number='MH39JP1998', amount=1000)]",,,original,original,2eee64af-0c8e-4098-97dc-521f5580f417
+Where is my order OD6803879009?,[track_order(order_id='OD6803879009')],,,original,original,2f0a7c81-4e61-496b-b7e2-b1b4d4996ec8
+"यदि मैं 1 वर्ष के लिए 7.25% की दर से FD में 1200 रुपये जमा करता हूँ, तो मुझे कितना मिलेगा?","fdMaturity(principal=1200, annual_rate=7.25, years=1)",,,Hindi,hi,045d5e30-378b-4407-a475-210682b42681
+Check pending challans for vehicle TN07EP9328.,[vehicle_challan_check(vehicle_number='TN07EP9328')],,,original,original,2f81e092-5af5-438c-841c-ff7387e762ea
+"ऑर्डर AMZ6640110647 को ट्रैक करें, यह कब आएगा?",track_order(order_id='AMZ6640110647'),,,Hindi,hi,5a9d4c7b-aa0b-4d25-a094-84c546e64c8f
+Any seater buses Bhopal to Vijayawada on 4 May?,"[bus_search(source='Bhopal', destination='Vijayawada', date='2027-05-04', seat_type='seater')]",,,original,original,34d98d38-2a15-41fb-a44b-044a4ec98b24
+Check PAN-Aadhaar link status for MSWPN5126B.,[pan_aadhaar_link_status(pan='MSWPN5126B')],,,original,original,35b71705-277c-4fcb-b11b-198a45d79221
+लोग दीवाली क्यों मनाते हैं?,मैं उपलब्ध फ़ंक्शनों के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,3786328a-182c-4a17-9519-5e073ac71ce4
+Add Rs 200 to metro card 733031110910.,"[get_metro_card_recharge(card_number='733031110910', amount=200)]",,,original,original,3648c261-e8b3-45c7-a7b3-7d1568654010
+Order 2 chole bhature from Haldiram's.,"[food_order(restaurant=""Haldiram's"", item='chole bhature', quantity=2)]",,,original,original,37459cba-52ae-4779-8c19-adebda8daede
+Why do people celebrate Diwali?,I cannot do this with the available functions.,,,original,original,3786328a-182c-4a17-9519-5e073ac71ce4
+UPI का पूरा नाम क्या है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,0d7ba714-a5b4-4688-a7d2-488f12a88e50
+"स्कूल फीस के लिए संजय मिश्रा को UPI के माध्यम से 1 करोड़ रुपये का भुगतान करें, और किराने के सामान के लिए सुरेश पटेल को UPI के माध्यम से एक लाख रुपये का भुगतान करें।","upi_send(payee='संजय मिश्रा', amount=10000000, note='स्कूल फीस'), upi_send(payee='सुरेश पटेल', amount=100000, note='किराने का सामान')",,,Hindi,hi,422982dd-608f-4909-b956-c8fb98a9033a
+Make a call to Anil Yadav.,[call_contact(contact_name='Anil Yadav')],,,original,original,396e2eda-1ae4-4dd7-862a-b40756882d7d
+"यदि मैं 15 वर्षों के लिए 10.0% रिटर्न पर मासिक 5 हजार रुपये का SIP करता हूं, तो मेरे पास क्या होगा?","[sipCalculator(maasik_raashi=5000, apikshit_retarn=10.0, varsh=15)]",,,Hindi,hi,b8753fb9-d6a9-475c-837b-1b1c156999bb
+Tell me a fun fact about Mysuru.,I cannot do this with the available functions.,,,original,original,3b1c578d-f9d0-4b50-bbd1-ef323e094953
+मेरे वेतन खाते की शेष राशि जांचें।,[check_balance(account_type='salary')],,,Hindi,hi,46438c24-4b08-4ed8-978b-7e8adde1d9e2
+Get me 1 plates of chicken biryani from Paradise Biryani.,"[food_order(restaurant='Paradise Biryani', item='chicken biryani', quantity=1)]",,,original,original,3cdc47af-7925-4b89-8311-eeee462d4a9e
+"IMPS 1 करोड़ रुपये 57800578527 पर भेजें, IFSC कोड SBIN0001234।","bank_transfer(account_number='57800578527', ifsc='SBIN0001234', amount=10000000)",,,Hindi,hi,5eb4f803-f3bd-48a0-9d98-c9b8a208f970
+Set a reminder to pay the milk bill today at 9 at night.,I cannot do this with the available functions.,,,original,original,3d2d4044-df37-4155-85ff-87dbf92304a0
+"If I do a SIP of 500 rupees a month for 10 years at 12.0% return, what will I have?","[sip_calculator(monthly_amount=500, expected_return=12.0, years=10)]",,,original,original,3e96f4eb-303c-4893-a153-6f6d1182e752
+ट्रेन के लिए सुबह 6:30 बजे का अलार्म लगाएं।,"[set_alarm(time='06:30', label='train')]",,,Hindi,hi,c72d9e62-ebbd-4861-96e4-ef7954a51ea2
+"मेरी कार DL19JU6304 के FASTag में 500 रुपये डालें और PB25ZP1637 के FASTag को 1,000 रुपये से रिचार्ज करें।","fastag_recharge(vehicle_number='DL19JU6304', amount=500), fastag_recharge(vehicle_number='PB25ZP1637', amount=1000)",,,Hindi,hi,4c00b6f6-c169-4bac-b4b5-ecc966c4a55b
+"Pay Sanjay Mishra 1 crore rupees for school fees via UPI, and also pay Suresh Patel one lakh rupees for groceries via UPI.","[upi_send(payee='Sanjay Mishra', amount=10000000, note='school fees'), upi_send(payee='Suresh Patel', amount=100000, note='groceries')]",,,original,original,422982dd-608f-4909-b956-c8fb98a9033a
+"Track order FK6233192981, when will it come?",[get_track_order(order_id='FK6233192981')],,,original,original,430f213e-a09d-467d-8f14-78e5d68b6b95
+8559174775 पर 'कृपया दस्तावेज़ भेजें' कहते हुए एक एसएमएस भेजें।,"[do_send_sms(mobile='8559174775', message='कृपया दस्तावेज़ भेजें')]",,,Hindi,hi,980a3e15-d2f9-48c8-8933-cc5db99e4acb
+"Track order OD4230411442, when will it come?",[track_order(order_id='OD4230411442')],,,original,original,43fce4c8-2f32-46a2-a7be-cdf54ebd73e1
+PB17RN3019 के लिए FASTag में 2000 रुपये रिचार्ज करें।,"fastag_recharge(vehicle_number='PB17RN3019', amount=2000)",,,Hindi,hi,b29e8c45-0054-48ba-a803-fa390988dc75
+क्या 4 मई को भोपाल से विजयवाड़ा के लिए कोई सीटर बस उपलब्ध है?,"bus_search(source='Bhopal', destination='Vijayawada', date='2027-05-04', seat_type='seater')",,,Hindi,hi,34d98d38-2a15-41fb-a44b-044a4ec98b24
+लोग बैसाखी क्यों मनाते हैं?,मैं उपलब्ध फ़ंक्शनों के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,24099d1f-64b7-491f-9694-5f963b64cf1e
+Check my salary account balance.,[check_balance(account_type='salary')],,,original,original,46438c24-4b08-4ed8-978b-7e8adde1d9e2
+How much ration will I get this month on card KA7140848533? I live in Karnataka.,"[ration_card_status(ration_card_number='KA7140848533', state='Karnataka')]",,,original,original,46e3cc64-48db-4224-9b9e-b51b11f78995
+मुझे मैसूर के बारे में एक रोचक तथ्य बताएं।,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,3b1c578d-f9d0-4b50-bbd1-ef323e094953
+मैसूरु में संपत्ति PT5582233 के लिए 500 रुपये का संपत्ति कर जमा करें।,"citizen.property_tax_pay(property_id='PT5582233', city='Mysuru', amount=500)",,,Hindi,hi,d9bdbccc-9f4f-4852-a802-3043446f4996
+Download my Aadhaar from DigiLocker.,[digilocker_fetch(document='aadhaar')],,,original,original,48c7875d-7443-4e4f-8108-83d9199b138f
+मेरे अंतिम 10 लेन-देन दिखाएं।,mini_statement(count=10),,,Hindi,hi,5f5ec3f1-af94-422e-bc82-8980e02a34f1
+क्या बिरयानी नाश्ते के लिए स्वस्थ है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,983d28a5-d76b-49b2-83b8-cad72c0fe785
+"Put 500 rupees in the FASTag of my car DL19JU6304 and recharge FASTag for PB25ZP1637 with 1,000 rupees.","[fastag_recharge(vehicle_number='DL19JU6304', amount=500), fastag_recharge(vehicle_number='PB25ZP1637', amount=1000)]",,,original,original,4c00b6f6-c169-4bac-b4b5-ecc966c4a55b
+"मेरा Airtel Xstream ब्रॉडबैंड बिल ₹349, खाता 9074323214 का भुगतान करें।","broadband_bill_pay(account_id='9074323214', provider='Airtel Xstream', amount=349)",,,Hindi,hi,728308fb-4310-4564-b8cc-c34ee968f143
+Text 8279835806: कृपया दस्तावेज़ भेजें।,"send_sms(mobile='8279835806', message='कृपया दस्तावेज़ भेजें')",,,Hindi,hi,67ba74e1-c2c0-4f57-b41f-d30477734002
+अनिल यादव को कॉल करें।,[call_contact(contact_name='अनिल यादव')],,,Hindi,hi,396e2eda-1ae4-4dd7-862a-b40756882d7d
+मेट्रो कार्ड 733031110910 में 200 रुपये जोड़ें।,"get_metro_card_recharge(card_number='733031110910', amount=200)",,,Hindi,hi,3648c261-e8b3-45c7-a7b3-7d1568654010
+Check PAN-Aadhaar link status for ARWPA7196C.,[run_pan_aadhaar_link_status(pan='ARWPA7196C')],,,original,original,513d8903-fd5d-4f76-bb04-bbc9fe21756a
+मुझे 9 जुलाई को रात 9 बजे स्कूल फीस जमा करने का रिमाइंडर दें।,"[set_reminder(text='स्कूल फीस जमा करें', date='2026-07-09', time='21:00')]",,,Hindi,hi,ce983e23-5a45-4807-b9fd-b48bfe1af822
+मेरा ऑर्डर OD6803879009 कहाँ है?,track_order(order_id='OD6803879009'),,,Hindi,hi,2f0a7c81-4e61-496b-b7e2-b1b4d4996ec8
+What is my PF balance? UAN 106083778353.,[citizen.epf_balance(uan='106083778353')],,,original,original,539532d6-5292-4f20-bc61-54f0d56b1381
+Ask Deepa Nair to pay me 50 thousand rupees for tuition on UPI.,"[upi_request(payer='Deepa Nair', amount=50000, note='tuition')]",,,original,original,562bed70-b2a8-4c3f-b027-45397c951eb7
+Set an alarm for 10:30 at night.,[set_alarm(time='22:30')],,,original,original,56693649-2442-4ed9-8d2e-8749748ec2f7
+Text 9541921363: कृपया दस्तावेज़ भेजें।,"[do_send_sms(mobile='9541921363', message='कृपया दस्तावेज़ भेजें')]",,,Hindi,hi,8538d0c8-36fe-48d1-a93b-7adff4f0bb03
+"यदि मैं 15 हजार रुपये को 7.5% की दर से 2 वर्षों के लिए सावधि जमा (FD) में जमा करता हूँ, तो मुझे कितनी राशि प्राप्त होगी? साथ ही, दो लाख पचास हजार रुपये, 7.0 प्रतिशत, 5 वर्ष के लिए FD परिपक्वता की गणना करें।","fd_maturity(principal=15000, annual_rate=7.5, years=2), fd_maturity(principal=250000, annual_rate=7.0, years=5)",,,Hindi,hi,150529f2-80a2-4dd0-aa42-ab9e1ac37472
+What is the 24 carat gold rate in Bhopal today?,"[gold_price(city='Bhopal', karat=24)]",,,original,original,58948f27-e692-4737-b96b-6d8d621de9bc
+मम्मी को कॉल करें।,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,6fb8384d-879d-40f8-895f-b44ffb247b8c
+"बिजली का बिल 299 रुपये, TNEB, उपभोक्ता संख्या 096563431, कृपया भुगतान करें।","electricity_bill_pay(consumer_number='096563431', board='TNEB', amount=299)",,,Hindi,hi,b150c116-44f9-4eee-a487-d475232d4c11
+Any traffic challan on BR15KW0312?,[run_vehicle_challan_check(vehicle_number='BR15KW0312')],,,original,original,5a27965e-5072-421e-af34-60dd68379ebb
+"Track order AMZ6640110647, when will it come?",[track_order(order_id='AMZ6640110647')],,,original,original,5a9d4c7b-aa0b-4d25-a094-84c546e64c8f
+Ask Gurpreet Kaur to pay me 50 thousand rupees for tuition on UPI.,"[upi_request(payer='Gurpreet Kaur', amount=50000, note='tuition')]",,,original,original,5adb0efa-a98d-4c8a-b9db-c20c50cb3305
+दिल्ली किस लिए प्रसिद्ध है?,मैं उपलब्ध फ़ंक्शंस के साथ यह नहीं कर सकता।,,,Hindi,hi,b039978e-dcbb-444a-a19e-86be137346c5
+"मुझे आज से एक सप्ताह बाद शाम 8:15 बजे स्कूल की फीस जमा करने का रिमाइंडर दें, और क्या 28 अगस्त को ट्रेन नंबर 14259 लेट है?","set_reminder(text='स्कूल की फीस जमा करें', date='2026-08-27', time='20:15'), train_running_status(train_number='14259', date='2026-08-28')",,,Hindi,hi,9527a452-628c-43ff-a23f-53e6e038693f
+"Which is bigger, Lucknow or Pune?",I cannot do this with the available functions.,,,original,original,5ccd9f49-6131-4b8f-9605-c2d02b0f042c
+"500 रुपये की सावधि जमा (FD) की परिपक्वता, 6.5 प्रतिशत ब्याज दर, 1 वर्ष के लिए।","fd_maturity(principal=500, annual_rate=6.5, years=1)",,,Hindi,hi,d1a7e047-0412-413f-a4fe-456de0a7159d
+I need 5 kg rice delivered home.,"[grocery_order(item='rice', quantity_kg=5.0)]",,,original,original,5eae3402-de17-4884-b38d-740d0e6c15ad
+"IMPS 1 crore rupees to 57800578527, IFSC code SBIN0001234.","[bank_transfer(account_number='57800578527', ifsc='SBIN0001234', amount=10000000)]",,,original,original,5eb4f803-f3bd-48a0-9d98-c9b8a208f970
+Show my last 10 transactions.,[mini_statement(count=10)],,,original,original,5f5ec3f1-af94-422e-bc82-8980e02a34f1
+"मेरा UPPCL का 299 रुपये का बिजली बिल जमा करें, उपभोक्ता संख्या 639245047 है।","electricity_bill_pay(consumer_number='639245047', board='UPPCL', amount=299)",,,Hindi,hi,ccdafcb1-6f16-4963-9345-1af79b89b86d
+लक्ष्मी अय्यर से यात्रा के लिए 500 रुपये UPI पर भुगतान करने को कहें।,"upi_request(payer='लक्ष्मी अय्यर', amount=500, note='यात्रा')",,,Hindi,hi,7fe72bd9-12e6-4f43-b421-238cdc934604
+कृपया मम्मी को फोन करें।,[run_call_contact(contact_name='Mummy')],,,Hindi,hi,01550adb-749f-447a-bd27-086e5662b382
+"Check PNR 6202786838, is my ticket confirmed?",[pnr_status(pnr='6202786838')],,,original,original,631f26a1-80cc-48c2-9e5e-ed0262859fbb
+ARWPA7196C के लिए PAN-आधार लिंक स्थिति जांचें।,run_pan_aadhaar_link_status(pan='ARWPA7196C'),,,Hindi,hi,513d8903-fd5d-4f76-bb04-bbc9fe21756a
+"बिजली का बिल 450 रुपये, MSEDCL, उपभोक्ता संख्या 992569880, कृपया भुगतान करें।","electricity_bill_pay(consumer_number='992569880', board='MSEDCL', amount=450)",,,Hindi,hi,2e2f23ee-1be1-4617-a333-accbe4d6370a
+दीपा नायर से ट्यूशन के लिए 50 हजार रुपये UPI पर देने को कहें।,"upi_request(payer='Deepa Nair', amount=50000, note='tuition')",,,Hindi,hi,562bed70-b2a8-4c3f-b027-45397c951eb7
+"अनिल यादव से यात्रा के लिए UPI पर मुझे 50,000 रुपये का भुगतान करने को कहें।",मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,86663319-76dc-4a0c-8b92-2db9086cd50a
+मैं अपनी हैंडराइटिंग में कैसे सुधार कर सकता हूँ?,मैं उपलब्ध फ़ंक्शंस के साथ यह नहीं कर सकता।,,,Hindi,hi,ae9c46bb-a932-4abc-9053-8028de4e7ce8
+"UPI ₹2,500 संजय मिश्रा को, नोट: ऋण वापसी।","upi_send(payee='संजय मिश्रा', amount=2500, note='ऋण वापसी')",,,Hindi,hi,83333a20-05b8-4c50-a200-b7deb569854a
+Text 8279835806: Please send the documents.,"[send_sms(mobile='8279835806', message='Please send the documents')]",,,original,original,67ba74e1-c2c0-4f57-b41f-d30477734002
+ओडिशा में सबसे अधिक कौन सी भाषा बोली जाती है?,मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,0e929645-ff24-4b06-9f3e-470c71d05ae5
+"Pay the credit card bill for card 1631, ₹2,500.","[credit_card_bill_pay(card_last4='1631', amount=2500)]",,,original,original,6834eaac-07d6-4aae-8583-d41c72687998
+"एक इंडेन सिलिंडर बुक करें, उपभोक्ता आईडी 54400070।","gas_cylinder_book(consumer_id='54400070', provider='Indane')",,,Hindi,hi,72c6aab8-5f32-4974-afb0-e373cc3cb1d4
+Check old age pension status for 414514060 in Tamil Nadu.,"[pension_status(beneficiary_id='414514060', state='Tamil Nadu')]",,,original,original,69675d2f-875c-41e7-bc67-080e50d8ec19
+"2 लाख रुपये, 6.5 प्रतिशत, 1 वर्ष के लिए एफडी परिपक्वता।","[fd_maturity(principal=2000000, annual_rate=6.5, years=1)]",,,Hindi,hi,f484d4b2-ad3e-4d54-b9cb-d61dcb4c4b99
+"मेरा क्रेडिट कार्ड खो गया है जिसका अंत 7211 है, इसे अभी ब्लॉक करें।","[pay.block_card(card_last4='7211', card_type='credit')]",,,Hindi,hi,ed55773c-a4c0-47d9-a3f6-efef740d4d5f
+What is the status of my PNR 1574142166?,[pnr_status(pnr='1574142166')],,,original,original,6aa1718a-a86b-415a-8f55-68ee65492407
+What is the share price of Tata Motors?,[stock_quote(symbol='TATAMOTORS')],,,original,original,6ab6d447-e33c-4db7-aa48-b7212737130d
+कल विजयवाड़ा से मदुरै के लिए एक सीटर बस खोजें।,"[get_bus_search(source='Vijayawada', destination='Madurai', date='2026-09-20', seat_type='seater')]",,,Hindi,hi,a02e0464-c0bb-43f4-8e1a-876415a643c1
+Check PAN-Aadhaar link status for GRZPC4630Z.,[pan_aadhaar_link_status(pan='GRZPC4630Z')],,,original,original,6bee991f-122c-4e25-aa3c-2a60af1921b3
+"दिल्ली में संपत्ति PT5751990 के लिए ₹2,500 का संपत्ति कर का भुगतान करें।","propertyTaxPay(property_id='PT5751990', city='Delhi', amount=2500)",,,Hindi,hi,f694c9a3-4179-42e3-8de6-3922b3f3e204
+6100457721 पर 719 रुपये का रिचार्ज करें।,"mobile_recharge(mobile='6100457721', amount=719)",,,Hindi,hi,e22f51ef-cbfb-4385-af18-d987eb31ffd1
+Pay one crore rupees property tax in Kochi for property PT2205561.,"[property_tax_pay(property_id='PT2205561', city='Kochi', amount=10000000)]",,,original,original,6d457e2e-b7d6-4e7e-8d7d-cc44428e8703
+इस बुधवार मैसूर में कितनी गर्मी होगी?,"weather_forecast(city='Mysuru', date='2026-12-23')",,,Hindi,hi,a558e928-20be-43e8-9d7a-3e7f78ed51e0
+"मुझे आज वाराणसी से भुवनेश्वर जाना है, मुझे स्लीपर ट्रेनें दिखाएं।","train_search(source='Varanasi', destination='Bhubaneswar', date='2026-12-31', travel_class='SL')",,,Hindi,hi,0f7e3357-98cb-4612-8082-0d075a71ed33
+Make a call to mummy.,I cannot do this with the available functions.,,,original,original,6fb8384d-879d-40f8-895f-b44ffb247b8c
+शाम 8:15 बजे का अलार्म लगाएं।,[set_alarm(time='20:15')],,,Hindi,hi,052b6a1d-f422-4bdc-9077-06e55687f3f6
+"क्या मेरी माँ का पेंशन आ गया है? लाभार्थी आईडी 285361433, झारखंड।","pensionStatus(beneficiary_id='285361433', state='Jharkhand')",,,Hindi,hi,2a30b2aa-28ca-43be-9aeb-7c6e8e9dbdc1
+"मेरी कार MH39JP1998 के FASTag में 1,000 रुपये जमा करें।","[fastagRecharge(vehicle_number='MH39JP1998', amount=1000)]",,,Hindi,hi,2eee64af-0c8e-4098-97dc-521f5580f417
+What is 11 times 25?,I cannot do this with the available functions.,,,original,original,7189ff3b-bcfa-451f-8bdf-f9d9d1d64ac1
+Pay the Varanasi water bill of Rs 2310 for connection W09077538.,"[water_bill_pay(connection_id='W09077538', city='Varanasi', amount=2310)]",,,original,original,71b3b86a-e095-488b-8427-73abe8fbae95
+"Pay my Airtel Xstream broadband bill of ₹349, account 9074323214.","[broadband_bill_pay(account_id='9074323214', provider='Airtel Xstream', amount=349)]",,,original,original,728308fb-4310-4564-b8cc-c34ee968f143
+"Book a Indane cylinder, consumer ID 54400070.","[gas_cylinder_book(consumer_id='54400070', provider='Indane')]",,,original,original,72c6aab8-5f32-4974-afb0-e373cc3cb1d4
+Set a reminder to pay the milk bill day after tomorrow at 6:30 in the morning.,"[set_reminder(text='pay the milk bill', date='2026-09-18', time='06:30')]",,,original,original,733e086f-436c-4cc8-a3d7-ef91e5e88857
+Recharge my metro card 201690838650 with 500 rupees and any traffic challan on KA08JZ4270?,"[metro_card_recharge(card_number='201690838650', amount=500), vehicle_challan_check(vehicle_number='KA08JZ4270')]",,,original,original,73773615-6b23-4929-8731-883e5c59434f
+"Pay the Vijayawada water bill of 1,260 rupees for connection W72857613.","[water_bill_pay(connection_id='W72857613', city='Vijayawada', amount=1260)]",,,original,original,73b49cf0-572e-4363-86b3-76b521cc5fd4
+आज जयपुर में 24 कैरेट सोने का भाव क्या है?,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,1d4ee341-9aaf-41bd-81f8-48b78d9361f9
+"कार्ड 1631 का क्रेडिट कार्ड बिल ₹2,500 का भुगतान करें।","[credit_card_bill_pay(card_last4='1631', amount=2500)]",,,Hindi,hi,6834eaac-07d6-4aae-8583-d41c72687998
+PB25ZT8934 के लिए 500 रुपये का FASTag रिचार्ज करें।,"fastag_recharge(vehicle_number='PB25ZT8934', amount=500)",,,Hindi,hi,e22c7683-fe56-45cc-922a-880647e4143f
+Ask Suresh Patel to pay me twelve hundred rupees for tuition on UPI.,"[upi_request(payer='Suresh Patel', amount=1200, note='tuition')]",,,original,original,7711c037-124b-4cbd-bfb0-dc33daa58538
+I need 3 kilos potatoes delivered home.,I cannot do this with the available functions.,,,original,original,77b3130f-52cb-4481-a838-6aed4597f19b
+किराये के हिस्से के लिए गुरप्रीत कौर को 20 लाख रुपये का UPI अनुरोध भेजें।,"upi_request(payer='गुरप्रीत कौर', amount=2000000, note='किराये का हिस्सा')",,,Hindi,hi,a70b7f3c-f0cb-4a74-8988-7a8d6355955e
+Find a passport appointment in Guwahati on Saturday.,"[passport_appointment(city='Guwahati', date='2027-04-10')]",,,original,original,7808e74b-3f55-45b2-9cc7-64d98ff25e3e
+"House tax for PT4873096 in Nagpur, pay one lakh rupees.",I cannot do this with the available functions.,,,original,original,7849a36d-6da2-4592-bf46-6a8babbbe114
+Give me tips to study for my class 8 exams.,I cannot do this with the available functions.,,,original,original,784e3447-d4c7-4386-a654-21bfab9f4865
+"मेरा BSNL ब्रॉडबैंड बिल ₹349 का भरें, खाता 1658936727।","do_broadband_bill_pay(account_id='1658936727', provider='BSNL', amount=349)",,,Hindi,hi,d1ea5c57-e11a-4300-bb89-69f6a3a76419
+आज से एक सप्ताह के लिए गुवाहाटी से वाराणसी के लिए 2AC ट्रेनें दिखाएं।,मैं उपलब्ध फ़ंक्शनों के साथ यह नहीं कर सकता।,,,Hindi,hi,236addaa-e1f7-4853-84c6-270890fd1e71
+कृपया सुरेश पटेल को फोन करें।,[call_contact(contact_name='सुरेश पटेल')],,,Hindi,hi,0e861791-1410-47ea-b34c-756b7b66e09c
+"नागपुर में PT4873096 के लिए हाउस टैक्स, एक लाख रुपये का भुगतान करें।",मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,7849a36d-6da2-4592-bf46-6a8babbbe114
+Tell me a fun fact about Nagpur.,I cannot do this with the available functions.,,,original,original,7a8ba7fa-fdac-47be-b3da-577b3b2fd0a7
+"Gold price in Pune, 24 karat.","[get_gold_price(city='Pune', karat=24)]",,,original,original,7c3a8d5c-1d6b-45f8-9160-51ca846e596a
+8707049996 पर एक SMS भेजें जिसमें लिखा हो: 'जब आप آزاد हों तो मुझे कॉल करें।',"[send_sms(mobile='8707049996', message='जब आप آزاد हों तो मुझे कॉल करें')]",,,Hindi,hi,f3e37f0a-3d99-4085-8087-8a48e5bba88a
+"Transfer 50 thousand rupees to account 88226908363, IFSC CNRB0002468.","[run_bank_transfer(account_number='88226908363', ifsc='CNRB0002468', amount=50000)]",,,original,original,7cb46b88-efa4-410d-9759-065cdb00059f
+रात के खाने के लिए मोहम्मद इरफान को 2.5 लाख रुपये का UPI अनुरोध भेजें।,"upiRequest(payer='मोहम्मद इरफान', amount=250000, note='रात का खाना')",,,Hindi,hi,c7ad8063-b595-4651-8041-24d71b49c3b7
+Why is the sky blue?,I cannot do this with the available functions.,,,original,original,7d9ff33a-f5c3-4db1-8185-0324f1ddcf6d
+"रायपुर में संपत्ति PT0100085 के लिए 50 हजार रुपये का संपत्ति कर जमा करें, और साथ ही गुवाहाटी में संपत्ति PT7344988 के लिए 15 हजार रुपये का संपत्ति कर जमा करें।","property_tax_pay(property_id='PT0100085', city='Raipur', amount=50000), property_tax_pay(property_id='PT7344988', city='Guwahati', amount=15000)",,,Hindi,hi,9b4b4d1a-8fa7-4bd3-8574-fbd7fe76d397
+"IMPS Rs 7500 to 984555143972, IFSC code ICIC0006789.",I cannot do this with the available functions.,,,original,original,7ee16eba-a7f0-40ec-baae-52997958fc1e
+Ask Lakshmi Iyer to pay me 500 rupees for trip on UPI.,"[upi_request(payer='Lakshmi Iyer', amount=500, note='trip')]",,,original,original,7fe72bd9-12e6-4f43-b421-238cdc934604
+मेरी बाइक की RC DigiLocker से प्राप्त करें।,[digilocker_fetch(document='vehicle_rc')],,,Hindi,hi,fcb21337-ba53-4bc8-84db-39aa4a708eab
+मुझे अपनी कक्षा 8 की परीक्षाओं की तैयारी के लिए सुझाव दें।,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,784e3447-d4c7-4386-a654-21bfab9f4865
+"Track order OD7684878706, when will it come?",[do_track_order(order_id='OD7684878706')],,,original,original,80c0715f-63ca-47b8-b046-d8d0afbbecb1
+"ट्यूशन के लिए अंजलि दास को 7,500 रुपये का UPI अनुरोध भेजें।","upi_request(payer='Anjali Das', amount=7500, note='tuition')",,,Hindi,hi,1e5c8779-1971-4e1a-bf9b-80c616d904f9
+"UPI ₹2,500 to Sanjay Mishra, note loan repayment.","[upi_send(payee='Sanjay Mishra', amount=2500, note='loan repayment')]",,,original,original,83333a20-05b8-4c50-a200-b7deb569854a
+"BSNL खाता 9060450975 के लिए 199 रुपये का वाई-फाई बिल चुकाएं। साथ ही, JioFiber खाता 6097166190 के लिए 450 रुपये का वाई-फाई बिल चुकाएं।","broadband_bill_pay(account_id='9060450975', provider='BSNL', amount=199), broadband_bill_pay(account_id='6097166190', provider='JioFiber', amount=450)",,,Hindi,hi,c820a689-4b0b-44f6-b4ae-10588c37f49c
+"FD maturity for 20 lakh rupees, 7.5 percent, 2 years.","[do_fd_maturity(principal=2000000, annual_rate=7.5, years=2)]",,,original,original,84dda890-932b-4cfe-8b2d-42e87d3c77bd
+"खाता संख्या 88226908363, IFSC CNRB0002468 पर 50 हज़ार रुपये स्थानांतरित करें।","run_bank_transfer(account_number='88226908363', ifsc='CNRB0002468', amount=50000)",,,Hindi,hi,7cb46b88-efa4-410d-9759-065cdb00059f
+Text 9541921363: Please send the documents.,"[do_send_sms(mobile='9541921363', message='Please send the documents')]",,,original,original,8538d0c8-36fe-48d1-a93b-7adff4f0bb03
+"Send a UPI request of 2,500 rupees to Fatima Begum for the trip.","[upiRequest(payer='Fatima Begum', amount=2500, note='trip')]",,,original,original,857e40e2-a050-439d-ad37-e2522414aebc
+"Ask Anil Yadav to pay me Rs 50,000 for trip on UPI.",I cannot do this with the available functions.,,,original,original,86663319-76dc-4a0c-8b92-2db9086cd50a
+"2 लाख रुपये की सावधि जमा (FD) की परिपक्वता, 7.5 प्रतिशत, 2 वर्ष।","[do_fd_maturity(principal=2000000, annual_rate=7.5, years=2)]",,,Hindi,hi,84dda890-932b-4cfe-8b2d-42e87d3c77bd
+उत्तर प्रदेश की राजधानी क्या है?,मैं उपलब्ध फ़ंक्शंस के साथ यह नहीं कर सकता।,,,Hindi,hi,0afd50d1-9eec-43e3-9432-712c54ac0f1a
+क्या ट्रेन नंबर 12743 आज लेट है?,"train_running_status(train_number='12743', date='2026-02-10')",,,Hindi,hi,e9fe2876-8e36-41fd-b08f-f8a9ff793970
+मेरे PNR 2892184011 की स्थिति क्या है?,pnr_status(pnr='2892184011'),,,Hindi,hi,12612f86-cd6a-48fc-81f4-ce1d3940b523
+"Sun Direct का 840 रुपये का रिचार्ज, सब्सक्राइबर आईडी 2942080183।","dth_recharge(subscriber_id='2942080183', operator='Sun Direct', amount=840)",,,Hindi,hi,c7b9290e-beab-4ff7-a68d-8a1778ec34cf
+सुरेश पटेल को कॉल करें।,[get_call_contact(contact_name='सुरेश पटेल')],,,Hindi,hi,ced2aec9-0192-461a-bf03-da3589ebb72c
+क्या इस शनिवार को कोलकाता से बेंगलुरु के लिए कोई सीटर बस है?,"bus_search(source='Kolkata', destination='Bengaluru', date='2026-05-30', seat_type='seater')",,,Hindi,hi,ba089962-265a-42db-8050-bfeeab7703e2
+"Has my mother's pension come? Beneficiary ID 434875111, Uttar Pradesh.",I cannot do this with the available functions.,,,original,original,8b177037-f86d-4fe3-921d-91d3509e5af3
+मुझे इस महीने कार्ड KA7140848533 पर कितना राशन मिलेगा? मैं कर्नाटक में रहता हूँ।,"ration_card_status(ration_card_number='KA7140848533', state='Karnataka')",,,Hindi,hi,46e3cc64-48db-4224-9b9e-b51b11f78995
+Send an SMS to 8388823137 saying Call me when you are free.,"[send_sms(mobile='8388823137', message='Call me when you are free')]",,,original,original,8d700354-92f6-4c25-b5a1-b54b7b53db4a
+"मुझे अपनी 12वीं की मार्कशीट चाहिए, कृपया उसे लाएं।",[digilockerFetch(document='class_12_marksheet')],,,Hindi,hi,c46f94ae-6cf2-445f-aa9f-6839336f293a
+How is TCS stock doing right now?,[citizen.stock_quote(symbol='TCS')],,,original,original,8e76a905-8067-4883-a584-081b7b8523c5
+Check pending challans for vehicle RJ39KG8335.,[run_vehicle_challan_check(vehicle_number='RJ39KG8335')],,,original,original,8f45052f-eb8b-4944-8951-bfca99551d0e
+Is it healthy to drink warm water in the morning?,I cannot do this with the available functions.,,,original,original,8f4727bb-9093-43bd-b94e-c70d94eaf353
+"IMPS 20 lakh rupees to 027132160211, IFSC code BARB0GAYAXX and send 2.5 lakh rupees by NEFT to account number 40873597155 with IFSC CNRB0002468.","[do_bank_transfer(account_number='027132160211', ifsc='BARB0GAYAXX', amount=2000000), do_bank_transfer(account_number='40873597155', ifsc='CNRB0002468', amount=250000)]",,,original,original,90d91407-e84c-49c7-aa78-fe0c909d4c8b
+Make a call to Meena Kumari.,[call_contact(contact_name='Meena Kumari')],,,original,original,911d3cce-81d4-464a-86ae-3347dc4da5b1
+"Has my mother's pension come? Beneficiary ID 048499476, Gujarat.","[pension_status(beneficiary_id='048499476', state='Gujarat')]",,,original,original,918dadb0-fd2b-455e-bd81-4cb809a722d9
+"ऑर्डर FK6233192981 ट्रैक करें, यह कब आएगा?",get_track_order(order_id='FK6233192981'),,,Hindi,hi,430f213e-a09d-467d-8f14-78e5d68b6b95
+"Remind me a week from today at 8:15 pm to pay school fees, and also is train number 14259 late on August 28?","[set_reminder(text='pay school fees', date='2026-08-27', time='20:15'), train_running_status(train_number='14259', date='2026-08-28')]",,,original,original,9527a452-628c-43ff-a23f-53e6e038693f
+क्या कोच्चि से नागपुर के लिए कल कोई स्लीपर सीटें उपलब्ध हैं?,"train_search(source='Kochi', destination='Nagpur', date='2027-08-07', travel_class='SL')",,,Hindi,hi,e7826d83-b7e7-4c9a-b346-4961b62edaef
+वाहन RJ39KG8335 के लिए लंबित चालान जांचें।,[run_vehicle_challan_check(vehicle_number='RJ39KG8335')],,,Hindi,hi,8f45052f-eb8b-4944-8951-bfca99551d0e
+बुधवार को बेंगलुरु का मौसम।,"weather_forecast(city='बेंगलुरु', date='2026-07-08')",,,Hindi,hi,18cb47b7-8867-42f7-8a11-fe9e88d72bdf
+"SIP 2,000 rupees monthly, 15 years, 10.0 percent, final value?","[sipCalculator(monthly_amount=2000, expected_return=10.0, years=15)]",,,original,original,9609fe1b-85f2-4249-b447-cd710ffe8707
+"Has my mother's pension come? Beneficiary ID 241543592, Gujarat.","[citizen.pension_status(beneficiary_id='241543592', state='Gujarat')]",,,original,original,9657c8e1-96be-4ef6-87a7-b40498dde44a
+"मुझे 22 फरवरी को देहरादून से सूरत जाना है, कृपया 2AC ट्रेनें दिखाएं।","[run_train_search(source='Dehradun', destination='Surat', date='2027-02-22', travel_class='2A')]",,,Hindi,hi,1647e307-9caf-4ed6-be9f-bd45c7f3a378
+"क्या मेरी माँ का पेंशन आ गया है? लाभार्थी आईडी 048499476, गुजरात।","pension_status(beneficiary_id='048499476', state='Gujarat')",,,Hindi,hi,918dadb0-fd2b-455e-bd81-4cb809a722d9
+Send an SMS to 8559174775 saying Please send the documents.,"[do_send_sms(mobile='8559174775', message='Please send the documents')]",,,original,original,980a3e15-d2f9-48c8-8933-cc5db99e4acb
+Is biryani healthy for breakfast?,I cannot do this with the available functions.,,,original,original,983d28a5-d76b-49b2-83b8-cad72c0fe785
+"इंदौर में PT5133791 के लिए हाउस टैक्स, ₹2,500 का भुगतान करें।","property_tax_pay(property_id='PT5133791', city='Indore', amount=2500)",,,Hindi,hi,b935c346-62b6-4f0c-a517-671a78883f91
+इस रविवार चेन्नई में मौसम कैसा रहेगा?,"weather_forecast(city='Chennai', date='2026-11-29')",,,Hindi,hi,fb1b9a8f-28df-49fe-b02e-4275152fae3e
+"LFVPF9782B के लिए PAN-Aadhaar लिंक स्थिति की जांच करें। साथ ही, आज रांची में 22 कैरेट सोने का दर क्या है?","pan_aadhaar_link_status(pan='LFVPF9782B'), gold_price(city='Ranchi', karat=22)",,,Hindi,hi,be16fa7a-886c-4298-a6cf-ed8bd9c1ca75
+"Pay 50 thousand rupees property tax in Raipur for property PT0100085, and also pay 15 thousand rupees property tax in Guwahati for property PT7344988.","[property_tax_pay(property_id='PT0100085', city='Raipur', amount=50000), property_tax_pay(property_id='PT7344988', city='Guwahati', amount=15000)]",,,original,original,9b4b4d1a-8fa7-4bd3-8574-fbd7fe76d397
+"सन डायरेक्ट रिचार्ज 1,260 रुपये, सब्सक्राइबर आईडी 0516218252।","dth_recharge(subscriber_id='0516218252', operator='Sun Direct', amount=1260)",,,Hindi,hi,07563aef-b7d1-4c64-a78e-0daca999c6d7
+Search flights from Varanasi to Lucknow on Thursday for a family of four.,"[flight_search(source='Varanasi', destination='Lucknow', date='2026-05-21', passengers=4)]",,,original,original,9be19d40-b279-45e2-b4a0-08f074842905
+हलदीराम से 2 छोले भटूरे ऑर्डर करें।,"food_order(restaurant=""हलदीराम"", item='छोले भटूरे', quantity=2)",,,Hindi,hi,37459cba-52ae-4779-8c19-adebda8daede
+आज भोपाल में 24 कैरेट सोने का भाव क्या है?,"gold_price(city='Bhopal', karat=24)",,,Hindi,hi,58948f27-e692-4737-b96b-6d8d621de9bc
+"PNR 4847261518 की जाँच करें, क्या मेरी टिकट कन्फर्म है?",pnr_status(pnr='4847261518'),,,Hindi,hi,e58e12bb-39e2-4b14-9ab5-0b1808f01632
+Set an alarm for 11 am for train.,"[set_alarm(time='11:00', label='train')]",,,original,original,9e762a1f-3539-408a-980b-328c5cbf90f2
+मेरा आधार कार्ड DigiLocker से डाउनलोड करें।,[digilocker_fetch(document='aadhaar')],,,Hindi,hi,48c7875d-7443-4e4f-8108-83d9199b138f
+Find a seater bus from Vijayawada to Madurai tomorrow.,"[get_bus_search(source='Vijayawada', destination='Madurai', date='2026-09-20', seat_type='seater')]",,,original,original,a02e0464-c0bb-43f4-8e1a-876415a643c1
+"मेरा पीएफ शेष क्या है? यूएएन 105521429051। साथ ही, यूएएन 104534805012 के लिए ईपीएफ शेष की जाँच करें।","epf_balance(uan='105521429051'), epf_balance(uan='104534805012')",,,Hindi,hi,2a4434c5-5819-41aa-ad9b-c3091c245ca9
+"विजयवाड़ा का 1,260 रुपये का कनेक्शन W72857613 का पानी का बिल जमा करें।","water_bill_pay(connection_id='W72857613', city='विजयवाड़ा', amount=1260)",,,Hindi,hi,73b49cf0-572e-4363-86b3-76b521cc5fd4
+"यदि मैं 10 वर्षों तक 12.0% रिटर्न पर 500 रुपये मासिक की SIP करता हूँ, तो मेरे पास क्या होगा?","[sip_calculator(monthly_amount=500, expected_return=12.0, years=10)]",,,Hindi,hi,3e96f4eb-303c-4893-a153-6f6d1182e752
+11 गुणा 25 कितना होता है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,7189ff3b-bcfa-451f-8bdf-f9d9d1d64ac1
+"What will be the EMI on a loan of ₹2,500 at 14.5 percent for 3 years?","[loan_emi(principal=2500, annual_rate=14.5, months=36)]",,,original,original,a4cef5ac-fd6d-4be6-b1cf-5b2ff4378702
+"ऑर्डर OD7684878706 ट्रैक करें, यह कब आएगा?",do_track_order(order_id='OD7684878706'),,,Hindi,hi,80c0715f-63ca-47b8-b046-d8d0afbbecb1
+Where is my order FK6421740080?,[track_order(order_id='FK6421740080')],,,original,original,a540448b-808a-4e73-8c4f-5faeb565e98b
+How hot will Mysuru be this Wednesday?,"[weather_forecast(city='Mysuru', date='2026-12-23')]",,,original,original,a558e928-20be-43e8-9d7a-3e7f78ed51e0
+Remind me on November 6 at 7 am to pay the milk bill.,"[set_reminder(text='pay the milk bill', date='2026-11-06', time='07:00')]",,,original,original,a5cdc6d7-3b71-47b5-8954-c61f60dfc0b0
+"मेरा डेबिट कार्ड जिसका अंत 8234 है, खो गया है, इसे अभी ब्लॉक करें।","[pay.block_card(card_last4='8234', card_type='debit')]",,,Hindi,hi,02fe8c9a-435a-4047-b32a-a35f99bc40d4
+Send a UPI request of 20 lakh rupees to Gurpreet Kaur for the rent share.,"[upi_request(payer='Gurpreet Kaur', amount=2000000, note='rent share')]",,,original,original,a70b7f3c-f0cb-4a74-8988-7a8d6355955e
+मेरा पीएफ शेष क्या है? यूएएन 106083778353।,[citizen.epf_balance(uan='106083778353')],,,Hindi,hi,539532d6-5292-4f20-bc61-54f0d56b1381
+फीस के लिए कविता सिंह को 20 लाख रुपये का UPI अनुरोध भेजें।,"upi_request(payer='Kavita Singh', amount=2000000, note='tuition')",,,Hindi,hi,bad6c664-20df-41b7-943b-03a793cb1561
+Pay the Madurai water bill of 840 rupees for connection W95556479.,"[get_water_bill_pay(connection_id='W95556479', city='Madurai', amount=840)]",,,original,original,ab59a95b-e172-4464-9b73-755df9ac6b43
+"ऋण चुकौती के लिए माँ को UPI पर ₹1,00,000 भेजें।","upi_send(payee='माँ', amount=100000, note='ऋण चुकौती')",,,Hindi,hi,dd6f20b3-8d73-4a1b-b3d3-54af51faed97
+पिनकोड 834001 किस जिले का है?,pincode_lookup(pincode='834001'),,,Hindi,hi,c2911c77-ffd2-4acc-a815-4565e1fff79a
+I need 2 kg sugar delivered home.,"[grocery_order(item='sugar', quantity_kg=2.0)]",,,original,original,adef575e-0fff-459a-b483-f84ac03d7e83
+टाटा मोटर्स का शेयर मूल्य क्या है?,stock_quote(symbol='TATAMOTORS'),,,Hindi,hi,6ab6d447-e33c-4db7-aa48-b7212737130d
+How do I improve my handwriting?,I cannot do this with the available functions.,,,original,original,ae9c46bb-a932-4abc-9053-8028de4e7ce8
+भोपाल का 2310 रुपये का जल बिल कनेक्शन W34335141 के लिए जमा करें।,"water_bill_pay(connection_id='W34335141', city='Bhopal', amount=2310)",,,Hindi,hi,0a1489de-ba1a-4751-8fa2-3eb4e7d3a590
+What is 9 times 21?,I cannot do this with the available functions.,,,original,original,af1d1bfd-4e12-470c-a559-0b65837f92f2
+मुझे 2 किलो चीनी घर पर डिलीवर करानी है।,"[grocery_order(item='sugar', quantity_kg=2.0)]",,,Hindi,hi,adef575e-0fff-459a-b483-f84ac03d7e83
+What is Delhi famous for?,I cannot do this with the available functions.,,,original,original,b039978e-dcbb-444a-a19e-86be137346c5
+"What will be the EMI on a loan of ₹2,50,000 at 9.25 percent for 3 years?","[get_loan_emi(principal=250000, annual_rate=9.25, months=36)]",,,original,original,b12e6de2-3a47-467e-915b-ff33f3be7d84
+"Electricity bill 299 rupees, TNEB, consumer no 096563431, please pay.","[electricity_bill_pay(consumer_number='096563431', board='TNEB', amount=299)]",,,original,original,b150c116-44f9-4eee-a487-d475232d4c11
+आज रात 9 बजे दूध का बिल चुकाने के लिए एक रिमाइंडर सेट करें।,मैं उपलब्ध फ़ंक्शंस के साथ यह नहीं कर सकता।,,,Hindi,hi,3d2d4044-df37-4155-85ff-87dbf92304a0
+Recharge FASTag for PB17RN3019 with Rs 2000.,"[fastag_recharge(vehicle_number='PB17RN3019', amount=2000)]",,,original,original,b29e8c45-0054-48ba-a803-fa390988dc75
+Set a reminder to pay the milk bill on 20 March at 9 at night.,"[set_reminder(text='pay the milk bill', date='2027-03-20', time='21:00')]",,,original,original,b2d414b6-04ae-4393-80ff-884a5228495c
+"मुझे शाम को 6 बजे जगाएं, इसे 'train' लेबल करें।","[set_alarm(time='18:00', label='train')]",,,Hindi,hi,2b9238ed-44a3-4bb9-9705-8c84190018c6
+Raipur weather for tomorrow.,"[weatherForecast(city='Raipur', date='2026-12-04')]",,,original,original,b3cbe7c9-58d0-47cb-8f90-b28808d2aad2
+Set an alarm for 4:30 pm.,[set_alarm(time='16:30')],,,original,original,b4ffa546-3ae6-4436-97cb-ac8464475492
+How is Reliance stock doing right now?,[india_services.stock_quote(symbol='RELIANCE')],,,original,original,b53c8f25-ee48-4fb5-bb08-dff02bec85cd
+क्या इस मंगलवार को कोच्चि से भोपाल के लिए कोई स्लीपर बस है और 15 नवंबर को चेन्नई से पुणे के लिए सीटर बस खोजें।,"bus_search(source='Kochi', destination='Bhopal', date='2026-09-22', seat_type='sleeper'), bus_search(source='Chennai', destination='Pune', date='2026-11-15', seat_type='seater')",,,Hindi,hi,d9d2b798-39d2-4d0a-b96b-e83891b19271
+मुझे 5 किलो चावल घर पर डिलीवर करवाने हैं।,"grocery_order(item='rice', quantity_kg=5.0)",,,Hindi,hi,5eae3402-de17-4884-b38d-740d0e6c15ad
+गुवाहाटी में शनिवार को पासपोर्ट अपॉइंटमेंट खोजें।,"passport_appointment(city='Guwahati', date='2027-04-10')",,,Hindi,hi,7808e74b-3f55-45b2-9cc7-64d98ff25e3e
+"If I do a SIP of 5 thousand rupees a month for 15 years at 10.0% return, what will I have?","[sipCalculator(monthly_amount=5000, expected_return=10.0, years=15)]",,,original,original,b8753fb9-d6a9-475c-837b-1b1c156999bb
+"House tax for PT5133791 in Indore, pay ₹2,500.","[property_tax_pay(property_id='PT5133791', city='Indore', amount=2500)]",,,original,original,b935c346-62b6-4f0c-a517-671a78883f91
+Any seater buses Kolkata to Bengaluru this Saturday?,"[bus_search(source='Kolkata', destination='Bengaluru', date='2026-05-30', seat_type='seater')]",,,original,original,ba089962-265a-42db-8050-bfeeab7703e2
+Send a UPI request of 20 lakh rupees to Kavita Singh for the tuition.,"[upi_request(payer='Kavita Singh', amount=2000000, note='tuition')]",,,original,original,bad6c664-20df-41b7-943b-03a793cb1561
+"मासिक 2,000 रुपये का SIP, 15 वर्ष, 10.0 प्रतिशत, अंतिम मूल्य?","sipCalculator(maasik_raashi=2000, अपेक्षित_रिटर्न=10.0, वर्ष=15)",,,Hindi,hi,9609fe1b-85f2-4249-b447-cd710ffe8707
+मेरा ऑर्डर FK6421740080 कहाँ है?,track_order(order_id='FK6421740080'),,,Hindi,hi,a540448b-808a-4e73-8c4f-5faeb565e98b
+"Check PAN-Aadhaar link status for LFVPF9782B. Also, what is the 22 carat gold rate in Ranchi today?","[pan_aadhaar_link_status(pan='LFVPF9782B'), gold_price(city='Ranchi', karat=22)]",,,original,original,be16fa7a-886c-4298-a6cf-ed8bd9c1ca75
+8182875190 पर 'कृपया दस्तावेज़ भेजें' कहते हुए एक SMS भेजें।,"[send_sms(mobile='8182875190', message='कृपया दस्तावेज़ भेजें')]",,,Hindi,hi,dc288416-ef2a-4235-8fe0-f285b1dd6435
+मुझे अपनी कक्षा 9 की परीक्षाओं की तैयारी के लिए सुझाव दें।,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,d00f0ba7-2064-44b5-9c95-1a14c39d6560
+"Has my mother's pension come? Beneficiary ID 859032091, Jharkhand.","[pension_status(beneficiary_id='859032091', state='Jharkhand')]",,,original,original,c286c9e9-e562-4324-828c-091c4ce98195
+Which district is pincode 834001?,[pincode_lookup(pincode='834001')],,,original,original,c2911c77-ffd2-4acc-a815-4565e1fff79a
+Send two and a half lakh rupees to Arjun Reddy on UPI for medicine.,I cannot do this with the available functions.,,,original,original,c377d035-269f-43d0-a840-b26c505e5931
+'जुगाड़' का क्या अर्थ है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,f9589da2-5c9c-43c2-a51e-b6e765e1f80b
+Show my last 3 transactions.,[pay.mini_statement(count=3)],,,original,original,c3d8cc26-aedc-4504-86ff-652a6ef2cedb
+"I need my 12th marksheet, fetch it.",[digilockerFetch(document='class_12_marksheet')],,,original,original,c46f94ae-6cf2-445f-aa9f-6839336f293a
+"पुणे में सोने का भाव, 24 कैरेट।","[get_gold_price(city='Pune', karat=24)]",,,Hindi,hi,7c3a8d5c-1d6b-45f8-9160-51ca846e596a
+मेरा ऑर्डर FK7059640235 कहाँ है?,track_order(order_id='FK7059640235'),,,Hindi,hi,ea35d922-3297-4d0d-b0eb-37fdf7d069a5
+आसमान नीला क्यों होता है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,7d9ff33a-f5c3-4db1-8185-0324f1ddcf6d
+Set an alarm for 6:30 in the morning for train.,"[set_alarm(time='06:30', label='train')]",,,original,original,c72d9e62-ebbd-4861-96e4-ef7954a51ea2
+Send a UPI request of 2.5 lakh rupees to Mohammed Irfan for the dinner.,"[upiRequest(payer='Mohammed Irfan', amount=250000, note='dinner')]",,,original,original,c7ad8063-b595-4651-8041-24d71b49c3b7
+"Sun Direct recharge 840 rupees, subscriber ID 2942080183.","[dth_recharge(subscriber_id='2942080183', operator='Sun Direct', amount=840)]",,,original,original,c7b9290e-beab-4ff7-a68d-8a1778ec34cf
+"मुझे आज सुबह 11 बजे स्कूल की फीस जमा करने की याद दिलाएं और रात 10:30 बजे मुझे जगाएं, इसे 'gym' लेबल करें।","[setReminder(text='स्कूल की फीस जमा करें', date='2026-07-25', time='11:00'), set_alarm_v2(time='22:30', label='gym')]",,,Hindi,hi,26dac847-7383-47fd-83ca-2f9e273290d4
+"Wifi bill 199 rupees for BSNL account 9060450975, pay it. Also, wifi bill 450 rupees for JioFiber account 6097166190, pay it.","[broadband_bill_pay(account_id='9060450975', provider='BSNL', amount=199), broadband_bill_pay(account_id='6097166190', provider='JioFiber', amount=450)]",,,original,original,c820a689-4b0b-44f6-b4ae-10588c37f49c
+"Pay ₹2,50,000 towards my credit card ending 4852.",I cannot do this with the available functions.,,,original,original,c8399605-799e-4012-854d-42277d2cc77d
+क्या दिल्ली में आज पासपोर्ट के लिए स्लॉट खुले हैं?,"passport_appointment(city='Delhi', date='2027-01-21')",,,Hindi,hi,d2614ad5-cd0e-4b6b-9ad0-a9244a66ad0c
+"Pay my UPPCL electricity bill of 299 rupees, consumer number 639245047.","[electricity_bill_pay(consumer_number='639245047', board='UPPCL', amount=299)]",,,original,original,ccdafcb1-6f16-4963-9345-1af79b89b86d
+ट्रेन के लिए सुबह 11 बजे का अलार्म लगाएं।,"[set_alarm(time='11:00', label='train')]",,,Hindi,hi,9e762a1f-3539-408a-980b-328c5cbf90f2
+लखनऊ बड़ा है या पुणे?,मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,5ccd9f49-6131-4b8f-9605-c2d02b0f042c
+Remind me on July 9 at 9 at night to pay school fees.,"[set_reminder(text='pay school fees', date='2026-07-09', time='21:00')]",,,original,original,ce983e23-5a45-4807-b9fd-b48bfe1af822
+Call Suresh Patel.,[get_call_contact(contact_name='Suresh Patel')],,,original,original,ced2aec9-0192-461a-bf03-da3589ebb72c
+वर्तमान में TCS स्टॉक कैसा प्रदर्शन कर रहा है?,[citizen.stock_quote(symbol='TCS')],,,Hindi,hi,8e76a905-8067-4883-a584-081b7b8523c5
+Give me tips to study for my class 9 exams.,I cannot do this with the available functions.,,,original,original,d00f0ba7-2064-44b5-9c95-1a14c39d6560
+मुझे अहमदाबाद के बारे में एक रोचक तथ्य बताएं।,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,1c0a61fc-e66a-4566-8cd6-08373d261a50
+"FD maturity for ₹500, 6.5 percent, 1 years.","[fd_maturity(principal=500, annual_rate=6.5, years=1)]",,,original,original,d1a7e047-0412-413f-a4fe-456de0a7159d
+"Pay my BSNL broadband bill of ₹349, account 1658936727.","[do_broadband_bill_pay(account_id='1658936727', provider='BSNL', amount=349)]",,,original,original,d1ea5c57-e11a-4300-bb89-69f6a3a76419
+Are passport slots open in Delhi today?,"[passport_appointment(city='Delhi', date='2027-01-21')]",,,original,original,d2614ad5-cd0e-4b6b-9ad0-a9244a66ad0c
+GRZPC4630Z के लिए PAN-आधार लिंक स्थिति जांचें।,pan_aadhaar_link_status(pan='GRZPC4630Z'),,,Hindi,hi,6bee991f-122c-4e25-aa3c-2a60af1921b3
+मुझे मैसूर हवाई अड्डे से पिकअप कर मैसूर शहर के केंद्र तक जाने के लिए एक सेडन चाहिए।,"cab_book(pickup='मैसूर हवाई अड्डा', drop='मैसूर शहर का केंद्र', ride_type='सेडन')",,,Hindi,hi,fa3cf97a-ddfd-4a21-bce4-408009e5bd1d
+कनेक्शन W95556479 के लिए मदुरै का 840 रुपये का पानी का बिल जमा करें।,"[get_water_bill_pay(connection_id='W95556479', city='Madurai', amount=840)]",,,Hindi,hi,ab59a95b-e172-4464-9b73-755df9ac6b43
+How much money is in my current account?,[check_balance(account_type='current')],,,original,original,d794ea46-7585-4829-8ce7-69c3993d81d7
+"Transfer two and a half lakh rupees to account 68872995055, IFSC BARB0GAYAXX.","[utils.bank_transfer(account_number='68872995055', ifsc='BARB0GAYAXX', amount=250000)]",,,original,original,d80c6ffe-e408-443a-b034-e57cd68f8911
+मुझे पैराडाइस बिरयानी से चिकन बिरयानी की 1 प्लेट लाएं।,"food_order(restaurant='पैराडाइस बिरयानी', item='चिकन बिरयानी', quantity=1)",,,Hindi,hi,3cdc47af-7925-4b89-8311-eeee462d4a9e
+वाहन TN07EP9328 के लिए लंबित चालान की जांच करें।,vehicle_challan_check(vehicle_number='TN07EP9328'),,,Hindi,hi,2f81e092-5af5-438c-841c-ff7387e762ea
+Text 8292647376: I will reach by 8.,"[send_sms(mobile='8292647376', message='I will reach by 8')]",,,original,original,d8975995-6ea3-48f3-9faa-a919c9a261ea
+मेरा ऑर्डर FK1999646704 कहाँ है?,track_order(order_id='FK1999646704'),,,Hindi,hi,fb6bce79-1595-4bd4-a319-20843ac839b0
+Pay Rs 500 property tax in Mysuru for property PT5582233.,"[citizen.property_tax_pay(property_id='PT5582233', city='Mysuru', amount=500)]",,,original,original,d9bdbccc-9f4f-4852-a802-3043446f4996
+Any sleeper buses Kochi to Bhopal this Tuesday and find a seater bus from Chennai to Pune on November 15.,"[bus_search(source='Kochi', destination='Bhopal', date='2026-09-22', seat_type='sleeper'), bus_search(source='Chennai', destination='Pune', date='2026-11-15', seat_type='seater')]",,,original,original,d9d2b798-39d2-4d0a-b96b-e83891b19271
+"If I do a SIP of 500 rupees a month for 5 years at 15.0% return, what will I have?","[sip_calculator(monthly_amount=500, expected_return=15.0, years=5)]",,,original,original,db59a017-c564-459d-b9c3-79757aa8400b
+Send an SMS to 8182875190 saying Please send the documents.,"[send_sms(mobile='8182875190', message='Please send the documents')]",,,original,original,dc288416-ef2a-4235-8fe0-f285b1dd6435
+Check EPF balance for UAN 104228140763.,[epf_balance(uan='104228140763')],,,original,original,dc53067b-de9f-4886-935f-d48838a68cef
+"क्या मेरी माँ का पेंशन आ गया है? लाभार्थी आईडी 859032091, झारखंड।","pension_status(beneficiary_id='859032091', state='Jharkhand')",,,Hindi,hi,c286c9e9-e562-4324-828c-091c4ce98195
+"Send ₹1,00,000 to mummy on UPI for loan repayment.","[upi_send(payee='Mummy', amount=100000, note='loan repayment')]",,,original,original,dd6f20b3-8d73-4a1b-b3d3-54af51faed97
+मेरे चालू खाते में कितना पैसा है?,check_balance(account_type='current'),,,Hindi,hi,d794ea46-7585-4829-8ce7-69c3993d81d7
+"यदि मैं 20 लाख रुपये को 3 वर्ष के लिए 7.0% की दर पर सावधि जमा (FD) में रखता हूँ, तो मुझे कितनी राशि प्राप्त होगी?","[fd_maturity(principal=2000000, annual_rate=7.0, years=3)]",,,Hindi,hi,27bd374a-417a-4f2c-80d4-55ef3e7f3e51
+रात 10:30 बजे का अलार्म लगाएं।,[set_alarm(time='22:30')],,,Hindi,hi,56693649-2442-4ed9-8d2e-8749748ec2f7
+Recharge FASTag for PB25ZT8934 with 500 rupees.,"[fastag_recharge(vehicle_number='PB25ZT8934', amount=500)]",,,original,original,e22c7683-fe56-45cc-922a-880647e4143f
+Do a 719 rupees recharge on 6100457721.,"[mobile_recharge(mobile='6100457721', amount=719)]",,,original,original,e22f51ef-cbfb-4385-af18-d987eb31ffd1
+What will be the EMI on a loan of 2.5 lakh rupees at 14.5 percent for 24 months?,"[loanEmi(principal=250000, annual_rate=14.5, months=24)]",,,original,original,e2383acc-a801-455b-ae0b-bc7714380850
+"SIP 10,000 रुपये मासिक, 20 वर्ष, 10.0 प्रतिशत, अंतिम मूल्य?","[sip_calculator(maasik_raashi=10000, apekshit_laabhaansh=10.0, varsh=20)]",,,Hindi,hi,273ab387-f51b-4c89-be53-c6f1c40f95c5
+गुरुवार को वाराणसी से लखनऊ के लिए चार सदस्यों वाले परिवार की उड़ानें खोजें।,"[flight_search(source='Varanasi', destination='Lucknow', date='2026-05-21', passengers=4)]",,,Hindi,hi,9be19d40-b279-45e2-b4a0-08f074842905
+"क्या मेरी माँ का पेंशन आ गया है? लाभार्थी आईडी 434875111, उत्तर प्रदेश।",मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,8b177037-f86d-4fe3-921d-91d3509e5af3
+"Send 2,500 rupees by NEFT to account number 72221943552 with IFSC HDFC0002345.",I cannot do this with the available functions.,,,original,original,e489f8a6-8df1-47fb-97db-6439e6fd660a
+"Sun Direct recharge 450 rupees, subscriber ID 9629749940.",I cannot do this with the available functions.,,,original,original,e4e5f55f-9759-4770-8493-f5c52e6dd315
+"Check PNR 4847261518, is my ticket confirmed?",[pnr_status(pnr='4847261518')],,,original,original,e58e12bb-39e2-4b14-9ab5-0b1808f01632
+"यदि मैं 5 वर्षों के लिए 15.0% रिटर्न पर 500 रुपये मासिक की SIP करता हूँ, तो मेरे पास क्या होगा?","[sip_calculator(maasik_raashi=500, apekshit_ritarn=15.0, varsh=5)]",,,Hindi,hi,db59a017-c564-459d-b9c3-79757aa8400b
+Where is train 13387 running today?,"[train_running_status(train_number='13387', date='2026-09-17')]",,,original,original,e6c6ae66-b65a-425f-a847-d9d0023eb802
+मम्मी को कॉल करें।,[call_contact(contact_name='मम्मी')],,,Hindi,hi,230048ec-ca08-44d9-a060-63c3ee9dd7e3
+Are there any sleeper seats from Kochi to Nagpur tomorrow?,"[train_search(source='Kochi', destination='Nagpur', date='2027-08-07', travel_class='SL')]",,,original,original,e7826d83-b7e7-4c9a-b346-4961b62edaef
+"रांची में कनेक्शन W44757710 का पानी का बिल, 719 रुपये का भुगतान करें।",मैं उपलब्ध फ़ंक्शन्स के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,f05c7cef-0e87-4847-83e9-07352b265a94
+कल के लिए रायपुर का मौसम।,"weatherForecast(city='Raipur', date='2026-12-04')",,,Hindi,hi,b3cbe7c9-58d0-47cb-8f90-b28808d2aad2
+आज ट्रेन 13387 कहाँ चल रही है?,"train_running_status(train_number='13387', date='2026-09-17')",,,Hindi,hi,e6c6ae66-b65a-425f-a847-d9d0023eb802
+Is train number 12743 late today?,"[train_running_status(train_number='12743', date='2026-02-10')]",,,original,original,e9fe2876-8e36-41fd-b08f-f8a9ff793970
+Text 8292647376: Main 8 baje tak pahunch jaunga.,"send_sms(mobile='8292647376', message='Main 8 baje tak pahunch jaunga')",,,Hindi,hi,d8975995-6ea3-48f3-9faa-a919c9a261ea
+Where is my order FK7059640235?,[track_order(order_id='FK7059640235')],,,original,original,ea35d922-3297-4d0d-b0eb-37fdf7d069a5
+"ऑर्डर OD4230411442 ट्रैक करें, यह कब आएगा?",track_order(order_id='OD4230411442'),,,Hindi,hi,43fce4c8-2f32-46a2-a7be-cdf54ebd73e1
+मोबाइल नंबर 8778048277 पर 299 रुपये रिचार्ज करें।,"mobile_recharge(mobile='8778048277', amount=299)",,,Hindi,hi,0c9301dc-c06c-4868-baa0-b2c579669b04
+शाम 4:30 बजे का अलार्म लगाएं।,[set_alarm(time='16:30')],,,Hindi,hi,b4ffa546-3ae6-4436-97cb-ac8464475492
+"I lost my credit card ending 7211, block it now.","[pay.block_card(card_last4='7211', card_type='credit')]",,,original,original,ed55773c-a4c0-47d9-a3f6-efef740d4d5f
+"KA40BD8413 के लिए 1,000 रुपये का FASTag रिचार्ज करें।",मैं उपलब्ध फ़ंक्शनों के साथ यह नहीं कर सकता।,,,Hindi,hi,feac444b-a202-4b1e-b985-dfdb7227fca9
+Pay 2.5 lakh rupees property tax in Varanasi for property PT5669701.,"[property_tax_pay(property_id='PT5669701', city='Varanasi', amount=250000)]",,,original,original,eecdde59-a6fe-4a73-af7e-407b67757715
+अर्जुन रेड्डी को दवाइयों के लिए UPI पर ढाई लाख रुपये भेजें।,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,c377d035-269f-43d0-a840-b26c505e5931
+Find a sleeper bus from Ranchi to Surat a week from today.,"[bus_search(source='Ranchi', destination='Surat', date='2026-12-24', seat_type='sleeper')]",,,original,original,f022fcf5-13a5-40d8-b0ea-fcf21514b06b
+Give me a mini statement of the last 5 transactions.,I cannot do this with the available functions.,,,original,original,f04641ec-19e4-495e-a1e1-675f96585344
+"Water bill for connection W44757710 in Ranchi, pay 719 rupees.",I cannot do this with the available functions.,,,original,original,f05c7cef-0e87-4847-83e9-07352b265a94
+देहरादून किस लिए प्रसिद्ध है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,fcaf2e44-cb3d-458c-a3c0-89b34a20096a
+वरानसी में संपत्ति PT5669701 के लिए 2.5 लाख रुपये का संपत्ति कर जमा करें।,"property_tax_pay(property_id='PT5669701', city='Varanasi', amount=250000)",,,Hindi,hi,eecdde59-a6fe-4a73-af7e-407b67757715
+Send an SMS to 8707049996 saying Call me when you are free.,"[send_sms(mobile='8707049996', message='Call me when you are free')]",,,original,original,f3e37f0a-3d99-4085-8087-8a48e5bba88a
+"FD maturity for 20 lakh rupees, 6.5 percent, 1 years.","[fd_maturity(principal=2000000, annual_rate=6.5, years=1)]",,,original,original,f484d4b2-ad3e-4d54-b9cb-d61dcb4c4b99
+क्या आज ट्रेन नंबर 22668 लेट है?,"train_running_status(train_number='22668', date='2026-05-10')",,,Hindi,hi,f68682a6-4763-43a4-9492-c658f2524f87
+"Sun Direct का 450 रुपये का रिचार्ज, सब्सक्राइबर आईडी 9629749940।",मैं उपलब्ध फ़ंक्शंस के साथ यह नहीं कर सकता।,,,Hindi,hi,e4e5f55f-9759-4770-8493-f5c52e6dd315
+Is train number 22668 late today?,"[train_running_status(train_number='22668', date='2026-05-10')]",,,original,original,f68682a6-4763-43a4-9492-c658f2524f87
+"Pay ₹2,500 property tax in Delhi for property PT5751990.","[propertyTaxPay(property_id='PT5751990', city='Delhi', amount=2500)]",,,original,original,f694c9a3-4179-42e3-8de6-3922b3f3e204
+9 गुणा 21 कितना होता है?,मैं उपलब्ध फ़ंक्शंस के साथ यह नहीं कर सकता।,,,Hindi,hi,af1d1bfd-4e12-470c-a559-0b65837f92f2
+What is the meaning of 'jugaad'?,I cannot do this with the available functions.,,,original,original,f9589da2-5c9c-43c2-a51e-b6e765e1f80b
+"I need a sedan to Mysuru city centre, pickup from Mysuru airport.","[cab_book(pickup='Mysuru airport', drop='Mysuru city centre', ride_type='sedan')]",,,original,original,fa3cf97a-ddfd-4a21-bce4-408009e5bd1d
+मुझे नागपुर के बारे में एक रोचक तथ्य बताएं।,मैं उपलब्ध फ़ंक्शंस के साथ ऐसा नहीं कर सकता।,,,Hindi,hi,7a8ba7fa-fdac-47be-b3da-577b3b2fd0a7
+"मुझे कल नागपुर से जयपुर जाना है, कृपया मुझे स्लीपर ट्रेनें दिखाएं।","train_search(source='Nagpur', destination='Jaipur', date='2026-06-28', travel_class='SL')",,,Hindi,hi,fcd84911-099b-43c9-b653-1b0c2646dd8d
+What's the weather in Chennai this Sunday?,"[weather_forecast(city='Chennai', date='2026-11-29')]",,,original,original,fb1b9a8f-28df-49fe-b02e-4275152fae3e
+Where is my order FK1999646704?,[track_order(order_id='FK1999646704')],,,original,original,fb6bce79-1595-4bd4-a319-20843ac839b0
+क्या BR15KW0312 पर कोई ट्रैफिक चालान है?,run_vehicle_challan_check(vehicle_number='BR15KW0312'),,,Hindi,hi,5a27965e-5072-421e-af34-60dd68379ebb
+"PNR 6202786838 की जाँच करें, क्या मेरी टिकट कन्फर्म है?",pnr_status(pnr='6202786838'),,,Hindi,hi,631f26a1-80cc-48c2-9e5e-ed0262859fbb
+What is Dehradun famous for?,I cannot do this with the available functions.,,,original,original,fcaf2e44-cb3d-458c-a3c0-89b34a20096a
+Get my bike RC from DigiLocker.,[digilocker_fetch(document='vehicle_rc')],,,original,original,fcb21337-ba53-4bc8-84db-39aa4a708eab
+"I need to go from Nagpur to Jaipur tomorrow, show me sleeper trains.","[train_search(source='Nagpur', destination='Jaipur', date='2026-06-28', travel_class='SL')]",,,original,original,fcd84911-099b-43c9-b653-1b0c2646dd8d
+महाराष्ट्र में राशन कार्ड MA4456497022 की स्थिति जांचें।,"ration_card_status(ration_card_number='MA4456497022', state='Maharashtra')",,,Hindi,hi,0fb4cfa0-c062-4eca-87e2-342bea631d23
+20 मार्च को रात 9 बजे दूध का बिल चुकाने के लिए एक अनुस्मारक सेट करें।,"[set_reminder(text='दूध का बिल चुकाएं', date='2027-03-20', time='21:00')]",,,Hindi,hi,b2d414b6-04ae-4393-80ff-884a5228495c
+कनेक्शन W09077538 के लिए वाराणसी का 2310 रुपये का पानी का बिल जमा करें।,"water_bill_pay(connection_id='W09077538', city='Varanasi', amount=2310)",,,Hindi,hi,71b3b86a-e095-488b-8427-73abe8fbae95
+क्या सुबह गर्म पानी पीना स्वास्थ्यवर्धक है?,मैं उपलब्ध फ़ंक्शन्स के साथ यह नहीं कर सकता।,,,Hindi,hi,8f4727bb-9093-43bd-b94e-c70d94eaf353
+गुरप्रीत कौर से ट्यूशन के लिए 50 हजार रुपये UPI पर देने को कहें।,"upi_request(payer='गुरप्रीत कौर', amount=50000, note='ट्यूशन')",,,Hindi,hi,5adb0efa-a98d-4c8a-b9db-c20c50cb3305
+"Recharge FASTag for KA40BD8413 with 1,000 rupees.",I cannot do this with the available functions.,,,original,original,feac444b-a202-4b1e-b985-dfdb7227fca9
+"UPI से मेरी पत्नी को 15 लाख रुपये भेजें, नोट: किराना।","upi_send(payee='पत्नी', amount=1500000, note='किराना')",,,Hindi,hi,17da68f2-eaf5-4d33-b88e-2a023c72c0b2
+क्या PB32DY6638 पर कोई ट्रैफिक चालान है?,vehicle_challan_check(vehicle_number='PB32DY6638'),,,Hindi,hi,1d3bd887-913a-4686-93ac-edb1d014b97f

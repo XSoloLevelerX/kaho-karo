@@ -79,7 +79,13 @@ def build_prompt(tokenizer, messages, model_id):
                 merged.append(dict(m))
         msgs = merged
         return tokenizer.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
-    return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+    # Qwen3.5 opens a <think> block by default; BFCL prompt mode wants the call directly, and the SFT target is
+    # rendered after an empty think block, so eval with thinking off: "<think>\n\n</think>\n\n" prefilled.
+    return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True, **chat_kwargs(model_id))
+
+
+def chat_kwargs(model_id):
+    return {"enable_thinking": False} if "qwen" in model_id.lower() else {}
 
 
 TRANSLATE_PROMPT = ("Translate the following text to English. Keep names, numbers, codes and IDs exactly as they are. "
@@ -100,7 +106,7 @@ def pick_items(cats, per_cat, seed):
 def cmd_run(a):
     from mlx_lm import load as mlx_load, generate
 
-    model, tok = mlx_load(a.model)
+    model, tok = mlx_load(a.model, adapter_path=a.adapter)
     out = RUNS / f"{a.tag}.jsonl"
     out.parent.mkdir(exist_ok=True)
     done = {json.loads(l)["id"] for l in open(out)} if out.exists() else set()
@@ -116,7 +122,7 @@ def cmd_run(a):
                 for m in q:
                     if m["role"] == "user":
                         tp = tok.apply_chat_template([{"role": "user", "content": TRANSLATE_PROMPT + m["content"]}],
-                                                     tokenize=False, add_generation_prompt=True)
+                                                     tokenize=False, add_generation_prompt=True, **chat_kwargs(a.model))
                         m["content"] = translation = generate(model, tok, prompt=tok.encode(tp, add_special_tokens=False),
                                                               max_tokens=400, verbose=False).strip()
             prompt = build_prompt(tok, messages_for(it), a.model)
@@ -188,6 +194,7 @@ if __name__ == "__main__":
     r = sub.add_parser("run")
     r.add_argument("--model", required=True)
     r.add_argument("--tag", required=True)
+    r.add_argument("--adapter", default=None, help="mlx LoRA adapter dir (release.py to-mlx)")
     r.add_argument("--cats", nargs="+", default=CATS)
     r.add_argument("--per-cat", type=int, default=0, help="random subset per category (0 = all)")
     r.add_argument("--seed", type=int, default=0)

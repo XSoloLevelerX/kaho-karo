@@ -1,0 +1,661 @@
+row_id,target_language_code,query
+seed_01693,hi-Latn,gais ejensi ko kol karne ke lie 14 disambar ko subah 9:30 baje ek rimaindar set karen.
+seed_01261,hi-Latn,"mina kumari se yu pi ai (UPI) ke zarie rat ke khane ke 7,500 rupye ka bhugatan karne ko kahen."
+seed_02727,hi-Latn,mujaphpharapur men sampatti PT1115957 ke lie dhai lakh rupye ka sampatti kar jama karen.
+seed_00661,hi-Latn,kal surat men pasaport apointament khojen.
+seed_02046,hi-Latn,6001436260 par 'krripya dastaveza bhejen' kahakar ek SMS bhejen aur 9716703458 par 'main 8 baje tak pahunch jaunga' kahakar ek SMS bhejen.
+seed_01426,hi-Latn,"IMPS dvara 1200 rupye 235071323199 par bhejen, IFSC kod PUNB0456700 hai."
+seed_01829,hi-Latn,UP26JG4176 ke lie 2000 rupye ka FASTag richarj karen.
+seed_00843,hi-Latn,tin din bad kochchi men kitni garmi hogi?
+seed_00146,hi-Latn,main apani hastalekhan men kaise sudhar kar sakta hun?
+seed_01899,hi-Latn,"yadi main 20 varshon tak 15.0% ritarn par 500 rupye masik ki esaaipi karta hun, to mere pas kya rashi hogi?"
+seed_01231,hi-Latn,"mujhe dopahar 2 baje jagaen, ise 'train' lebal karen, aur subah 11 baje ke lie bhi ek alarm set karen."
+seed_00227,hi-Latn,panjab men 047637089 ke lie vrriddhavastha penshan ki sthiti janchen.
+seed_02450,hi-Latn,krripya papa ko phon karen.
+seed_00447,hi-Latn,"agar main 3 varsh ke lie 7.25% ki dar se ₹1,00,000 ephadi men jama karta hun, to mujhe kitni rashi milegi?"
+seed_02265,hi-Latn,NEFT ke madhyam se 2.5 lakh rupye khata sankhya 953061791790 men IFSC CNRB0002468 ke sath bhejen.
+seed_00664,hi-Latn,Bikanervala se 3 masala dosa ordar karen.
+seed_00770,hi-Latn,"jayapur men PT2117051 ke lie haus taiksa, 2.5 lakh rupye ka bhugatan karen."
+seed_00797,hi-Latn,NEFT dvara 20 lakh rupye khata sankhya 10307956711131 men IFSC PUNB0456700 ke sath bhejen.
+seed_01104,hi-Latn,"mujhe rat 10:30 baje jagaen, ise 'train' lebal karen."
+seed_02979,hi-Latn,haidarabad ka itihas kya hai?
+seed_02082,hi-Latn,mujhe is mahine kard TA9728917119 par kitna rashan milega? main tamilanadu men rahta hun.
+seed_01348,hi-Latn,"PNR 4809209649 ki janch karen, kya meri tikat kanpharm hai?"
+seed_02948,hi-Latn,mere metro kard 250656970511 ko 500 rupye se richarj karen.
+seed_02417,hi-Latn,haladiram se 3 panir batar masala ordar karen.
+seed_01689,hi-Latn,"₹500 ke rrina, 8.5% byaja, 5 varsh ke lie emi. sath hi, masik ₹10,000 ki SIP, 20 varsha, 10.0 pratishata, antim muly kya hoga?"
+seed_00343,hi-Latn,"kya meri man ka penshan a gaya hai? labharthi aidi 303584065, maharashtra."
+seed_01673,hi-Latn,kya TN39FN9745 par koi traiphik chalan hai?
+seed_01684,hi-Latn,mujhe is mahine kard JH4894504812 par kitna rashan milega? main jharakhand men rahta hun.
+seed_00668,hi-Latn,aj se ek saptah bad dopahar 2 baje gais ejensi ko kol karne ke lie ek rimaindar set karen.
+seed_00287,hi-Latn,sadi kaise pahanen?
+seed_02965,hi-Latn,aj tren 19890 kahan chal rahi hai?
+seed_01212,hi-Latn,"20 varshon ke lie 10.0 pratishat ki dar par ₹15,00,000 ke rrin ki iemaai kya hogi?"
+seed_02563,hi-Latn,kya kal pune se bhuvaneshvar ke lie koi pratham shreni (First AC) ki siten upalabdh hain?
+seed_01870,hi-Latn,kya aj tren sankhya 18465 let hai?
+seed_01559,hi-Latn,"UPI se 7500 rupye vikram chauhan ko bhejen, nota: kiraya."
+seed_01632,hi-Latn,"agara men kanekshan W14108028 ka pani ka bila, 239 rupye ka bhugatan karen."
+seed_02550,hi-Latn,"pinakod 110001 kis jile ka hai? sath hi, kis dakaghar ka pinakod 823001 hai?"
+seed_02205,hi-Latn,7 guna 29 kya hota hai?
+seed_01894,hi-Latn,"ordar AMZ6913262432 ko traik karen, yah kab aega?"
+seed_01309,hi-Latn,"bharat gais se elapiji riphil ordar karen, mera aidi 85637225 hai. sath hi, mere pienaar 1270676505 ki sthiti kya hai?"
+seed_01324,hi-Latn,"debit kard 1790 ko blok karen, yah chori ho gaya tha."
+seed_02710,hi-Latn,kya rayapur men agale somavar ko pasaport ke lie slot upalabdh hain?
+seed_00478,hi-Latn,mujhe 5 kilo chaval ghar par dilivar karavane hain.
+seed_00902,hi-Latn,6123245219 par 'jab ap свобод hon to mujhe kol karen' kahte hue ek SMS bhejen.
+seed_00238,hi-Latn,8041543533 ko 239 rupye se richarj karen.
+seed_02551,hi-Latn,mera Dish TV kanekshan 2017763646 ko 199 rupye se richarj karen.
+seed_01692,hi-Latn,mujhe deharadun ke bare men ek rochak tathy bataen.
+seed_02478,hi-Latn,"mera kredit kard kho gaya hai jiska ant 1538 par hota hai, ise abhi blok karen."
+seed_02691,hi-Latn,"anjali das ko yupiai se dhai lakh rupye bhejen, nota: skul phisa."
+seed_02721,hi-Latn,mujhe is mahine kard UT8119053471 par kitna rashan milega? main uttar pradesh men rahta hun.
+seed_02195,hi-Latn,tren ke lie sham 4:30 baje ka alarm lagaen.
+seed_01608,hi-Latn,"7,500 rupye ke rrin par 9.25 pratishat ki dar se 24 mahine ke lie iemaai kya hogi?"
+seed_02368,hi-Latn,"mujhe subah 7 baje jagaen, ise 'office' lebal karen, aur DigiLocker se meri 12vin ki markashit bhi daunalod karen."
+seed_00867,hi-Latn,"bharat gais silindar buk karen, upabhokta aidi 35303819."
+seed_01878,hi-Latn,"tyushan phis ke lie ramesh kumar ko ₹15,00,000 ka UPI anurodh bhejen."
+seed_01229,hi-Latn,mere eyaratel DTH kanekshan 3730503695 ko 239 rupye se richarj karen.
+seed_00575,hi-Latn,mujhe apani kaksha 11 ki parikshaon ki taiyari ke lie sujhav den.
+seed_02468,hi-Latn,vahan UP15GM6470 ke lie lambit chalan janchen.
+seed_01219,hi-Latn,"bharat gais silendar buk karen, upabhokta aidi 34903374."
+seed_01246,hi-Latn,"mujhe aj rat 9 baje gais ejensi ko phon karne ki yad dilaen. sath hi, mujhe 27 navambar ko dopahar 2 baje baik ka bima navinikrrit karne ki bhi yad dilaen."
+seed_02639,hi-Latn,"kard 2993 ka kredit kard bila, 50,000 rupye ka bhugatan karen."
+seed_01657,hi-Latn,mobail nambar 7615765167 par ₹349 richarj karen.
+seed_01008,hi-Latn,mujhe chennai relve steshan se chennai jila aspatal tak ek oto raid buk karva den.
+seed_00267,hi-Latn,kya 23 aktubar ko maisuru se kolakata ke lie koi pharst esi siten upalabdh hain?
+seed_01983,hi-Latn,"chennai men sone ki kimata, 24 kaireta."
+seed_00620,hi-Latn,"bijli ka bil 450 rupaye, UPPCL, upabhokta sankhya 150561921, krripya bhugatan karen, aur sath hi lakhanau bas staind se lakhanau relve steshan tak sedan raid buk karen."
+seed_02017,hi-Latn,"bharat gais silindar buk karen, upabhokta aidi 58079479."
+seed_01484,hi-Latn,UAN 104726252170 ke lie EPF shesh janchen.
+seed_02443,hi-Latn,"gais khatm ho gai hai, 20436264 ke lie HP Gas riphil buk karen."
+seed_02900,hi-Latn,is shanivar dilli men kitni garmi hogi?
+seed_00322,hi-Latn,nagapur men sampatti PT6510341 ke lie 7500 rupye ka sampatti kar jama karen.
+seed_01368,hi-Latn,aj guvahati se ahamadabad ke lie ham tin logon ki sabse sasti udana.
+seed_01933,hi-Latn,"15 hazar rupye khata sankhya 01284114374 men sthanantarit karen, IFSC icic0006789."
+seed_00433,hi-Latn,"mumbai men kanekshan W29271959 ke lie pani ka bila, ₹349 ka bhugatan karen."
+seed_02102,hi-Latn,"masik 10,000 rupye ka SIP, 15 varsha, 15.0 pratishata, antim mulya?"
+seed_00370,hi-Latn,"agara men kanekshan W93858332 ka pani ka bila, 2310 rupye ka bhugatan karen."
+seed_01562,hi-Latn,mujhe parson subah 6:30 baje gais ejensi ko phon karne ki yad dilaen.
+seed_00646,hi-Latn,"aj ke lie 19457 ki laiv sthiti bataen, aur gaya relve steshan se gaya havai adde ke lie ek oto buk karen."
+seed_00052,hi-Latn,"mujhe apana pain kard chahie, krripya ise prapt karen."
+seed_02544,hi-Latn,"9275333955 par ₹349 ka richarj karen. sath hi, kredit kard 6223 ko blok karen, yah chori ho gaya tha."
+seed_01976,hi-Latn,"yadi main 2 varshon ke lie 7.25% ki dar par ₹2,500 ek savdhi jama (FD) men jama karta hun, to mujhe kitni rashi prapt hogi?"
+seed_00290,hi-Latn,"mere bachat khate men kitna paisa hai, aur sath hi 15 jun ko tren 15257 kahan chal rahi hai?"
+seed_00157,hi-Latn,kya PNR 9859193001 abhi bhi pratiksha suchi men hai?
+seed_01380,hi-Latn,"PNR 5921240483 ki janch karen, kya meri tikat kanpharm hai, aur sath hi mera TNEB bijli bil 1,260 rupaye, upabhokta sankhya 851950538 ka bhugatan karen."
+seed_00071,hi-Latn,mujhe apani kaksha 7 ki parikshaon ki taiyari ke lie sujhav den.
+seed_01199,hi-Latn,7759325007 par 199 rupye ka richarj karen.
+seed_00573,hi-Latn,"mujhe rat ke 9 baje jagaen, ise 'office' lebal karen. sath hi, mere kredit kard jiska ant 2119 hai, par ₹1,00,000 ka bhugatan karen."
+seed_02076,hi-Latn,saravna bhavan se 2 chole bhature ordar karen.
+seed_02473,hi-Latn,8936762423 par ek esaemaes bhejen jismen likha ho: 'jab ap свобод hon to mujhe kol karen.'
+seed_01495,hi-Latn,"krripya anil yadav ko phon karen. sath hi, mujaphpharapur men 24 kairet sone ka bhav bataen."
+seed_00241,hi-Latn,"mera 299 rupye ka BESCOM bijli bil jama karen, upabhokta sankhya 356451275 hai."
+seed_00362,hi-Latn,mera ordar OD6992009421 kahan hai?
+seed_01053,hi-Latn,GRHPE1508C ke lie pan-adhar link sthiti ki janch karen.
+seed_02129,hi-Latn,guruvar ko jayapur se haidarabad ke lie 2AC trenen dikhaen.
+seed_00642,hi-Latn,vahan DL04RR7063 ke lie lambit chalan janchen.
+seed_00214,hi-Latn,"gais samapt ho gai hai, 02527331 ke lie inden riphil buk karen."
+seed_02009,hi-Latn,kya 10 aktubar ko pune se kochchi ke lie koi sitar basen upalabdh hain?
+seed_02887,hi-Latn,"ordar AMZ3544717233 ko traik karen, yah kab aega?"
+seed_00091,hi-Latn,kya tin din bad jayapur se deharadun ke lie koi slipar bas upalabdh hai?
+seed_02763,hi-Latn,mere lie 7 march ko vijayavada se agara ki udanen khojen.
+seed_02584,hi-Latn,"mera debit kard jiska ant 9752 hai, kho gaya hai, ise abhi blok karen."
+seed_01628,hi-Latn,aj rayapur men 22 kairet sone ka bhav kya hai?
+seed_01789,hi-Latn,kanekshan W00034084 ke lie pune ka 450 rupye ka pani ka bil jama karen.
+seed_02469,hi-Latn,"SIP 500 rupye masika, 5 varsha, 10.0 pratishata, antim mulya?"
+seed_00565,hi-Latn,kanekshan W17594939 ke lie haidarabad ka ₹349 ka pani ka bil jama karen.
+seed_02685,hi-Latn,"10 varshon ke lie 12.0 pratishat ki dar par ₹1,00,000 ke rrin ki masik kist (EMI) kya hogi?"
+seed_00144,hi-Latn,"abdul rahaman se kiraye ke hisse ke lie 2,500 rupye UPI par bhugatan karne ko kahen."
+seed_00672,hi-Latn,kya 2 march ko pune se gaya ke lie koi slipar bas upalabdh hai?
+seed_00195,hi-Latn,mujhe budhavar subah 9:30 baje dudh ka bil chukane ki yad dilaen.
+seed_00222,hi-Latn,"yadi main 1 varsh ke lie 7.25% ki dar se FD men 7500 rupye jama karta hun, to mujhe kitna milega? sath hi, 6322445275 par ek SMS bhejen jismen likha ho ki main 8 baje tak pahunch jaunga."
+seed_02344,hi-Latn,"yadi main 1 varsh ke lie 7.25% ki dar se ₹15,000 ephadi men jama karta hun, to mujhe kitni rashi prapt hogi?"
+seed_01131,hi-Latn,rrin chukauti ke lie lakshmi ayyar ko UPI par ek karoda rupye bhejen.
+seed_00959,hi-Latn,9208274845 par 199 rupye ka richarj karen.
+seed_01470,hi-Latn,"SIP 10,000 rupye masika, 5 varsha, 12.0 pratishata, antim mulya?"
+seed_02637,hi-Latn,"PNR 9857292388 ki janch karen, kya meri tikat kanpharm hai?"
+seed_00777,hi-Latn,"aj bhopal men 24 kairet sone ki dar kya hai, aur sath hi gaya men 22 kairet sone ki kimat bataen."
+seed_01319,hi-Latn,kard 6387 ka kredit kard bil 20 lakh rupye ka bhugatan karen.
+seed_02172,hi-Latn,kya TN19GB6791 par koi traiphik chalan hai?
+seed_01984,hi-Latn,"is somavar ke lie guvahati se mumbai jane vali slipar trenen dikhaen aur mujhe is shukravar ranchi se pune jana hai, krripya slipar trenen dikhaen."
+seed_00530,hi-Latn,mujhe is mahine kard UT9273317209 par kitna rashan milega? main uttar pradesh men rahta hun.
+seed_00614,hi-Latn,"mere kredit kard jiska ant 6861 se hota hai, ki or 1200 rupye ka bhugatan karen, aur kard 2863 ke lie bhi 500 rupye ka kredit kard bil ka bhugatan karen."
+seed_01646,hi-Latn,mere tata ple kanekshan 6926264785 ko 450 rupye se richarj karen.
+seed_02232,hi-Latn,"500 rupye ki savdhi jama (FD) ki paripakvata, byaj dar 7.25 pratishata, avadhi 3 varsha."
+seed_00978,hi-Latn,kanapur ka ₹349 ka jal bil kanekshan W83252293 ke lie jama karen.
+seed_02438,hi-Latn,JZGPS8182D ke lie pan-adhar link sthiti ki janch karen.
+seed_02658,hi-Latn,"mujhe 17 pharavri ko patna se nagapur jana hai, krripya pahli shreni ki AC trenen dikhaen."
+seed_01463,hi-Latn,aj se ek saptah bad varansi se deharadun ke lie tin logon ki sabse sasti udana.
+seed_01449,hi-Latn,"kya DL10HH1394 par koi traiphik chalan hai? sath hi, vahan UP08UC5729 ke lie lambit chalan bhi janchen."
+seed_02734,hi-Latn,"yadi main 15 varshon ke lie 15.0% ritarn par masik 5 hazar rupye ki SIP karta hun, to mere pas kya rashi hogi?"
+seed_02649,hi-Latn,"mujhe aj se ek saptah bad rayapur se surat jana hai, krripya pahli shreni ki vatanukulit trenen dikhaen aur haladiram se ek chikan birayani ka ordar den."
+seed_01968,hi-Latn,aj surat men pasaport apointament khojen.
+seed_01766,hi-Latn,"ordar AMZ2369528587 ko traik karen, yah kab aega?"
+seed_01117,hi-Latn,mujhe is mahine kard OD3403385560 par kitna rashan milega? main odisha men rahta hun.
+seed_02993,hi-Latn,6954876221 par 'krripya dastaveza bhejen' kahte hue ek SMS bhejen.
+seed_02301,hi-Latn,aj madurai men 22 kairet sone ka bhav kya hai?
+seed_01135,hi-Latn,rat ke khane ke lie phatima begam ko dhai lakh rupye ka UPI anurodh bhejen.
+seed_01244,hi-Latn,kanapur men kal ke lie pasaport apointament khojen.
+seed_02337,hi-Latn,"kya is shanivar ko kanapur se guvahati ke lie koi sitar bas upalabdh hai, aur krripya PNR 8244920429 ki janch karen, kya meri tikat kanpharm hai?"
+seed_01067,hi-Latn,mobail nambar 9804800162 par 239 rupye jama karen.
+seed_01467,hi-Latn,"yatra ke lie priya sharma ko ₹15,000 ka UPI anurodh bhejen."
+seed_00445,hi-Latn,"24 mahinon ke lie 12.0 pratishat ki dar par ₹2,50,000 ke rrin ki iemaai kya hogi?"
+seed_00893,hi-Latn,aj se ek saptah bad guvahati men pasaport apointament khojen.
+seed_01235,hi-Latn,kya 22 mai ko madurai se guvahati ke lie koi sitar bas upalabdh hai?
+seed_01489,hi-Latn,"NEFT ke madhyam se 2,500 rupye khata sankhya 630205367568 men IFSC PUNB0456700 ke sath bhejen."
+seed_02803,hi-Latn,"ahamadabad men kanekshan W57688908 ka pani ka bila, 2310 rupye ka bhugatan karen."
+seed_00361,hi-Latn,kard 4726 ka kredit kard bil ek lakh rupye ka bhugatan karen.
+seed_02498,hi-Latn,"krripya meri patni ko phon karen. sath hi, meri bahan ko bhi kol karen."
+seed_01959,hi-Latn,7 guna 18 kya hota hai?
+seed_01325,hi-Latn,kavita sinh ko rrin chukauti ke lie UPI ke madhyam se 20 lakh rupye ka bhugatan karen.
+seed_01150,hi-Latn,"mere kredit kard jiska ant 7581 se hota hai, ki or ₹2,50,000 ka bhugatan karen."
+seed_00356,hi-Latn,"bijli ka bil 1,260 rupaye, BESCOM, upabhokta sankhya 304165652, krripya bhugatan karen."
+seed_02092,hi-Latn,mobail nambar 6543285674 par 719 rupye ka richarj karen.
+seed_01817,hi-Latn,UAN 108900689622 ke lie EPF shesh janchen.
+seed_00044,hi-Latn,kis dakaghar ka pin kod 781001 hai?
+seed_02359,hi-Latn,"mujhe aj ahamadabad se haidarabad jana hai, krripya slipar trenen dikhaen."
+seed_02131,hi-Latn,mera metro kard 196782790610 men 200 rupye richarj karen.
+seed_01504,hi-Latn,kya 2 navambar ko bhuvaneshvar men pasaport ke lie slot khule hain?
+seed_00272,hi-Latn,"rajesh varma ko rat ke khane ke lie ₹2,500 ka UPI anurodh bhejen aur rekha tivari se rat ke khane ke lie UPI par mujhe ₹15,00,000 ka bhugatan karne ko kahen."
+seed_01115,hi-Latn,mujhe madurai ke bare men ek rochak tathy bataen.
+seed_02223,hi-Latn,"Priya Sharma ko davai ke lie UPI ke madhyam se ₹2,50,000 ka bhugatan karen."
+seed_00527,hi-Latn,rrin chukauti ke lie anjali das ko yupiai ke madhyam se dhai lakh rupye bhugatan karen.
+seed_02080,hi-Latn,WLLPL5098B ke lie PAN-Aadhaar link sthiti ki janch karen.
+seed_01973,hi-Latn,log lohri kyon manate hain?
+seed_01082,hi-Latn,patna aur maisur men se kaun sa bada hai?
+seed_00189,hi-Latn,gujarat men 353609522 ke lie vrriddhavastha penshan ki sthiti janchen.
+seed_00114,hi-Latn,sanjay mishra se tyushan ke lie 50 hajar rupye UPI par dene ko kahen.
+seed_01036,hi-Latn,kal indaur men mausam kaisa rahega?
+seed_01047,hi-Latn,agale budhavar ko subah 11 baje gais ejensi ko phon karne ka rimaindar set karen.
+seed_02241,hi-Latn,kya aj tren nambar 18781 let hai?
+seed_02705,hi-Latn,kya kal madurai men barish hogi?
+seed_02666,hi-Latn,"nagapur men kanekshan W00072178 ka pani ka bila, 239 rupye ka bhugatan karen."
+seed_01407,hi-Latn,"yadi main 5 varshon ke lie 12.0% ritarn par masik 5 hajar rupye ka SIP karta hun, to mere pas kya rashi hogi aur main apane kredit kard jiska ant 4828 se hota hai, ki or 15 lakh rupye ka bhugatan karun?"
+seed_01584,hi-Latn,"debit kard 2309 ko blok karen, yah chori ho gaya tha."
+seed_02877,hi-Latn,vidyut bil ke lie vikram chauhan ko UPI par 1 karoda rupye bhejen.
+seed_00190,hi-Latn,shanivar ke lie 14933 ki laiv sthiti.
+seed_01583,hi-Latn,mujhe tin dinon men sham 8:15 baje parsal lene ki yad dilaen.
+seed_00347,hi-Latn,kya is mangalavar ko mumbai men pasaport ke slot khule hain?
+seed_00454,hi-Latn,kya tren nambar 18672 aj let hai?
+seed_00394,hi-Latn,"mujhe is mahine kard BI9420771671 par kitna rashan milega? main bihar men rahta hun. sath hi, panjab men rashan kard PU6342977156 ki sthiti janchen."
+seed_00165,hi-Latn,pinakod 823001 kis jile ka hai?
+seed_01750,hi-Latn,"ordar OD2842091319 ko traik karen, yah kab aega?"
+seed_00621,hi-Latn,"mujhe subah 7 baje jagaen, aur ise 'office' lebal karen."
+seed_00192,hi-Latn,aj bhuvaneshvar men 22 kairet sone ka bhav kya hai?
+seed_02013,hi-Latn,tamilanadu men 624815919 ke lie vrriddhavastha penshan ki sthiti janchen.
+seed_00967,hi-Latn,pinakod 411001 kis jile ka hai?
+seed_02933,hi-Latn,"bijli ka bil 199 rupaye, BESCOM, upabhokta sankhya 778399021, krripya bhugatan karen."
+seed_00965,hi-Latn,mammi ko kol karen.
+seed_00046,hi-Latn,"7,500 rupaye, 7.5 pratishata, 5 varsh ki avadhi ke lie savdhi jama (FD) ki paripakvata rashi."
+seed_02286,hi-Latn,vahan WB20RS7333 ke lie lambit chalan janchen aur is guruvar ko chennai men pasaport apointament khojen.
+seed_01767,hi-Latn,1 karoda rupye ke rrin par 10.0 pratishat ki dar se 5 varshon ke lie iemaai kya hogi?
+seed_01660,hi-Latn,5 julai ko patna se mumbai ke lie slipar bas khojen.
+seed_02660,hi-Latn,"bhuvaneshvar se nagapur ke lie agale guruvar ko char sadasyon vale parivar ke lie udanen khojen, aur varansi se dilli ke lie parson char sadasyon vale parivar ke lie bhi udanen khojen."
+seed_01920,hi-Latn,"tata ple richarj 840 rupaye, sabsakraibar aidi 9021710742."
+seed_02341,hi-Latn,"50 hazar rupaye, 7.5 pratishata, 1 varsh ke lie FD ki paripakvata."
+seed_00083,hi-Latn,khata sankhya 75994497620 aur IFSC BARB0GAYAXX par NEFT dvara 1200 rupye bhejen.
+seed_01924,hi-Latn,agale somavar ke lie 17804 ki laiv sthiti.
+seed_00425,hi-Latn,UAN 107426033611 ke lie EPF shesh janchen.
+seed_02267,hi-Latn,dava ke lie vikram chauhan ko UPI par barah sau rupye bhejen.
+seed_02686,hi-Latn,kis dakaghar ka pin kod 302001 hai?
+seed_01587,hi-Latn,"eyaratel ditiech 719 rupye ka richarja, grahak aidi 1357928623."
+seed_00341,hi-Latn,rat ke khane ke lie kavita sinh ko 15 hajar rupye ka UPI anurodh bhejen.
+seed_01111,hi-Latn,kya UP22EV8390 par koi traiphik chalan hai?
+seed_02831,hi-Latn,"yadi main 20 varshon tak 15.0% ritarn par masik 10,000 rupye ki SIP karta hun, to mere pas kya rashi hogi?"
+seed_00689,hi-Latn,mere bachat khate men kitna paisa hai?
+seed_02886,hi-Latn,"mera BSNL brodabaind bil Rs 2310, khata 6227795808 ka bhugatan karen."
+seed_01141,hi-Latn,"ordar AMZ9488103752 traik karen, yah kab aega?"
+seed_02423,hi-Latn,odisha men rashan kard OD9769066007 ki sthiti janchen.
+seed_01620,hi-Latn,kya mera PAN KFUPE2325Q Aadhaar se link hai?
+seed_02677,hi-Latn,9645732574 par ₹349 ka richarj karen.
+seed_01835,hi-Latn,"yatra ke lie priya sharma ko 2,50,000 rupye ka UPI anurodh bhejen, aur ratribhoj ke lie rajesh varma ko 2,500 rupye ka UPI anurodh bhi bhejen."
+seed_01655,hi-Latn,meri kar BR36MG1286 ke FASTag men 500 rupye jama karen.
+seed_00255,hi-Latn,"yadi main 15 hajar rupye ko 7.25% ki dar se 1 varsh ke lie savdhi jama (FD) men rakhta hun, to mujhe kitna milega? sath hi, bengaluru men 24 kairet sone ka muly bataen."
+seed_02459,hi-Latn,kya RJ40XS1023 par koi traiphik chalan hai?
+seed_02141,hi-Latn,"mera Airtel Xstream brodabaind bil 450 rupye ka jama karen, khata 7927658956."
+seed_00778,hi-Latn,mere PNR 1609854560 ki sthiti kya hai?
+seed_01509,hi-Latn,aj kanapur men 24 kairet sone ka bhav kya hai?
+seed_02054,hi-Latn,mujhe dominoza se 1 plet vej thali lakar den.
+seed_01624,hi-Latn,kya tren nambar 16315 kal let hai?
+seed_01171,hi-Latn,"mujhe kochchi bas staind se kochchi relve steshan tak ek mini raid buk karavaen, aur sath hi maisuru relve steshan se maisuru jila aspatal tak ek sedan raid bhi buk karavaen."
+seed_00789,hi-Latn,ramesh kumar se rat ke khane ke lie 1 lakh rupye UPI par bhugatan karne ko kahen.
+seed_02800,hi-Latn,"mera kredit kard jiska ant 7449 hai, kho gaya hai, ise abhi blok karen."
+seed_02515,hi-Latn,"5 varshon ke lie 8.5 pratishat ki dar par ₹15,00,000 ke rrin ki iemaai kya hogi?"
+seed_01777,hi-Latn,mujhe is mahine gujarat men rahne vale kard GU4858298510 par kitna rashan milega?
+seed_01783,hi-Latn,"mujhe apani kaksha 10 ki markashit chahie, krripya use prapt karen."
+seed_00424,hi-Latn,"mujhe shanivar ko dilli se vijayavada jana hai, krripya 2AC trenen dikhaen."
+seed_01488,hi-Latn,mere metro kard 596251150477 ko 500 rupye se richarj karen.
+seed_00543,hi-Latn,indaur men sampatti PT1481947 ke lie ek karoda rupye ka sampatti kar jama karen.
+seed_01801,hi-Latn,6802408204 par ek SMS bhejen jismen likha ho: krripya dastaveza bhejen.
+seed_00446,hi-Latn,mera pieph shesh kya hai? yueen 107047546968.
+seed_02810,hi-Latn,vahan WB10GT6663 ke lie lambit chalan janchen.
+seed_02000,hi-Latn,panjab men rashan kard PU0970135147 ki sthiti janchen.
+seed_00604,hi-Latn,vahan PB24ER4551 ke lie lambit chalan janchen.
+seed_01389,hi-Latn,8209360999 par 299 rupye ka richarj karen.
+seed_00145,hi-Latn,is mangalavar ke lie agara se pune ki do logon ke lie udanen khojen.
+seed_01269,hi-Latn,10 kilo ata ordar karen.
+seed_00034,hi-Latn,haladiram se 2 chole bhature ordar karen.
+seed_01145,hi-Latn,mera pieph shesh kya hai? yueen 104966761887 aur yueen 107416018777 ke lie ipieph shesh janchen.
+seed_02381,hi-Latn,TGAPT2243Z ke lie pan-adhar link sthiti ki janch karen.
+seed_01314,hi-Latn,"1 karoda rupye ki savdhi jama (FD) ki paripakvata, 7.5 pratishata, 5 varsha."
+seed_00452,hi-Latn,240 mahinon ke lie 8.5 pratishat ki dar par 7500 rupye ke rrin ki masik kist (EMI) kya hogi?
+seed_00492,hi-Latn,"tata ple richarj 299 rupaye, sadasyata aidi 8192911839."
+seed_01352,hi-Latn,"bijli ka bil 840 rupaye, BESCOM, upabhokta sankhya 935869769, krripya bhugatan karen."
+seed_00338,hi-Latn,NEFT dvara 15 lakh rupye khata sankhya 11638026216583 men IFSC UBIN0531111 ke sath bhejen.
+seed_00809,hi-Latn,8244780056 ko 719 rupye se richarj karen.
+seed_02655,hi-Latn,kya is somavar ko surat se rayapur ke lie koi pharst esi siten upalabdh hain?
+seed_01786,hi-Latn,UAN 101061825626 ke lie EPF shesh janchen.
+seed_02829,hi-Latn,"ordar FK0779846643 ko traik karen, yah kab aega?"
+seed_02364,hi-Latn,"kanapur ke kanekshan W57771342 ka 840 rupye ka pani ka bil jama karen. sath hi, kanapur men kanekshan W80678018 ka 719 rupye ka pani ka bil bhi jama karen."
+seed_02409,hi-Latn,"inden se elapiji riphil ordar karen, mera aidi 62737913 hai."
+seed_01934,hi-Latn,ESPPT9429W ke lie PAN-Aadhaar link sthiti ki janch karen.
+seed_02096,hi-Latn,mere Dish TV kanekshan 2372271674 ko 840 rupye se richarj karen.
+seed_02084,hi-Latn,"yadi main 15 varshon tak 15.0% ritarn par masik 2,000 rupye ki SIP karta hun, to mere pas kya rashi hogi?"
+seed_02616,hi-Latn,vahan UP07TB0384 ke lie lambit chalan janchen.
+seed_01457,hi-Latn,agale mangalavar ko mumbai men mausam kaisa rahega?
+seed_00997,hi-Latn,Saravana Bhavan se 1 panir batar masala ordar karen.
+seed_02725,hi-Latn,4 aprail ko dilli se mujaphpharapur ke lie tin logon ki sabse sasti udana.
+seed_02156,hi-Latn,"mera MSEDCL ka ₹349 ka bijli bil jama karen, upabhokta sankhya 686534865 hai."
+seed_02775,hi-Latn,15 julai ko ahamadabad se madurai ke lie slipar trenen khojen.
+seed_01374,hi-Latn,"1,200 rupaye, 7.0 pratishata, 1 varsh ke lie FD ki paripakvata."
+seed_02078,hi-Latn,vijayavada ka itihas kya hai?
+seed_02006,hi-Latn,mujhe is mahine kard TA9767880511 par kitna rashan milega? main tamilanadu men rahta hun.
+seed_02031,hi-Latn,kya nashte ke lie sambhar svasth hai?
+seed_00888,hi-Latn,"1 sitambar ko patna se guvahati ke lie char sadasyon vale parivar ki udanen khojen aur tin din bad gaya se kolakata ke lie sabse sasti udan khojen, mere lie."
+seed_00250,hi-Latn,rilayans ka sheyar muly kya hai?
+seed_00759,hi-Latn,"adha kilo tur dal mangavaen, aur RJ02TD5120 ke lie 500 rupye ka FASTag richarj bhi karen."
+seed_01153,hi-Latn,mujhe bikaneravala se chole bhature ki 1 plet laen.
+seed_01773,hi-Latn,pashchim bangal men rashan kard WE2673567280 ki sthiti janchen aur tamilanadu men rashan kard TA3692033388 ki sthiti janchen.
+seed_01538,hi-Latn,vahan MP31RE7839 ke lie lambit chalan janchen.
+seed_02566,hi-Latn,vahan RJ20JR6411 ke lie lambit chalan janchen.
+seed_01897,hi-Latn,log pongal kyon manate hain?
+seed_00401,hi-Latn,aj tren 22677 kahan chal rahi hai?
+seed_00396,hi-Latn,"PNR 2268525237 ki janch karen, kya meri tikat kanpharm hai?"
+seed_01322,hi-Latn,is shanivar bhopal se madurai ke lie char sadasyon vale parivar ki sabse sasti udana.
+seed_02692,hi-Latn,aj amrritasar se chennai ke lie do logon ki udanen khojen.
+seed_02712,hi-Latn,"kredit kard 4433 ko blok karen, yah chori ho gaya tha."
+seed_00194,hi-Latn,mera pieph bailens kya hai? yueen 108589864391.
+seed_00155,hi-Latn,shanivar ke lie patna ka mausama.
+seed_00930,hi-Latn,"1,200 rupye khata sankhya 941177810622 men sthanantarit karen, IFSC cnrb0002468."
+seed_02605,hi-Latn,"UPI se phatima begam ko 1200 rupye bhejen, nota: skul phisa."
+seed_02988,hi-Latn,mujhe ahamadabad bas staind se ahamadabad relve steshan tak sedan ki savari chahie.
+seed_00429,hi-Latn,mujhe guruvar ko dopahar 2 baje gais ejensi ko phon karne ki yad dilaen.
+seed_02931,hi-Latn,kalakatta bada hai ya maisura?
+seed_00852,hi-Latn,aj varansi men pasaport apointament khojen.
+seed_02627,hi-Latn,kya MP22AU0825 par koi traiphik chalan hai?
+seed_02461,hi-Latn,mere PNR 5703423995 ki sthiti kya hai?
+seed_02022,hi-Latn,"mera UPPCL ka 840 rupye ka bijli bil jama karen, upabhokta sankhya 208542576 hai."
+seed_01136,hi-Latn,"₹15,000 ke rrina, 12.0% byaja, 10 varsh ke lie EMI kya hogi?"
+seed_00670,hi-Latn,mere PNR 3866463957 ki sthiti kya hai?
+seed_00606,hi-Latn,"PNR 7299702478 ki janch karen, kya meri tikat kanpharm hai?"
+seed_02162,hi-Latn,varansi kiske lie prasiddh hai?
+seed_02025,hi-Latn,"mujhe sham 4:30 baje jagaen, ise 'office' lebal karen."
+seed_02323,hi-Latn,kalakatta bada hai ya gaya?
+seed_00558,hi-Latn,odisha ki rajadhani kya hai?
+seed_02580,hi-Latn,"mujhe ahamadabad relve steshan ke lie ek mini vahan chahie, ahamadabad bas staind se pikaapa."
+seed_01867,hi-Latn,"agara men kanekshan W59483640 ka pani ka bil 840 rupye jama karen. sath hi, kanapur men kanekshan W97178367 ka 719 rupye ka pani ka bil bhi jama karen."
+seed_01592,hi-Latn,7561993302 par 199 rupye ka richarj karen.
+seed_01313,hi-Latn,"mujhe gaya relve steshan se gaya jila aspatal tak ek oto raid buk karavaen, aur ranchi men 22 kairet sone ka bhav bhi bataen."
+seed_00173,hi-Latn,"mujhe kochchi relve steshan ke lie ek baik chahie, pikaap kochchi bas staind se hoga."
+seed_00617,hi-Latn,"kredit kard 3485 ko blok karen, yah chori ho gaya tha. sath hi, kredit kard 5001 ko bhi blok karen, vah bhi chori ho gaya tha."
+seed_02804,hi-Latn,mere PNR 3892463646 ki sthiti kya hai?
+seed_02656,hi-Latn,anil yadav ko kol karen.
+seed_00819,hi-Latn,"lakshmi ayyar ko UPI se ₹1200 bhejen, nota: kirana. sath hi, bengaluru men kanekshan W25329840 ka pani ka bil ₹349 ka bhugatan karen."
+seed_02379,hi-Latn,6186429379 par ek SMS bhejen jismen likha ho ki main 8 baje tak pahunch jaunga.
+seed_02255,hi-Latn,"varansi men sampatti PT5190945 ke lie 50,000 rupye ka sampatti kar jama karen."
+seed_02834,hi-Latn,meri patni ko kol karen.
+seed_01982,hi-Latn,mere PNR 5502473865 ki sthiti kya hai?
+seed_02557,hi-Latn,mera pieph shesh kitna hai? yueen 102676242412.
+seed_00548,hi-Latn,kya tren nambar 20223 aj let hai?
+seed_02336,hi-Latn,"mera MSEDCL ka ₹349 ka bijli bila, upabhokta sankhya 995467712 aur mera BESCOM ka 199 rupye ka bijli bila, upabhokta sankhya 485243421 ka bhugatan karen."
+seed_02187,hi-Latn,"gais samapt ho gai hai, 09688192 ke lie inden riphil buk karen."
+seed_02350,hi-Latn,"mainne apana kredit kard kho diya hai jiska ant 8974 hai, ise abhi blok karen."
+seed_02527,hi-Latn,"mujhe antim 10 lena-den ka mini stetament den. sath hi, mere antim 3 lena-den bhi dikhaen."
+seed_00022,hi-Latn,"₹2,50,000 ke rrin ke lie iemaai, 9.25% byaja, 12 mahine. sath hi, dava ke lie arjun reddi ko 15 lakh rupye yupiai ke madhyam se bhejen."
+seed_00294,hi-Latn,"mera 199 rupye ka BSNL brodabaind bil jama karen, khata 9380378628."
+seed_02160,hi-Latn,mere lie kolakata se haidarabad ki tin din bad ki udanen khojen.
+seed_02976,hi-Latn,"UPI se sunita devi ko 7500 rupye bhejen, not men 'loan repayment' likhen, aur rrin chukauti ke lie mina kumari ko bhi UPI par barah sau rupye bhejen."
+seed_00494,hi-Latn,"kiraye ke hisse ke lie mina kumari ko ₹15,000 ka UPI anurodh bhejen."
+seed_00035,hi-Latn,kya 12 jun ko ranchi men pasaport ke lie slot khule hain?
+seed_01452,hi-Latn,"50,000 rupaye, 7.25 pratishata, 1 varsh ke lie FD ki paripakvata."
+seed_00133,hi-Latn,"ordar FK8409255548 ko traik karen, yah kab aega?"
+seed_02538,hi-Latn,"ordar OD7344156018 ko traik karen, yah kab aega?"
+seed_02068,hi-Latn,"IMPS ₹2,50,000 khata sankhya 42597721626476 par bhejen, IFSC kod cnrb0002468."
+seed_01209,hi-Latn,"tata ple richarj 199 rupaye, sabsakraibar aidi 5828653482."
+seed_00568,hi-Latn,"ahamadabad men PT9667124 ke lie haus taiksa, 1,200 rupye ka bhugatan karen."
+seed_02477,hi-Latn,mujhe somavar ko subah 11 baje skul ki phis jama karne ka rimaindar den.
+seed_00691,hi-Latn,"ordar OD8009175785 ko traik karen, yah kab aega?"
+seed_02690,hi-Latn,"ordar AMZ7694800164 ko traik karen, yah kab aega?"
+seed_00626,hi-Latn,tin din bad ke lie 20375 ki laiv sthiti bataen aur aj tren 21693 kahan chal rahi hai?
+seed_02186,hi-Latn,guruvar ke lie bhuvaneshvar ka mausama.
+seed_02399,hi-Latn,UAN 103041258753 ke lie EPF shesh janchen.
+seed_01586,hi-Latn,mujhe kochchi ke bare men ek rochak tathy bataen.
+seed_00215,hi-Latn,6992438814 ko ₹349 se richarj karen.
+seed_01059,hi-Latn,mujhe is mahine rashan kard MA5130781213 par kitna rashan milega? main madhy pradesh men rahta hun.
+seed_01944,hi-Latn,mujhe bengaluru ke bare men ek rochak tathy bataen.
+seed_02972,hi-Latn,"rajasthan men rashan kard RA2696048990 ki sthiti janchen, aur sath hi 5 pharavri ko sham 4:30 baje gais ejensi ko kol karne ke lie mujhe yad dilaen."
+seed_01999,hi-Latn,parson jayapur se kanapur ke lie 3AC trenen khojen.
+seed_00764,hi-Latn,mera pieph shesh kitna hai? yueen 105228826331.
+seed_01720,hi-Latn,UAN 102876309336 ke lie EPF shesh rashi janchen.
+seed_00612,hi-Latn,Text 9655344520: main 8 baje tak pahunch jaunga.
+seed_00862,hi-Latn,kya mera PAN VFCPL9870S Aadhaar se link hai?
+seed_01905,hi-Latn,"mujhe sham 4:30 baje jagaen, ise jim lebal karen."
+seed_01338,hi-Latn,kya DL23YU0249 par koi traiphik chalan hai?
+seed_01461,hi-Latn,kya 21 aprail ko vijayavada se lakhanau ke lie koi slipar bas upalabdh hai?
+seed_00628,hi-Latn,chath ke lie do panktiyon ki ek shubhakamna likhen.
+seed_01341,hi-Latn,"bijli ke bil ke lie man ko UPI par ₹2,500 bhejen."
+seed_02342,hi-Latn,"gais khatm ho gai hai, 13192915 ke lie bharat gais riphil buk karen."
+seed_00905,hi-Latn,"PNR 9905864096 ki janch karen, kya meri tikat kanpharm hai?"
+seed_01717,hi-Latn,"mere kredit kard jiska ant 5285 hai, ki or 20 lakh rupye ka bhugatan karen."
+seed_02254,hi-Latn,"tata motars ka sheyar muly kya hai? sath hi, mera NBPDCL ka 1,260 rupye ka bijli bil jama karen, upabhokta sankhya 974469762 hai."
+seed_00816,hi-Latn,2011 kriket vishv kap kisne jita?
+seed_01257,hi-Latn,mujhe haidarabad ke bare men ek rochak tathy bataen.
+seed_01609,hi-Latn,kya PNR 9129144753 abhi bhi pratiksha suchi men hai?
+seed_02625,hi-Latn,metro kard 614101388871 men 100 rupye joden.
+seed_01535,hi-Latn,PDRPL0481S ke lie pan-adhar link sthiti janchen.
+seed_00698,hi-Latn,"ordar FK5881182949 ko traik karen, yah kab aega aur mera ordar OD2352384638 kahan hai?"
+seed_00927,hi-Latn,pune men 24 kairet sone ka bhava.
+seed_00785,hi-Latn,"kya meri man ka penshan a gaya hai? labharthi aidi 013160254, gujarata."
+seed_00127,hi-Latn,"masik 5 hajar rupye ki SIP, 20 varsha, 15.0 pratishata, antim mulya?"
+seed_01029,hi-Latn,Text 6390181617: main 8 baje tak pahunch jaunga.
+seed_00108,hi-Latn,"gaya men PT0614352 ke lie haus taiksa, 1,200 rupye ka bhugatan karen."
+seed_02262,hi-Latn,"kard 1749 ka kredit kard bila, ek karoda rupye ka bhugatan karen."
+seed_01858,hi-Latn,"haidarabad men PT6216000 ke lie haus taiksa, 1,200 rupye ka bhugatan karen."
+seed_01196,hi-Latn,"man ko kiraye ke lie UPI par 2,500 rupye bhejen."
+seed_00251,hi-Latn,kya vada pav nashte ke lie svasth hai?
+seed_02094,hi-Latn,23 agast ko madurai men mausam kaisa rahega?
+seed_02083,hi-Latn,7752174428 par 'The meeting is cancelled.' kahte hue ek SMS bhejen.
+seed_01669,hi-Latn,mere Sun Direct kanekshan 5314638053 ko 450 rupye se richarj karen.
+seed_00136,hi-Latn,kya aj se ek saptah bad deharadun men barish hogi?
+seed_01280,hi-Latn,rekha tivari ko bijli ke bil ke lie UPI par 20 lakh rupye bhejen.
+seed_02626,hi-Latn,mujhe pas ke ek dhabe se 3 plet masala dosa aur bikaneravala se 2 chole bhature mangavaen.
+seed_01847,hi-Latn,madurai ka itihas kya hai?
+seed_02036,hi-Latn,NEFT ke madhyam se 15 lakh rupye khata sankhya 936142566061 men IFSC ICIC0006789 ke sath bhejen.
+seed_00553,hi-Latn,vahan BR03SH3983 ke lie lambit chalan janchen.
+seed_01570,hi-Latn,"inden se elapiji riphil ordar karen, mera aidi 71103060 hai."
+seed_02105,hi-Latn,sanjay mishra se tyushan ke lie 1 lakh rupye UPI par bhugatan karne ko kahen.
+seed_01106,hi-Latn,mere tata ple kanekshan 8380967359 ko 199 rupye se richarj karen.
+seed_00004,hi-Latn,"kard 8947 ka kredit kard bil barah sau rupye ka bharen. sath hi, kard 3423 ka kredit kard bil 2,500 rupye ka bharen."
+seed_02590,hi-Latn,mere PNR 6475035915 ki sthiti kya hai?
+seed_01334,hi-Latn,"mera eyaratel ditiech kanekshan 0187516344 450 rupye se richarj karen. sath hi, tata ple richarj 840 rupaye, sadasyata aidi 5175149327."
+seed_00504,hi-Latn,"Tata Play recharge 299 rupees, subscriber ID 8481903296."
+seed_01450,hi-Latn,mobail nambar 7220452244 par 239 rupye richarj karen.
+seed_00724,hi-Latn,"kya meri man ka penshan a gaya hai? labharthi aidi 727691692, karnataka."
+seed_02312,hi-Latn,"dava ke lie kavita sinh ko UPI par 7,500 rupye bhejen."
+seed_01935,hi-Latn,TJAPL7445A ke lie pan-adhar link sthiti janchen.
+seed_01293,hi-Latn,"kya 31 march ko mujaphpharapur se amrritasar ke lie koi 3AC siten upalabdh hain, aur sath hi aj bengaluru se agara ke lie pharst AC trenen bhi khojen."
+seed_02794,hi-Latn,"mujhe sham ko 6 baje jagaen, aur ise 'office' lebal karen."
+seed_01745,hi-Latn,skul phis ke lie anil yadav ko UPI par ek karoda rupye bhejen.
+seed_00128,hi-Latn,"debit kard 7603 ko blok karen, yah chori ho gaya tha."
+seed_02828,hi-Latn,kal bhuvaneshvar men pasaport apointament khojen.
+seed_01290,hi-Latn,"kya meri man ki penshan a gai hai? labharthi aidi 017406354, bihara. sath hi, kya meri man ki penshan a gai hai? labharthi aidi 223725175, gujarata."
+seed_01992,hi-Latn,kya 1 disambar ko bengaluru men pasaport slot khule hain?
+seed_00021,hi-Latn,UPI ka purn rup kya hai?
+seed_00783,hi-Latn,MH06GV4997 ke lie FASTag men 2000 rupye richarj karen.
+seed_01687,hi-Latn,kya PNR 7211207693 abhi bhi pratiksha suchi men hai?
+seed_02215,hi-Latn,"rayapur men sone ka bhava, 22 kairata, aur kolakata men sone ka bhava, 22 kairata."
+seed_01842,hi-Latn,aj dilli men 22 kairet sone ka bhav kya hai?
+seed_00221,hi-Latn,9 mai ko ranchi se gaya ke lie ek sitar bas khojen.
+seed_00392,hi-Latn,pinakod 226001 kis jile ka hai?
+seed_00033,hi-Latn,mere metro kard 536710979519 men 200 rupye richarj karen.
+seed_00460,hi-Latn,"mera NBPDCL ka 199 rupye ka bijli bil jama karen, upabhokta sankhya 533446644."
+seed_02718,hi-Latn,"ek echapi gais silendar buk karen, upabhokta aidi 19903762."
+seed_01395,hi-Latn,"IMPS 20 lakh rupye 60415338782 par bhejen, IFSC kod cnrb0002468."
+seed_00687,hi-Latn,9 pharavri ko varansi men mausam kaisa hai?
+seed_00066,hi-Latn,inphosis ka stok abhi kaisa pradarshan kar raha hai?
+seed_00112,hi-Latn,"mera ordar AMZ8818171877 kahan hai? isake alava, mera ordar AMZ2646198537 kahan hai?"
+seed_01723,hi-Latn,aj jayapur men mausam kaisa hai?
+seed_00948,hi-Latn,"khata 856773105726, IFSC BARB0GAYAXX men ₹2,500 sthanantarit karen."
+seed_00799,hi-Latn,"mera ordar AMZ5556556518 kahan hai? sath hi, mera ordar FK6131414437 kahan hai?"
+seed_00754,hi-Latn,kya agara men kal pasaport ke lie slot khule hain?
+seed_01428,hi-Latn,"rrin chukauti ke lie papa ko UPI par 50,000 rupye bhejen."
+seed_02278,hi-Latn,"bijli ka bil 450 rupaye, MSEDCL, upabhokta sankhya 618646323, krripya bhugatan karen."
+seed_01666,hi-Latn,"7,500 rupye ke rrin par 10.0 pratishat ki dar se 60 mahinon ke lie iemaai kya hogi?"
+seed_01964,hi-Latn,"kard 4262 ka kredit kard bil 2,500 rupye ka bhugatan karen."
+seed_02609,hi-Latn,Domino's se 1 vej thali ordar karen.
+seed_01162,hi-Latn,"kya meri man ka penshan a gaya hai? labharthi aidi 109731124, madhy pradesha."
+seed_01424,hi-Latn,UAN 109191202798 ke lie EPF shesh janchen.
+seed_02211,hi-Latn,"krripya mera SBPDCL ka 719 rupye ka bijli bila, upabhokta sankhya 212980349 aur SBPDCL ka 1,260 rupye ka bijli bila, upabhokta sankhya 647295375 ka bhugatan karen."
+seed_02148,hi-Latn,"is ravivar mumbai se bhopal ke lie ek sitar bas khojen, aur sath hi 1 kilo pyaj bhi ordar karen."
+seed_00411,hi-Latn,amrritasar men 6 aktubar ko pasaport apointament khojen.
+seed_00725,hi-Latn,mere vetan khate ki shesh rashi janchen.
+seed_01774,hi-Latn,aj se ek saptah ke lie 21937 ki laiv sthiti.
+seed_01910,hi-Latn,"2.5 lakh rupaye, 7.25 pratishata, 5 varsh ke lie FD paripakvata."
+seed_01511,hi-Latn,"kya PNR 4465662736 abhi bhi pratiksha suchi men hai? sath hi, kya MH08TR5717 par koi yatayat chalan hai?"
+seed_02999,hi-Latn,mobail nambar 8802209919 par 199 rupye aur mobail nambar 9028373549 par 299 rupye dalen.
+seed_01056,hi-Latn,kya mera PAN SXGPY6393K adhar se link hai?
+seed_00747,hi-Latn,"NEFT dvara khata sankhya 25854973979 aur IFSC PUNB0456700 par ₹15,000 bhejen."
+seed_01499,hi-Latn,is mangalavar ke lie kanapur se ranchi jane vali pahli esi trenen dikhaen.
+seed_02902,hi-Latn,surat men sampatti PT1399711 ke lie 20 lakh rupye ka sampatti kar jama karen.
+seed_02038,hi-Latn,"BSNL khata 6849424753 ke lie vaiphai bil 450 rupaye, ise bhugatan karen."
+seed_01072,hi-Latn,"aj se ek saptah bad ranchi se nagapur ke lie sabse sasti udana, mere lie."
+seed_02835,hi-Latn,"khata sankhya 22146840696644, IFSC ICIC0006789 par ek lakh rupye sthanantarit karen."
+seed_01342,hi-Latn,"khata 619056950179, IFSC PUNB0456700 men 2.5 lakh rupye sthanantarit karen."
+seed_01421,hi-Latn,kya mera PAN JUMPM0664Z Aadhaar se link hai?
+seed_00711,hi-Latn,dilli kiske lie prasiddh hai?
+seed_02437,hi-Latn,mera ordar FK9967768026 kahan hai?
+seed_02964,hi-Latn,"ek lakh rupye ke rrina, 12.0% byaja, 20 varshon ke lie EMI kya hogi?"
+seed_02577,hi-Latn,"gais khatm ho gai hai, 50141194 ke lie inden riphil buk karen."
+seed_02680,hi-Latn,"khata 73561617010, IFSC HDFC0002345 men 7500 rupye sthanantarit karen. sath hi, khata 36147291593432, IFSC BARB0GAYAXX men 7500 rupye sthanantarit karen."
+seed_01643,hi-Latn,"kya meri man ki penshan a gai hai? labharthi aidi 916502709, madhy pradesha. sath hi, tisies (TCS) ka sheyar muly kya hai?"
+seed_01791,hi-Latn,PB40MB3703 ke lie FASTag men 2000 rupye richarj karen.
+seed_01388,hi-Latn,"haidarabad men kanekshan W22025274 ka pani ka bila, 199 rupye ka bhugatan karen. sath hi, amrritasar men proparti PT6157130 ke lie 500 rupye ka proparti taiks ka bhugatan karen."
+seed_02944,hi-Latn,mera Dish TV kanekshan 0805368425 ko 299 rupye se richarj karen.
+seed_02983,hi-Latn,aj se ek saptah ke lie 18572 ki laiv sthiti.
+seed_00940,hi-Latn,"ordar FK9280242916 ko traik karen, yah kab aega?"
+seed_01691,hi-Latn,"madurai men kanekshan W79266125 ka pani ka bila, 199 rupye ka bhugatan karen."
+seed_00766,hi-Latn,is ravivar ko maisuru se deharadun ke lie ek slipar bas khojen.
+seed_01685,hi-Latn,"mera NBPDCL ka 450 rupye ka bijli bil jama karen, upabhokta sankhya 434704499."
+seed_00170,hi-Latn,bharat ka rashtragan kisne likha?
+seed_00912,hi-Latn,4 sitambar ko mujaphpharapur se pune ke lie 2AC trenen dikhaen.
+seed_02151,hi-Latn,kya tin din bad varansi se ranchi ke lie koi 2AC siten upalabdh hain?
+seed_00053,hi-Latn,kya nashte ke lie idali svasth hai?
+seed_01139,hi-Latn,"vahan UP29HD2809 ke lie lambit chalan janchen. sath hi, bijli ke bil ke lie anjali das ko UPI par 1,200 rupye bhejen."
+seed_02793,hi-Latn,"kanekshan W17843959 ke lie rayapur ka 1,260 rupye ka pani ka bil jama karen."
+seed_00954,hi-Latn,maisuru kiske lie prasiddh hai?
+seed_02832,hi-Latn,"yadi main 1200 rupye ko 7.0% ki dar se 5 varshon ke lie savdhi jama (FD) men jama karta hun, to mujhe kitni rashi prapt hogi?"
+seed_01151,hi-Latn,mere tata ple kanekshan 0426206345 ko 450 rupye se richarj karen.
+seed_00972,hi-Latn,bhuvaneshvar men PT3571955 sampatti ke lie ek lakh rupye ka sampatti kar jama karen.
+seed_00315,hi-Latn,"mobail nambar 6526168277 par 719 rupye ka richarj karen. sath hi, aj ke lie mumbai se chennai jane vali slipar trenen dikhaen."
+seed_00945,hi-Latn,"mera JioFiber brodabaind bil Rs 239 ka bhugatan karen, khata 2448348374."
+seed_01169,hi-Latn,"bijli ka bil 450 rupaye, NBPDCL, upabhokta sankhya 943377299, krripya bhugatan karen. sath hi, kya is mangalavar ko mumbai se varansi ke lie koi sitar bas upalabdh hai?"
+seed_00746,hi-Latn,mujhe is shukravar ko rat 10:30 baje parsal lene ke lie yad dilaen.
+seed_01918,hi-Latn,"aj tren 22064 kahan chal rahi hai. sath hi, gais samapt ho gai hai, 66814990 ke lie bharat gais riphil buk karen."
+seed_00596,hi-Latn,"mujhe nagapur eyaraport ke lie ek sedan chahie, nagapur relve steshan se pikaapa."
+seed_00644,hi-Latn,"mera JioFiber brodabaind bil 719 rupye ka bharen, khata 5149871116."
+seed_00057,hi-Latn,kanekshan W01912633 ke lie varansi ka 719 rupye ka pani ka bil jama karen.
+seed_00075,hi-Latn,mera pain kard dijilokar se daunalod karen.
+seed_01756,hi-Latn,rat ke khane ke lie phatima begam ko 7500 rupye ka UPI anurodh bhejen.
+seed_00753,hi-Latn,"mere PNR 4899047723 ki sthiti kya hai? sath hi, mujhe kanapur havai adde se kanapur siti sentar ke lie ek oto chahie."
+seed_00639,hi-Latn,"mera SBPDCL ka 199 rupye ka bijli bil jama karen, upabhokta sankhya 055441051 hai."
+seed_00289,hi-Latn,"IMPS 1 karoda rupye 81838654390541 par bhejen, IFSC kod ubin0531111."
+seed_01071,hi-Latn,agale mangalavar ko surat se patna ke lie 3AC trenen khojen.
+seed_01180,hi-Latn,kya amrritasar men pasaport slot aj se ek saptah bad khule hain?
+seed_00889,hi-Latn,"shanivar ko indaur se kolakata ke lie 2AC trenen khojen aur rat ke khane ke lie lakshmi ayyar ko ₹2,50,000 ka UPI anurodh bhejen."
+seed_02760,hi-Latn,mere PNR 6752523130 ki sthiti kya hai?
+seed_00848,hi-Latn,9848361993 par 'krripya dastaveza bhejen' kahte hue ek SMS bhejen.
+seed_01721,hi-Latn,mera pieph shesh kitna hai? yueen 106443882829.
+seed_02214,hi-Latn,suresh patel se kirae ke hisse ke lie 50 hajar rupye UPI par bhugatan karne ko kahen.
+seed_00903,hi-Latn,"mera BESCOM ka bijli bil 2310 rupaye, upabhokta sankhya 624444309 ka bhugatan karen."
+seed_00167,hi-Latn,"UPI par kirane ke saman ke lie anjali das ko 7,500 rupye bhejen."
+seed_01940,hi-Latn,kal patna se kochchi ke lie ek slipar bas khojen.
+seed_00327,hi-Latn,mobail nambar 7423373345 par 239 rupye richarj karen.
+seed_01914,hi-Latn,"PNR 1983122215 ki janch karen, kya meri tikat kanpharm hai aur PNR 0258566174 ki janch karen, kya meri tikat kanpharm hai?"
+seed_01642,hi-Latn,kya aj se ek saptah bad surat men barish hogi?
+seed_02672,hi-Latn,"mumbai men PT2010932 ka haus taiksa, 1200 rupye ka bhugatan karen."
+seed_00235,hi-Latn,meri kar TN11PH6628 ke FASTag men 2000 rupye jama karen.
+seed_01403,hi-Latn,"Airtel Xstream khata 2551540798 ke lie 719 rupye ka vaiphai bil chukaen. sath hi, JioFiber brodabaind ka 840 rupye ka bila, khata 2809205850, chukaen."
+seed_01994,hi-Latn,"bijli ka bil 719 rupaye, BESCOM, upabhokta sankhya 750131172, krripya bhugatan karen."
+seed_01307,hi-Latn,tamilanadu ki rajadhani kya hai?
+seed_02894,hi-Latn,"mere kredit kard jiska ant 6411 hai, par ₹2,500 ka bhugatan karen."
+seed_00232,hi-Latn,"mujhe jayapur relve steshan ke lie ek sedan chahie, pikaap jayapur bas staind se hoga."
+seed_02720,hi-Latn,kard 8715 ka kredit kard bil barah sau rupye ka bhugatan karen.
+seed_01001,hi-Latn,"bijli ka bil 199 rupaye, NBPDCL, upabhokta sankhya 893863485, krripya bhugatan karen."
+seed_00153,hi-Latn,lakhanau men 24 kairet sone ka bhava.
+seed_02496,hi-Latn,aj ke lie surat se pune jane vali slipar trenen dikhaen.
+seed_00105,hi-Latn,"mujhe subah 11 baje jagaen, aur ise 'gym' lebal karen."
+seed_01188,hi-Latn,mumbai ka itihas kya hai?
+seed_02209,hi-Latn,kya 29 julai ko ahamadabad men barish hogi?
+seed_00245,hi-Latn,aj agara men 22 kairat sone ka bhav kya hai?
+seed_00260,hi-Latn,"mujhe is mahine kard RA6001295920 par kitna rashan milega? main rajasthan men rahta hun. sath hi, madhy pradesh men rashan kard MA9212282660 ki sthiti janchen."
+seed_02957,hi-Latn,kanekshan W21732895 ke lie 450 rupye ka gaya ka pani ka bil jama karen.
+seed_02657,hi-Latn,"khata 19199521633580, IFSC SBIN0001234 men 1200 rupye sthanantarit karen."
+seed_02311,hi-Latn,8617945499 par ek SMS bhejen jismen likha ho ki baithak radd kar di gai hai.
+seed_02199,hi-Latn,aj se ek saptah bad kanapur se mumbai ke lie 3AC trenen khojen.
+seed_01079,hi-Latn,"yadi main 50 hajar rupye ko 1 varsh ke lie 7.0% ki dar par savdhi jama (FD) men rakhta hun, to mujhe kitni rashi milegi?"
+seed_00528,hi-Latn,kya 15 jun ko gaya men pasaport ke lie slot khule hain?
+seed_01091,hi-Latn,ranchi relve steshan se ranchi jila aspatal ke lie ek sedan buk karen.
+seed_01460,hi-Latn,rajesh varma ko rat ke khane ke lie 500 rupye ka UPI anurodh bhejen.
+seed_01005,hi-Latn,"yadi main 20 lakh rupye ko 5 varshon ke lie 6.5% ki dar par savdhi jama (FD) men jama karta hun, to mujhe kitni rashi prapt hogi?"
+seed_00470,hi-Latn,skul phis ke lie sanjay mishra ko UPI ke madhyam se 500 rupye ka bhugatan karen.
+seed_01033,hi-Latn,"yadi main 15 lakh rupye ki rashi 7.5% ki dar se 5 varshon ke lie savdhi jama (FD) men jama karta hun, to mujhe kitni rashi prapt hogi?"
+seed_00278,hi-Latn,"500 rupye ke rrina, 12.0% byaja, 10 varshon ke lie EMI kya hogi?"
+seed_00407,hi-Latn,"karyalay ke lie subah 9:30 baje ka alarm lagaen, aur aj ahamadabad men 24 kairet sone ka bhav kya hai?"
+seed_00546,hi-Latn,Bikanervala se 1 chole bhature order karein.
+seed_01147,hi-Latn,kya mera PAN ARHPV1958T Aadhaar se link hai?
+seed_02345,hi-Latn,"PT1455158 ke lie ahamadabad men haus taiksa, ek karoda rupye ka bhugatan karen."
+seed_02253,hi-Latn,kya KA09VF0975 par koi traiphik chalan hai?
+seed_01174,hi-Latn,mujhe is somavar sham 6 baje parsal lene ke lie yad dilaen.
+seed_01087,hi-Latn,"ranchi men PT4613760 ke lie haus taiksa, 7500 rupye ka bhugatan karen."
+seed_02435,hi-Latn,"kredit kard 1825 ko blok karen, yah chori ho gaya tha."
+seed_00134,hi-Latn,jharakhand men rashan kard JH2745596696 ki sthiti janchen.
+seed_01265,hi-Latn,"inden silindar buk karen, upabhokta aidi 72092857."
+seed_02334,hi-Latn,aj mumbai men 24 kairet sone ka bhav kya hai?
+seed_02510,hi-Latn,mobail nambar 9820004685 par 239 rupye richarj karen.
+seed_01142,hi-Latn,"Airtel Xstream khata 9323734619 ke lie vaifai bil 450 rupaye, isaka bhugatan karen."
+seed_02063,hi-Latn,"₹2,500 ke rrina, 9.25% byaj dara, 24 mahine ki avadhi ke lie iemaai kya hogi?"
+seed_02299,hi-Latn,26 julai ko mujaphpharapur se indaur ke lie pahli esi trenen khojen.
+seed_02454,hi-Latn,mumbai badi hai ya guvahati?
+seed_02108,hi-Latn,"meri pieph shesh rashi kya hai? yueen 103754999640. sath hi, elaeksadablyupisi6648kyu ke lie paina-adhar link sthiti ki janch karen."
+seed_01599,hi-Latn,"BSNL khata 0039409491 ke lie vaiphai bil 239 rupye hai, ise chukaen."
+seed_01200,hi-Latn,agale somavar vijayavada se ahamadabad ke lie char sadasyon vale parivar ki udanen khojen.
+seed_00141,hi-Latn,sunita devi ko kol karen.
+seed_00786,hi-Latn,"yadi main 15 varshon tak 15.0% ritarn par 10,000 rupye masik ki SIP karta hun, to mere pas kya hoga?"
+seed_02522,hi-Latn,"mere kredit kard jiska ant 0221 hai, men ₹15,000 ka bhugatan karen."
+seed_00693,hi-Latn,14.5 pratishat ki dar se 5 varshon ke lie barah sau rupye ke rrin par masik kisht (EMI) kya hogi?
+seed_00412,hi-Latn,"rajesh varma ko davai ke lie 2,500 rupye UPI ke madhyam se bhejen aur mere bhai ko 2,500 rupye UPI ke madhyam se bhejen, nota: davai."
+seed_01695,hi-Latn,vahan UP22JN8490 ke lie lambit chalan janchen.
+seed_00318,hi-Latn,mujhe ghar par 1 kilo pyaza ki dilivri chahie.
+seed_01251,hi-Latn,"ordar FK1353488517 ko traik karen, yah kab aega?"
+seed_02358,hi-Latn,"2 lakh rupaye, 7.0 pratishata, 2 varsh ke lie FD ki paripakvata."
+seed_00657,hi-Latn,mere metro kard 836339179399 men 100 rupye richarj karen.
+seed_02260,hi-Latn,9287146730 par ek SMS bhejen jismen likha ho ki main 8 baje tak pahunch jaunga.
+seed_00949,hi-Latn,UAN 106965816800 ke lie EPF shesh rashi janchen.
+seed_02825,hi-Latn,kya KA38PN6816 par koi traiphik chalan hai?
+seed_02535,hi-Latn,"240 mahine ki avadhi ke lie 12.0 pratishat ki dar par ₹15,00,000 ke rrin ki masik kist (EMI) kya hogi?"
+seed_00339,hi-Latn,deharadun bada hai ya patana?
+seed_01710,hi-Latn,kya PNR 7823974352 abhi bhi pratiksha suchi men hai?
+seed_01891,hi-Latn,"mera SBPDCL ka 1,260 rupye ka bijli bil jama karen, upabhokta sankhya 278679673."
+seed_02576,hi-Latn,Text 9001265455: main 8 baje tak pahunch jaunga.
+seed_01441,hi-Latn,pashchim bangal men 573788350 ke lie vrriddhavastha penshan ki sthiti janchen.
+seed_02673,hi-Latn,"mammi ko davai ke lie UPI ke madhyam se ₹2,500 ka bhugatan karen."
+seed_00461,hi-Latn,500 rupye ke rrin par 14.5 pratishat ki dar se 12 mahine ke lie iemaai kitni hogi?
+seed_00016,hi-Latn,aj ke lie 21298 ki laiv sthiti.
+seed_00897,hi-Latn,metro kard 635820285048 men 500 rupye joden.
+seed_02085,hi-Latn,rat 10:30 baje ka alarm lagaen.
+seed_02984,hi-Latn,kya PNR 4208407955 abhi bhi pratiksha suchi men hai?
+seed_02271,hi-Latn,"vijayavada men sampatti PT4601363 ke lie ₹2,50,000 ka sampatti kar jama karen."
+seed_02201,hi-Latn,"gais khatm ho gai hai, 64185443 ke lie HP Gas riphil buk karen. sath hi, Tata Play ka 450 rupye ka richarj karen, sabsakraibar ID 6315965624 hai."
+seed_01931,hi-Latn,bhopal bada hai ya gaya?
+seed_02367,hi-Latn,"khata 75027482478, IFSC SBIN0001234 men 50,000 rupye sthanantarit karen."
+seed_01027,hi-Latn,"rajesh varma ko rat ke khane ke lie 50,000 rupye ka UPI anurodh bhejen."
+seed_02210,hi-Latn,"mere antim 10 lena-den dikhaen aur ramesh kumar ko ek lakh rupye ka UPI bhugatan karen, nota: kiraya."
+seed_00780,hi-Latn,"PNR 3357189828 ki janch karen, kya meri tikat kanpharm hai?"
+seed_01822,hi-Latn,28 aprail ko mumbai ka mausama.
+seed_02322,hi-Latn,"khata 105880262765, IFSC HDFC0002345 men 50,000 rupye sthanantarit karen."
+seed_02354,hi-Latn,"tata ple richarj 450 rupaye, sabsakraibar aidi 9310484063."
+seed_00360,hi-Latn,"gais khatm ho gai hai, 35133224 ke lie bharat gais riphil buk karen."
+seed_00480,hi-Latn,"₹15,00,000 ki savdhi jama (FD) ki paripakvata, 7.0 pratishata, 2 varsha."
+seed_00199,hi-Latn,20 sitambar ko ahamadabad se kolakata ke lie ham tin logon ki udanen khojen.
+seed_02231,hi-Latn,"meri kar PB05SZ8926 ke FASTag men 1,000 rupye jama karen."
+seed_00288,hi-Latn,parson agara se deharadun ke lie slipar trenen khojen.
+seed_02170,hi-Latn,aj tren 21044 kahan chal rahi hai?
+seed_01901,hi-Latn,"SIP 500 rupye masika, 10 varsha, 15.0 pratishata, antim mulya?"
+seed_02136,hi-Latn,"₹15,00,000 ke rrin par 8.5 pratishat ki dar se 24 mahinon ke lie iemaai kya hogi?"
+seed_00209,hi-Latn,"SIP 500 rupye masika, 20 varsha, 15.0 pratishata, antim mulya, aur GCPPK7676E ke lie pan-adhar link sthiti bhi janchen."
+seed_02218,hi-Latn,mere metro kard 975443162723 men 200 rupye richarj karen.
+seed_02077,hi-Latn,aj se ek saptah bad chennai se dilli ke lie slipar bas khojen.
+seed_01284,hi-Latn,"deharadun men kanekshan W55659448 ka pani ka bila, 1,260 rupye ka bhugatan karen."
+seed_02564,hi-Latn,krripya meri bahan ko phon karen aur krripya mere bhai ko phon karen.
+seed_00705,hi-Latn,mere metro kard 586495198890 ko 500 rupye se richarj karen.
+seed_00688,hi-Latn,kya tren sankhya 18358 parson deri se chal rahi hai?
+seed_00557,hi-Latn,kanekshan W32257574 ke lie 719 rupye ka rayapur pani ka bil jama karen.
+seed_00469,hi-Latn,"HP Gas se LPG riphil ordar karen, mera ID 37235007 hai."
+seed_01340,hi-Latn,kochchi men sampatti PT0116807 ke lie 20 lakh rupye ka sampatti kar jama karen.
+seed_01508,hi-Latn,panjab men rashan kard PU1421642646 ki sthiti janchen.
+seed_01694,hi-Latn,"kredit kard 3538 ko blok karen, yah chori ho gaya tha."
+seed_00169,hi-Latn,"kard 2786 ka kredit kard bil 2,500 rupye ka bhugatan karen."
+seed_00208,hi-Latn,abdul rahaman ko kirane ke saman ke lie UPI par 20 lakh rupye bhejen.
+seed_02782,hi-Latn,kya indaur men pasaport slot aj se ek saptah bad khule hain?
+seed_01859,hi-Latn,NEFT dvara 96584614502862 khata sankhya aur IFSC PUNB0456700 vale khate men 500 rupye bhejen.
+seed_00663,hi-Latn,"mera debit kard jiska ant 6836 se hota hai, kho gaya hai, ise abhi blok karen."
+seed_00721,hi-Latn,kya aj chennai men barish hogi?
+seed_02529,hi-Latn,meri kar MP29SP3124 ke FASTag men 2000 rupye jama karen.
+seed_02903,hi-Latn,kya RJ18CU8786 par koi traiphik chalan hai?
+seed_01292,hi-Latn,"kredit kard 2290 ko blok karen, yah chori ho gaya tha. sath hi, kredit kard 5653 ko bhi blok karen, yah bhi chori ho gaya tha."
+seed_01471,hi-Latn,vahan UP21WA4518 ke lie lambit chalan ki janch karen.
+seed_00994,hi-Latn,"7,500 rupye ke rrina, 8.5% byaja, 12 mahine ki avadhi ke lie EMI ki ganna karen, aur sath hi rashan ke lie meri bahan ko UPI par ₹15,00,000 bhejen."
+seed_02089,hi-Latn,"krripya mera 199 rupye ka BESCOM bijli bila, upabhokta sankhya 211512541 aur 239 rupye ka NBPDCL bijli bila, upabhokta sankhya 669637520 ka bhugatan karen."
+seed_02642,hi-Latn,kya tin din bad kolakata men barish hogi?
+seed_01543,hi-Latn,"kredit kard 0255 ko blok karen, yah chori ho gaya tha."
+seed_01907,hi-Latn,kya aj tren nambar 17706 let hai?
+seed_00882,hi-Latn,"agara men PT8302873 ke lie haus taiksa, 15 hajar rupye ka bhugatan karen."
+seed_01167,hi-Latn,"mera Airtel Xstream brodabaind bil 239 rupaye, khata 6891643066 ka bhugatan karen."
+seed_00879,hi-Latn,5 kilo chaval ordar karen.
+seed_02918,hi-Latn,"PT6577943 ke lie ahamadabad men haus taiksa, 7500 rupye ka bhugatan karen."
+seed_02309,hi-Latn,mujhe is mahine kard MA9604002870 par kitna rashan milega? main maharashtr men rahta hun aur maharashtr men rashan kard MA8805407973 ki sthiti janchen.
+seed_02845,hi-Latn,kal ke lie kochchi se chennai jane vali slipar bas khojen.
+seed_02629,hi-Latn,jharakhand men 854229688 ke lie vrriddhavastha penshan ki sthiti janchen.
+seed_00138,hi-Latn,mera pieph shesh kya hai? yueen 102272998693.
+seed_02188,hi-Latn,uttar pradesh men rashan kard UT8108280969 ki sthiti janchen.
+seed_00219,hi-Latn,mere antim 10 lena-den dikhaen.
+seed_00010,hi-Latn,kya mujaphpharapur se amrritasar ke lie tin dinon men koi sitar bas upalabdh hai?
+seed_02289,hi-Latn,"kya meri man ka penshan a gaya hai? labharthi aidi 311193201, gujarata."
+seed_00346,hi-Latn,"mere kredit kard jiska ant 3344 hai, ki or 500 rupye ka bhugatan karen."
+seed_02396,hi-Latn,mujhe haidarabad havai adde se haidarabad siti sentar ke lie ek oto raid buk karavaen.
+seed_00299,hi-Latn,mera adhar kard DigiLocker se daunalod karen.
+seed_01707,hi-Latn,aj jayapur men 22 kairet sone ka bhav kya hai?
+seed_00883,hi-Latn,krripya meri patni ko phon karen.
+seed_01593,hi-Latn,"mere bhai ko UPI se ₹2,500 bhejen, nota: kiraya. sath hi, vikram chauhan ko kirane ka saman ke lie UPI ke madhyam se 20 lakh rupye ka bhugatan karen."
+seed_00694,hi-Latn,kya 31 agast ko dilli men barish hogi?
+seed_01503,hi-Latn,7271799195 ko 719 rupye se richarj karen.
+seed_01406,hi-Latn,somavar ko rat 10:30 baje dudh ka bil jama karne ke lie ek anusmarak set karen.
+seed_00009,hi-Latn,saral shabdon men samajhaen ki GST kya hai.
+seed_00161,hi-Latn,1 sitambar ko chennai men mausam kaisa hai?
+seed_02087,hi-Latn,kya tin din bad agara men pasaport ke lie slot khule hain?
+seed_01700,hi-Latn,8184741416 par 199 rupye ka richarj karen.
+seed_00068,hi-Latn,"kanekshan W07616570 ke lie mujaphpharapur men pani ka bila, 199 rupye ka bhugatan karen."
+seed_00259,hi-Latn,"somavar ko nagapur se surat ke lie slipar bas khojen. sath hi, 7183085239 par tekst karen: krripya dastaveza bhejen."
+seed_00477,hi-Latn,"8 aktubar ko agara men pasaport apointament khojen. sath hi, UP07PT6257 ke lie 500 rupye ka FASTag richarj karen."
+seed_01705,hi-Latn,papa ko kirae ke lie UPI par dhai lakh rupye bhejen.
+seed_00615,hi-Latn,"22 aprail ko indaur se bengaluru ki sabse sasti phlaita, mere lie."
+seed_01473,hi-Latn,"meri kar MH18AG7568 ke FASTag men 1,000 rupye jama karen."
+seed_01986,hi-Latn,"dish tivi richarj 199 rupaye, sabsakraibar aidi 8706099614."
+seed_02772,hi-Latn,24 julai ko haidarabad men pasaport apointament khojen.
+seed_00660,hi-Latn,"mera 840 rupye ka Airtel Xstream brodabaind bil chukaen, khata 8317773083."
+seed_02427,hi-Latn,kya is shukravar ko chennai men pasaport ke lie slot khule hain?
+seed_02959,hi-Latn,"khata 83484465997364, IFSC UBIN0531111 men 1,200 rupye sthanantarit karen."
+seed_01133,hi-Latn,"46092013413324 par 15 hazar rupye IMPS dvara bhejen, IFSC kod BARB0GAYAXX hai."
+seed_00306,hi-Latn,"NEFT dvara 7,500 rupye khata sankhya 38007752109003 men IFSC CNRB0002468 ke sath bhejen."
+seed_01439,hi-Latn,aj ranchi men 24 kairet sone ka bhav kya hai?
+seed_00767,hi-Latn,"kya tren nambar 17580 aj let hai, aur sath hi metro kard 311246018748 men 500 rupye joden."
+seed_01664,hi-Latn,"7,500 rupaye, 7.0 pratishata, 5 varsh ke lie savdhi jama (FD) ki paripakvata rashi."
+seed_00635,hi-Latn,HNKPR5950Q ke lie pan-adhar link sthiti ki janch karen aur LHZPK5654J ke lie pan-adhar link sthiti ki janch karen.
+seed_00616,hi-Latn,kya litti chokha nashte ke lie svasth hai?
+seed_02936,hi-Latn,mera pieph shesh kya hai? yueen 108924851734.
+seed_00093,hi-Latn,tin din bad ke lie 19065 ki laiv sthiti.
+seed_02780,hi-Latn,kis dakaghar ka pin kod 462001 hai?
+seed_02736,hi-Latn,"chennai men sone ka bhav kya hai, 24 kairata, aur aj guvahati men 24 kairat sone ki dar kya hai?"
+seed_02585,hi-Latn,meri kar WB28XU3293 ke FASTag men 2000 rupye jama karen.
+seed_01839,hi-Latn,gaya aur agara men se kaun sa bada hai?
+seed_00277,hi-Latn,"metro kard 747372939656 men 200 rupye joden, aur metro kard 987139594047 men bhi 100 rupye joden."
+seed_01616,hi-Latn,mujhe chennai ke bare men ek rochak tathy bataen.
+seed_02112,hi-Latn,"UP17ZK2777 ke lie 1,000 rupye ka FASTag richarj karen."
+seed_00011,hi-Latn,aj ranchi se surat ke lie slipar bas khojen.
+seed_01371,hi-Latn,"patna men sone ka bhava, 22 kaireta."
+seed_01670,hi-Latn,"₹15,000, 7.25 pratishata, 2 varsh ke lie FD paripakvata ki ganna karen aur mujhe pichle 10 lenaden ka мини stetament den."
+seed_00348,hi-Latn,"debit kard 0697 ko blok karen, yah chori ho gaya tha."
+seed_02620,hi-Latn,mera ordar OD7766939843 kahan hai?
+seed_00253,hi-Latn,"bharat gais silendar buk karen, upabhokta aidi 16501591."
+seed_00696,hi-Latn,inphosis ka sheyar muly kya hai?
+seed_00781,hi-Latn,"kya DL14RM2900 par koi traiphik chalan hai, aur vahan KA35RH7810 ke lie lambit chalan bhi janchen."

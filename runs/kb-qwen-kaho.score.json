@@ -1,0 +1,45 @@
+{
+  "per_category": {
+    "simple": 62.5,
+    "multiple": 69.74,
+    "parallel": 100.0,
+    "parallel_multiple": 66.67,
+    "irrelevance": 97.5
+  },
+  "weighted_all": 76.67,
+  "weighted_ast_only": 69.09,
+  "unweighted_mean_categories": 79.28,
+  "reweighted_to_full_set": 76.67,
+  "n": 150,
+  "mean_secs_per_item": 2.93,
+  "per_language": {
+    "bn-Beng": [
+      50.0,
+      2
+    ],
+    "bn-Latn": [
+      83.33,
+      12
+    ],
+    "hi-Deva": [
+      72.73,
+      33
+    ],
+    "hi-Latn": [
+      81.01,
+      79
+    ],
+    "mr-Deva": [
+      100.0,
+      4
+    ],
+    "mr-Latn": [
+      61.54,
+      13
+    ],
+    "ta-Latn": [
+      57.14,
+      7
+    ]
+  }
+}

@@ -11,3 +11,7 @@ data/bfcl_hi/
 council-context.md
 data/train*.jsonl
 data/expand_*_upload.csv
+runs/artifact/
+runs/release/
+runs/kaho-adapter-mlx/
+runs/*.log
