@@ -29,6 +29,7 @@ Qwen3.5-4B-Kaho-Karo ("say it, get it done") is Qwen3.5-4B fine-tuned with Adapt
 
 ## Links
 
-- Hugging Face: TBD
-- Kaggle: TBD
-- Repo: https://github.com/XSoloLevelerX/kaho-karo (must be public before submit)
+- Open weights (GitHub release v1.0): https://github.com/XSoloLevelerX/kaho-karo/releases/tag/v1.0
+- Hugging Face: pending (account not created yet)
+- Kaggle: pending (needs an API token to upload the 85 MB adapter)
+- Repo: https://github.com/XSoloLevelerX/kaho-karo (public since Wed 16 Dec)

@@ -2,7 +2,7 @@
 
 A LoRA fine-tune of Qwen3.5-4B that turns Hindi, Hinglish, Marathi, Bengali and Tamil requests into correct function calls for Indian services. Built for the Adaption Adaptive Intelligence Challenge.
 
-- Model: Qwen3.5-4B-Kaho-Karo. Hugging Face link TBD, Kaggle link TBD. Model card: [MODEL_CARD.md](MODEL_CARD.md)
+- Model: Qwen3.5-4B-Kaho-Karo. Open weights (PEFT adapter + mlx adapter, Apache-2.0): https://github.com/XSoloLevelerX/kaho-karo/releases/tag/v1.0. Hugging Face and Kaggle uploads pending. Model card: [MODEL_CARD.md](MODEL_CARD.md)
 - Results and error analysis: [results.md](results.md)
 
 ## Results
